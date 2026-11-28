@@ -1964,6 +1964,16 @@
    "text_sha": "ba9497c1112706618985a20dada5ea8a8e6c8613fa2508f91a4699b70919c416",
    "title": "Adulta mayor muere tras falta de atención en Piura: ambulancia no llegó a su casa por inundaciones"
   },
+  "https://larepublica.pe/sociedad/2026/11/28/lluvias-extremas-en-piura-dejan-mas-de-2000-familias-damnificadas-y-calles-inundadas-emergencia-ya-cobro-una-vida-325752": {
+   "checked_at": "2026-11-28T17:25:36.953962-05:00",
+   "extraction": {
+    "incidents": []
+   },
+   "model": "gpt-6-luna",
+   "published_at": "2026-11-28T22:18:22+00:00",
+   "text_sha": "377732f1fcc7d4e3a9aee74e1617bec66ba1d2dd25c6f5f04b8ec5a91fe32069",
+   "title": "Lluvias extremas en Piura dejan más de 2.000 familias damnificadas y calles inundadas: emergencia ya cobró una vida"
+  },
   "https://rpp.pe/lima/actualidad/lloviznas-en-lima-sur-provocan-aniegos-en-villa-maria-del-triunfo-y-villa-el-salvador-noticia-1716004": {
    "checked_at": "2026-11-06T14:41:59.308614-05:00",
    "extraction": {
@@ -3597,6 +3607,14 @@
    "input_tokens": 1315,
    "output_tokens": 49,
    "run": "2026-11-28T15:54-05:00",
+   "status": "success"
+  },
+  {
+   "cost_usd": 0.0002089,
+   "day": "2026-11-28",
+   "input_tokens": 1884,
+   "output_tokens": 41,
+   "run": "2026-11-28T17:25-05:00",
    "status": "success"
   }
  ],
