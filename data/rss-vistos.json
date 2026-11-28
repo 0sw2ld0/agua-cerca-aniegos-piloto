@@ -90,13 +90,6 @@
   "title": "Keiko Fujimori viaja a Piura y anuncia bonos para afectados por las inundaciones",
   "url": "https://caretas.pe/politica/keiko-fujimori-viaja-a-piura-y-anuncia-bonos-para-afectados-por-las-inundaciones/"
  },
- "https://caretas.pe/sociedad/carabayllo-familias-de-villa-vista-enfrentan-casos-de-dengue-en-medio-de-la-falta-de-agua-y-desague/": {
-  "first_seen": "2026-11-26T18:49:20.024557-05:00",
-  "kind": "publisher",
-  "published_at": "2026-11-26T22:40:23+00:00",
-  "title": "Carabayllo: familias de Villa Vista enfrentan casos de dengue en medio de la falta de agua y desagüe",
-  "url": "https://caretas.pe/sociedad/carabayllo-familias-de-villa-vista-enfrentan-casos-de-dengue-en-medio-de-la-falta-de-agua-y-desague/"
- },
  "https://caretas.pe/sociedad/lluvias-torrenciales-inundan-piura-calles-quedan-bajo-el-agua-y-al-menos-diez-quebradas-se-activan-en-la-region/": {
   "first_seen": "2026-11-26T20:49:32.964771-05:00",
   "kind": "publisher",
@@ -124,13 +117,6 @@
   "published_at": "2026-11-27T23:05:31+00:00",
   "title": "Keiko Fujimori anuncia viaje a Piura y Tumbes ante inundaciones y lluvias intensas",
   "url": "https://elcomercio.pe/lima/sucesos/keiko-fujimori-anuncia-viaje-a-piura-y-tumbes-ante-inundaciones-y-lluvias-intensas-fenomeno-el-nino-ultimas-noticia/"
- },
- "https://elcomercio.pe/lima/sucesos/ministerio-de-vivienda-instala-motobombas-en-villa-el-salvador-y-vmt-para-evitar-inundaciones-por-lluvias-fenomeno-el-nino-apuesplan-ultimas-noticia/": {
-  "first_seen": "2026-11-26T18:19:18.197737-05:00",
-  "kind": "publisher",
-  "published_at": "2026-11-26T22:41:50+00:00",
-  "title": "Ministerio de Vivienda instala motobombas en Villa El Salvador y VMT para evitar inundaciones por lluvias",
-  "url": "https://elcomercio.pe/lima/sucesos/ministerio-de-vivienda-instala-motobombas-en-villa-el-salvador-y-vmt-para-evitar-inundaciones-por-lluvias-fenomeno-el-nino-apuesplan-ultimas-noticia/"
  },
  "https://elcomercio.pe/peru/lluvias-en-piura-y-regiones-del-peru-por-el-nino-en-vivo-hoy-oleaje-anomalo-inundaciones-huaicos-y-pronostico-de-senamhi-lbposting-noticia/": {
   "first_seen": "2026-11-27T13:20:50.326912-05:00",
@@ -285,6 +271,13 @@
   "published_at": "2026-11-27T12:23:32+00:00",
   "title": "Ni las mototaxis pueden avanzar con normalidad: lluvias inundan calles de Iquitos durante más de 12 horas",
   "url": "https://www.infobae.com/peru/2026/11/27/ni-las-mototaxis-pueden-avanzar-con-normalidad-lluvias-inundan-calles-de-iquitos-durante-mas-de-12-horas/"
+ },
+ "https://www.infobae.com/peru/2026/11/28/keiko-fujimori-ya-gestiona-con-el-mef-adelanto-de-bonos-a-familias-afectadas-por-inundaciones/": {
+  "first_seen": "2026-11-28T17:52:47.538575-05:00",
+  "kind": "publisher",
+  "published_at": "2026-11-28T22:48:44+00:00",
+  "title": "Keiko Fujimori ya gestiona con el MEF adelanto de bonos a familias afectadas por inundaciones",
+  "url": "https://www.infobae.com/peru/2026/11/28/keiko-fujimori-ya-gestiona-con-el-mef-adelanto-de-bonos-a-familias-afectadas-por-inundaciones/"
  },
  "https://www.infobae.com/peru/2026/11/28/lluvias-e-inundaciones-en-piura-cobran-una-victima-mortal-adulta-mayor-fallecio-al-no-recibir-atencion-medica-oportuna/": {
   "first_seen": "2026-11-28T15:22:36.976177-05:00",

@@ -2496,6 +2496,16 @@
    "text_sha": "10ba1533b58d7d3066c039dbf1d9ee7d49eb31b43f315c70890523bd645bec42",
    "title": "Ni las mototaxis pueden avanzar con normalidad: lluvias inundan calles de Iquitos durante más de 12 horas"
   },
+  "https://www.infobae.com/peru/2026/11/28/keiko-fujimori-ya-gestiona-con-el-mef-adelanto-de-bonos-a-familias-afectadas-por-inundaciones/": {
+   "checked_at": "2026-11-28T17:54:31.443902-05:00",
+   "extraction": {
+    "incidents": []
+   },
+   "model": "gpt-6-luna",
+   "published_at": "2026-11-28T22:48:44Z",
+   "text_sha": "83812e242bea8d3dd0dcb6674b3116eaa4b059aeb5818a3b932fbf86b5001d2e",
+   "title": "Keiko Fujimori ya gestiona con el MEF adelanto de bonos a familias afectadas por inundaciones"
+  },
   "https://www.infobae.com/peru/2026/11/28/lluvias-e-inundaciones-en-piura-cobran-una-victima-mortal-adulta-mayor-fallecio-al-no-recibir-atencion-medica-oportuna/": {
    "checked_at": "2026-11-28T15:24:16.525107-05:00",
    "extraction": {
@@ -3615,6 +3625,14 @@
    "input_tokens": 1884,
    "output_tokens": 41,
    "run": "2026-11-28T17:25-05:00",
+   "status": "success"
+  },
+  {
+   "cost_usd": 0.0001836,
+   "day": "2026-11-28",
+   "input_tokens": 1626,
+   "output_tokens": 42,
+   "run": "2026-11-28T17:54-05:00",
    "status": "success"
   }
  ],

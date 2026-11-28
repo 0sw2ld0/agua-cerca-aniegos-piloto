@@ -1,26 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T17:25:25.902547-05:00",
+  "generated_at": "2026-11-28T17:54:29.870466-05:00",
   "coverage": "partial",
-  "source_errors": 0,
-  "reports": [
-    {
-      "id": -3915328354193780,
-      "kind": "publication",
-      "district": "Villa El Salvador",
-      "location": "Publicación reciente · por verificar",
-      "summary": "Ministerio de Vivienda instala motobombas en Villa El Salvador y VMT para evitar inundaciones por lluvias",
-      "date": "2026-11-26",
-      "expires_at": "2026-11-28T22:41:50+00:00",
-      "status": "Fecha del hecho por verificar",
-      "coordinates": null,
-      "precision": "Sin punto verificado",
-      "sources": [
-        {
-          "name": "elcomercio.pe",
-          "url": "https://elcomercio.pe/lima/sucesos/ministerio-de-vivienda-instala-motobombas-en-villa-el-salvador-y-vmt-para-evitar-inundaciones-por-lluvias-fenomeno-el-nino-apuesplan-ultimas-noticia/"
-        }
-      ]
-    }
-  ]
+  "source_errors": 1,
+  "reports": []
 }
