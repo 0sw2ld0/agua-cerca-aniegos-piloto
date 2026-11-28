@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T15:56:57.091660-05:00",
+  "generated_at": "2026-11-28T16:23:58.825139-05:00",
   "coverage": "partial",
-  "source_errors": 1,
+  "source_errors": 0,
   "reports": [
     {
       "id": -3915328354193780,
@@ -19,24 +19,6 @@
         {
           "name": "elcomercio.pe",
           "url": "https://elcomercio.pe/lima/sucesos/ministerio-de-vivienda-instala-motobombas-en-villa-el-salvador-y-vmt-para-evitar-inundaciones-por-lluvias-fenomeno-el-nino-apuesplan-ultimas-noticia/"
-        }
-      ]
-    },
-    {
-      "id": -1944091806455927,
-      "kind": "publication",
-      "district": "Lima Metropolitana",
-      "location": "Publicación reciente · por verificar",
-      "summary": "Lima sur: instalan motobombas para evacuar agua de zonas inundadas por lluvias",
-      "date": "2026-11-26",
-      "expires_at": "2026-11-28T16:00:00-05:00",
-      "status": "Fecha del hecho por verificar",
-      "coordinates": null,
-      "precision": "Sin punto verificado",
-      "sources": [
-        {
-          "name": "andina.pe",
-          "url": "https://andina.pe/agencia/noticia-lima-sur-instalan-motobombas-para-evacuar-agua-zonas-inundadas-lluvias-1101540.aspx"
         }
       ]
     }
