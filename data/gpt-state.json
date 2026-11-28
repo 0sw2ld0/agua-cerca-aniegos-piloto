@@ -1954,6 +1954,16 @@
    "text_sha": "8997b78cb9b2d4b95180668f821f753e344919a916e5ba35f6fde73736d7c9b8",
    "title": "Piura bajo el agua: lluvias inundan calles y viviendas, mientras el agua supera el metro de altura"
   },
+  "https://larepublica.pe/sociedad/2026/11/28/adulta-mayor-muere-tras-falta-de-atencion-en-piura-ambulancia-no-llego-a-su-casa-por-inundaciones-2049964": {
+   "checked_at": "2026-11-28T15:54:01.453716-05:00",
+   "extraction": {
+    "incidents": []
+   },
+   "model": "gpt-6-luna",
+   "published_at": "2026-11-28T20:25:17+00:00",
+   "text_sha": "ba9497c1112706618985a20dada5ea8a8e6c8613fa2508f91a4699b70919c416",
+   "title": "Adulta mayor muere tras falta de atención en Piura: ambulancia no llegó a su casa por inundaciones"
+  },
   "https://rpp.pe/lima/actualidad/lloviznas-en-lima-sur-provocan-aniegos-en-villa-maria-del-triunfo-y-villa-el-salvador-noticia-1716004": {
    "checked_at": "2026-11-06T14:41:59.308614-05:00",
    "extraction": {
@@ -3579,6 +3589,14 @@
    "input_tokens": 1441,
    "output_tokens": 45,
    "run": "2026-11-28T15:24-05:00",
+   "status": "success"
+  },
+  {
+   "cost_usd": 0.000156,
+   "day": "2026-11-28",
+   "input_tokens": 1315,
+   "output_tokens": 49,
+   "run": "2026-11-28T15:54-05:00",
    "status": "success"
   }
  ],
