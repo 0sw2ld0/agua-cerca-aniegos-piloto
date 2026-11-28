@@ -1215,6 +1215,16 @@
    "text_sha": "c35ce2a0a66fee9890930028102e34c49485af5cfc5d3e17db9d5f921553ccab",
    "title": "Alcaldes de Piura piden ayuda urgente al Gobierno tras intensas lluvias que dejan inundaciones y unas 2 mil familias afectadas"
   },
+  "https://elcomercio.pe/peru/piura/inundaciones-en-piura-una-anciana-fallece-en-urb-ignacio-merino-mientras-familias-siguen-atrapadas-por-aniegos-ultimas-noticia/": {
+   "checked_at": "2026-11-28T15:24:16.525107-05:00",
+   "extraction": {
+    "incidents": []
+   },
+   "model": "gpt-6-luna",
+   "published_at": "2026-11-28T20:13:18+00:00",
+   "text_sha": "6110a72b8f5e0213a2cf83235535bf8f657fb5c6078c0a6f1922a13c6418c1f5",
+   "title": "Inundaciones en Piura: una anciana fallece en Urb. Ignacio Merino mientras familias siguen atrapadas por aniegos"
+  },
   "https://elcomercio.pe/peru/piura/piura-despliegan-maquinaria-y-equipos-tecnicos-para-drenar-zonas-inundadas-y-resguardar-viviendas-fenomeno-el-nino-apuesplan-ultimas-noticia/": {
    "checked_at": "2026-11-26T21:50:46.261347-05:00",
    "extraction": {
@@ -2465,6 +2475,16 @@
    "published_at": "2026-11-27T12:23:32Z",
    "text_sha": "10ba1533b58d7d3066c039dbf1d9ee7d49eb31b43f315c70890523bd645bec42",
    "title": "Ni las mototaxis pueden avanzar con normalidad: lluvias inundan calles de Iquitos durante más de 12 horas"
+  },
+  "https://www.infobae.com/peru/2026/11/28/lluvias-e-inundaciones-en-piura-cobran-una-victima-mortal-adulta-mayor-fallecio-al-no-recibir-atencion-medica-oportuna/": {
+   "checked_at": "2026-11-28T15:24:16.525107-05:00",
+   "extraction": {
+    "incidents": []
+   },
+   "model": "gpt-6-luna",
+   "published_at": "2026-11-28T20:10:48Z",
+   "text_sha": "2f7883dde6c7b34cb628590613ce689c44d9bb4fa78ac781b0cce3fd767ed0d1",
+   "title": "Lluvias e inundaciones en Piura cobran una víctima mortal: adulta mayor falleció al no recibir atención médica oportuna"
   }
  },
  "attempts": [
@@ -3543,6 +3563,22 @@
    "input_tokens": 1667,
    "output_tokens": 39,
    "run": "2026-11-28T13:24-05:00",
+   "status": "success"
+  },
+  {
+   "cost_usd": 0.000214,
+   "day": "2026-11-28",
+   "input_tokens": 1910,
+   "output_tokens": 46,
+   "run": "2026-11-28T15:24-05:00",
+   "status": "success"
+  },
+  {
+   "cost_usd": 0.0001666,
+   "day": "2026-11-28",
+   "input_tokens": 1441,
+   "output_tokens": 45,
+   "run": "2026-11-28T15:24-05:00",
    "status": "success"
   }
  ],
