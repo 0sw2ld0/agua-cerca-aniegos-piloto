@@ -2004,6 +2004,16 @@
    "text_sha": "377732f1fcc7d4e3a9aee74e1617bec66ba1d2dd25c6f5f04b8ec5a91fe32069",
    "title": "Lluvias extremas en Piura dejan más de 2.000 familias damnificadas y calles inundadas: emergencia ya cobró una vida"
   },
+  "https://larepublica.pe/sociedad/2026/11/29/emergencia-en-piura-rescatan-a-mas-de-400-personas-atrapadas-por-inundaciones-tras-intensas-lluvias-2411553": {
+   "checked_at": "2026-11-29T10:45:26.989303-05:00",
+   "extraction": {
+    "incidents": []
+   },
+   "model": "gpt-6-luna",
+   "published_at": "2026-11-29T15:23:43+00:00",
+   "text_sha": "2e5eed9f3b4d9da181eaf564b5994b046ca41c183e08e0dcefa0645b07cf5ebc",
+   "title": "Emergencia en Piura: rescatan a más de 400 personas atrapadas por inundaciones tras intensas lluvias"
+  },
   "https://rpp.pe/lima/actualidad/lloviznas-en-lima-sur-provocan-aniegos-en-villa-maria-del-triunfo-y-villa-el-salvador-noticia-1716004": {
    "checked_at": "2026-11-06T14:41:59.308614-05:00",
    "extraction": {
@@ -3731,6 +3741,14 @@
    "input_tokens": 1160,
    "output_tokens": 38,
    "run": "2026-11-29T10:15-05:00",
+   "status": "success"
+  },
+  {
+   "cost_usd": 0.0001663,
+   "day": "2026-11-29",
+   "input_tokens": 1458,
+   "output_tokens": 41,
+   "run": "2026-11-29T10:45-05:00",
    "status": "success"
   }
  ],
