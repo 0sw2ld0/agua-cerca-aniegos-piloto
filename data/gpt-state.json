@@ -2545,6 +2545,16 @@
    "published_at": "2026-11-28T20:10:48Z",
    "text_sha": "2f7883dde6c7b34cb628590613ce689c44d9bb4fa78ac781b0cce3fd767ed0d1",
    "title": "Lluvias e inundaciones en Piura cobran una víctima mortal: adulta mayor falleció al no recibir atención médica oportuna"
+  },
+  "https://www.infobae.com/peru/2026/11/29/quien-responde-por-las-inundaciones-en-piura-gobernador-respalda-su-gestion-y-culpa-al-ministerio-de-vivienda/": {
+   "checked_at": "2026-11-29T07:45:25.103007-05:00",
+   "extraction": {
+    "incidents": []
+   },
+   "model": "gpt-6-luna",
+   "published_at": "2026-11-29T12:15:47Z",
+   "text_sha": "2785b7177cb065dde6aa017bdb64e903bd2ac69be5b49e61cf224fa1c73fe122",
+   "title": "¿Quién responde por las inundaciones en Piura? Gobernador respalda su gestión y culpa al Ministerio de Vivienda"
   }
  },
  "attempts": [
@@ -3687,6 +3697,14 @@
    "input_tokens": 1043,
    "output_tokens": 61,
    "run": "2026-11-29T02:44-05:00",
+   "status": "success"
+  },
+  {
+   "cost_usd": 0.0002401,
+   "day": "2026-11-29",
+   "input_tokens": 2211,
+   "output_tokens": 38,
+   "run": "2026-11-29T07:45-05:00",
    "status": "success"
   }
  ],

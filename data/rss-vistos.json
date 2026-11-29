@@ -216,13 +216,6 @@
   "title": "Lluvias por Fenómeno El Niño ponen en riesgo las vías: Sutran pide a conductores no cruzar tramos inundados",
   "url": "https://www.infobae.com/peru/2026/11/27/lluvias-por-fenomeno-el-nino-ponen-en-riesgo-las-vias-sutran-pide-a-conductores-no-cruzar-tramos-inundados/"
  },
- "https://www.infobae.com/peru/2026/11/27/ni-las-mototaxis-pueden-avanzar-con-normalidad-lluvias-inundan-calles-de-iquitos-durante-mas-de-12-horas/": {
-  "first_seen": "2026-11-27T07:50:24.860968-05:00",
-  "kind": "publisher",
-  "published_at": "2026-11-27T12:23:32+00:00",
-  "title": "Ni las mototaxis pueden avanzar con normalidad: lluvias inundan calles de Iquitos durante más de 12 horas",
-  "url": "https://www.infobae.com/peru/2026/11/27/ni-las-mototaxis-pueden-avanzar-con-normalidad-lluvias-inundan-calles-de-iquitos-durante-mas-de-12-horas/"
- },
  "https://www.infobae.com/peru/2026/11/28/emergencia-por-lluvias-extremas-en-vivo-nuevas-precipitaciones-azotan-piura-y-tumbes-y-senamhi-recomienda-evitar-acercarse-a-las-riberas-en-estas-zonas/": {
   "first_seen": "2026-11-29T02:43:36.288740-05:00",
   "kind": "publisher",
@@ -243,5 +236,12 @@
   "published_at": "2026-11-28T20:10:48+00:00",
   "title": "Lluvias e inundaciones en Piura cobran una víctima mortal: adulta mayor falleció al no recibir atención médica oportuna",
   "url": "https://www.infobae.com/peru/2026/11/28/lluvias-e-inundaciones-en-piura-cobran-una-victima-mortal-adulta-mayor-fallecio-al-no-recibir-atencion-medica-oportuna/"
+ },
+ "https://www.infobae.com/peru/2026/11/29/quien-responde-por-las-inundaciones-en-piura-gobernador-respalda-su-gestion-y-culpa-al-ministerio-de-vivienda/": {
+  "first_seen": "2026-11-29T07:43:53.779298-05:00",
+  "kind": "publisher",
+  "published_at": "2026-11-29T12:18:47+00:00",
+  "title": "¿Quién responde por las inundaciones en Piura? Gobernador respalda su gestión y culpa al Ministerio de Vivienda",
+  "url": "https://www.infobae.com/peru/2026/11/29/quien-responde-por-las-inundaciones-en-piura-gobernador-respalda-su-gestion-y-culpa-al-ministerio-de-vivienda/"
  }
 }
