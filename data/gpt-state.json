@@ -268,6 +268,16 @@
    "text_sha": "582dc9ef00509cc7f67c0f220f2deb4acca82d7769503592e3fac190f90fd403",
    "title": "Piura soporta una lluvia torrencial que inunda calles y afecta zonas vulnerables"
   },
+  "https://andina.pe/agencia/noticia-presidenta-anuncia-decreto-para-gobierno-maneje-sistema-respuesta-ante-inundaciones-1101840.aspx": {
+   "checked_at": "2026-11-29T02:44:50.454759-05:00",
+   "extraction": {
+    "incidents": []
+   },
+   "model": "gpt-6-luna",
+   "published_at": "2026-11-28T17:09:00-05:00",
+   "text_sha": "8ac813927db812aa17a5dd42b8de9bd4a5fcbc4483d0fb50e81c6a8703cb65f6",
+   "title": "Presidenta anuncia decreto para que Gobierno maneje sistema de respuesta ante inundaciones"
+  },
   "https://andina.pe/agencia/noticia-presidenta-anuncia-obras-etapa-iv-del-proyecto-agua-y-alcantarillado-juliaca-1101286.aspx": {
    "checked_at": "2026-11-24T18:16:09.058996-05:00",
    "extraction": {
@@ -2506,6 +2516,16 @@
    "text_sha": "10ba1533b58d7d3066c039dbf1d9ee7d49eb31b43f315c70890523bd645bec42",
    "title": "Ni las mototaxis pueden avanzar con normalidad: lluvias inundan calles de Iquitos durante más de 12 horas"
   },
+  "https://www.infobae.com/peru/2026/11/28/emergencia-por-lluvias-extremas-en-vivo-nuevas-precipitaciones-azotan-piura-y-tumbes-y-senamhi-recomienda-evitar-acercarse-a-las-riberas-en-estas-zonas/": {
+   "checked_at": "2026-11-29T02:44:50.454759-05:00",
+   "extraction": {
+    "incidents": []
+   },
+   "model": "gpt-6-luna",
+   "published_at": "2026-11-28T12:37:51Z",
+   "text_sha": "bb7c5cff523e1db92cde58aba28232626fb1ec2d384eb2567d5787b2fbcc6a59",
+   "title": "Emergencia por lluvias extremas en Piura y Tumbes EN VIVO: Keiko Fujimori supervisa zonas afectadas por inundaciones que ya causaron un fallecido"
+  },
   "https://www.infobae.com/peru/2026/11/28/keiko-fujimori-ya-gestiona-con-el-mef-adelanto-de-bonos-a-familias-afectadas-por-inundaciones/": {
    "checked_at": "2026-11-28T17:54:31.443902-05:00",
    "extraction": {
@@ -3651,6 +3671,22 @@
    "input_tokens": 1965,
    "output_tokens": 45,
    "run": "2026-11-28T20:24-05:00",
+   "status": "success"
+  },
+  {
+   "cost_usd": 0.0003754,
+   "day": "2026-11-29",
+   "input_tokens": 3519,
+   "output_tokens": 47,
+   "run": "2026-11-29T02:44-05:00",
+   "status": "success"
+  },
+  {
+   "cost_usd": 0.0001348,
+   "day": "2026-11-29",
+   "input_tokens": 1043,
+   "output_tokens": 61,
+   "run": "2026-11-29T02:44-05:00",
    "status": "success"
   }
  ],
