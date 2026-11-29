@@ -1235,6 +1235,16 @@
    "text_sha": "6110a72b8f5e0213a2cf83235535bf8f657fb5c6078c0a6f1922a13c6418c1f5",
    "title": "Inundaciones en Piura: una anciana fallece en Urb. Ignacio Merino mientras familias siguen atrapadas por aniegos"
   },
+  "https://elcomercio.pe/peru/piura/piura-amanece-este-domingo-con-calles-y-comercios-inundados-tras-las-fuertes-lluvias-ultimas-noticia/": {
+   "checked_at": "2026-11-29T10:15:30.318663-05:00",
+   "extraction": {
+    "incidents": []
+   },
+   "model": "gpt-6-luna",
+   "published_at": "2026-11-29T09:57:59-05:00",
+   "text_sha": "6d408dec7f0815664708e76503c5390ebf01f539433f4bda80b075c5ddfd2243",
+   "title": "Piura amanece este domingo con calles y comercios inundados tras las fuertes lluvias"
+  },
   "https://elcomercio.pe/peru/piura/piura-despliegan-maquinaria-y-equipos-tecnicos-para-drenar-zonas-inundadas-y-resguardar-viviendas-fenomeno-el-nino-apuesplan-ultimas-noticia/": {
    "checked_at": "2026-11-26T21:50:46.261347-05:00",
    "extraction": {
@@ -3713,6 +3723,14 @@
    "input_tokens": 3626,
    "output_tokens": 50,
    "run": "2026-11-29T08:15-05:00",
+   "status": "success"
+  },
+  {
+   "cost_usd": 0.000135,
+   "day": "2026-11-29",
+   "input_tokens": 1160,
+   "output_tokens": 38,
+   "run": "2026-11-29T10:15-05:00",
    "status": "success"
   }
  ],
