@@ -2537,13 +2537,13 @@
    "title": "Ni las mototaxis pueden avanzar con normalidad: lluvias inundan calles de Iquitos durante más de 12 horas"
   },
   "https://www.infobae.com/peru/2026/11/28/emergencia-por-lluvias-extremas-en-vivo-nuevas-precipitaciones-azotan-piura-y-tumbes-y-senamhi-recomienda-evitar-acercarse-a-las-riberas-en-estas-zonas/": {
-   "checked_at": "2026-11-29T08:15:27.530444-05:00",
+   "checked_at": "2026-11-29T13:15:31.141296-05:00",
    "extraction": {
     "incidents": []
    },
    "model": "gpt-6-luna",
    "published_at": "2026-11-28T12:37:51Z",
-   "text_sha": "f21eebd63ab2ad890b6a9e7f48a35c9ceaed175efea35424918e8967b61b6944",
+   "text_sha": "b98c0299e564ddda56f02944fa8aff780dd32fcb85370ed30b3799a3f7cff3eb",
    "title": "Emergencia por lluvias extremas en Piura y Tumbes EN VIVO: Keiko Fujimori y ministros supervisan zonas afectadas por inundaciones"
   },
   "https://www.infobae.com/peru/2026/11/28/keiko-fujimori-ya-gestiona-con-el-mef-adelanto-de-bonos-a-familias-afectadas-por-inundaciones/": {
@@ -2565,6 +2565,16 @@
    "published_at": "2026-11-28T20:10:48Z",
    "text_sha": "2f7883dde6c7b34cb628590613ce689c44d9bb4fa78ac781b0cce3fd767ed0d1",
    "title": "Lluvias e inundaciones en Piura cobran una víctima mortal: adulta mayor falleció al no recibir atención médica oportuna"
+  },
+  "https://www.infobae.com/peru/2026/11/29/onpe-confirma-que-material-electoral-en-piura-y-tumbes-no-fueron-afectados-por-las-lluvias-e-inundaciones-del-fenomeno-el-nino/": {
+   "checked_at": "2026-11-29T13:15:31.141296-05:00",
+   "extraction": {
+    "incidents": []
+   },
+   "model": "gpt-6-luna",
+   "published_at": "2026-11-29T17:57:49Z",
+   "text_sha": "f16e641486780ad0526197bf8e9fc1caace93ed007482eef7cd6780a80315817",
+   "title": "ONPE confirma que material electoral en Piura y Tumbes no fueron afectados por las lluvias e inundaciones del Fenómeno El Niño"
   },
   "https://www.infobae.com/peru/2026/11/29/quien-responde-por-las-inundaciones-en-piura-gobernador-respalda-su-gestion-y-culpa-al-ministerio-de-vivienda/": {
    "checked_at": "2026-11-29T07:45:25.103007-05:00",
@@ -3749,6 +3759,22 @@
    "input_tokens": 1458,
    "output_tokens": 41,
    "run": "2026-11-29T10:45-05:00",
+   "status": "success"
+  },
+  {
+   "cost_usd": 0.0004006,
+   "day": "2026-11-29",
+   "input_tokens": 3686,
+   "output_tokens": 64,
+   "run": "2026-11-29T13:15-05:00",
+   "status": "success"
+  },
+  {
+   "cost_usd": 0.0002162,
+   "day": "2026-11-29",
+   "input_tokens": 1832,
+   "output_tokens": 66,
+   "run": "2026-11-29T13:15-05:00",
    "status": "success"
   }
  ],

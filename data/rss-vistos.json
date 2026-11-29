@@ -34,13 +34,6 @@
   "title": "Lluvias en Amazonas: desborde de río Utcubamba inunda carretera y pone en riesgo viviendas",
   "url": "https://andina.pe/agencia/noticia-lluvias-amazonas-desborde-rio-utcubamba-inunda-carretera-y-pone-riesgo-viviendas-1101707.aspx"
  },
- "https://andina.pe/agencia/noticia-lluvias-piura-brigadas-de-policia-y-ejercito-rescatan-a-atrapados-inundaciones-1101697.aspx": {
-  "first_seen": "2026-11-27T13:20:50.326912-05:00",
-  "kind": "publisher",
-  "published_at": "2026-11-27T12:58:36-05:00",
-  "title": "Lluvias en Piura: brigadas de la Policía y Ejército rescatan a atrapados por inundaciones",
-  "url": "https://andina.pe/agencia/noticia-lluvias-piura-brigadas-de-policia-y-ejercito-rescatan-a-atrapados-inundaciones-1101697.aspx"
- },
  "https://andina.pe/agencia/noticia-ministerio-salud-supervisa-respuesta-sanitaria-piura-ante-lluvias-e-inundaciones-1101850.aspx": {
   "first_seen": "2026-11-28T21:23:02.806805-05:00",
   "kind": "publisher",
@@ -96,13 +89,6 @@
   "published_at": "2026-11-27T23:05:31+00:00",
   "title": "Keiko Fujimori anuncia viaje a Piura y Tumbes ante inundaciones y lluvias intensas",
   "url": "https://elcomercio.pe/lima/sucesos/keiko-fujimori-anuncia-viaje-a-piura-y-tumbes-ante-inundaciones-y-lluvias-intensas-fenomeno-el-nino-ultimas-noticia/"
- },
- "https://elcomercio.pe/peru/lluvias-en-piura-y-regiones-del-peru-por-el-nino-en-vivo-hoy-oleaje-anomalo-inundaciones-huaicos-y-pronostico-de-senamhi-lbposting-noticia/": {
-  "first_seen": "2026-11-27T13:20:50.326912-05:00",
-  "kind": "publisher",
-  "published_at": "2026-11-27T18:00:45+00:00",
-  "title": "Lluvias en Piura y regiones por El Niño EN VIVO HOY: oleaje anómalo, inundaciones, huaicos y pronóstico de Senamhi",
-  "url": "https://elcomercio.pe/peru/lluvias-en-piura-y-regiones-del-peru-por-el-nino-en-vivo-hoy-oleaje-anomalo-inundaciones-huaicos-y-pronostico-de-senamhi-lbposting-noticia/"
  },
  "https://elcomercio.pe/peru/piura/alcaldes-de-piura-piden-ayuda-urgente-al-gobierno-tras-intensas-lluvias-que-dejan-inundaciones-y-unas-2-mil-familias-afectadas-ultimas-noticia/": {
   "first_seen": "2026-11-28T13:22:29.782584-05:00",
@@ -222,6 +208,13 @@
   "published_at": "2026-11-28T20:10:48+00:00",
   "title": "Lluvias e inundaciones en Piura cobran una víctima mortal: adulta mayor falleció al no recibir atención médica oportuna",
   "url": "https://www.infobae.com/peru/2026/11/28/lluvias-e-inundaciones-en-piura-cobran-una-victima-mortal-adulta-mayor-fallecio-al-no-recibir-atencion-medica-oportuna/"
+ },
+ "https://www.infobae.com/peru/2026/11/29/onpe-confirma-que-material-electoral-en-piura-y-tumbes-no-fueron-afectados-por-las-lluvias-e-inundaciones-del-fenomeno-el-nino/": {
+  "first_seen": "2026-11-29T13:14:13.847526-05:00",
+  "kind": "publisher",
+  "published_at": "2026-11-29T17:57:49+00:00",
+  "title": "ONPE confirma que material electoral en Piura y Tumbes no fueron afectados por las lluvias e inundaciones del Fenómeno El Niño",
+  "url": "https://www.infobae.com/peru/2026/11/29/onpe-confirma-que-material-electoral-en-piura-y-tumbes-no-fueron-afectados-por-las-lluvias-e-inundaciones-del-fenomeno-el-nino/"
  },
  "https://www.infobae.com/peru/2026/11/29/quien-responde-por-las-inundaciones-en-piura-gobernador-respalda-su-gestion-y-culpa-al-ministerio-de-vivienda/": {
   "first_seen": "2026-11-29T07:43:53.779298-05:00",
