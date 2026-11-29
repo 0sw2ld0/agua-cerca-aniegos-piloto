@@ -2517,14 +2517,14 @@
    "title": "Ni las mototaxis pueden avanzar con normalidad: lluvias inundan calles de Iquitos durante más de 12 horas"
   },
   "https://www.infobae.com/peru/2026/11/28/emergencia-por-lluvias-extremas-en-vivo-nuevas-precipitaciones-azotan-piura-y-tumbes-y-senamhi-recomienda-evitar-acercarse-a-las-riberas-en-estas-zonas/": {
-   "checked_at": "2026-11-29T02:44:50.454759-05:00",
+   "checked_at": "2026-11-29T08:15:27.530444-05:00",
    "extraction": {
     "incidents": []
    },
    "model": "gpt-6-luna",
    "published_at": "2026-11-28T12:37:51Z",
-   "text_sha": "bb7c5cff523e1db92cde58aba28232626fb1ec2d384eb2567d5787b2fbcc6a59",
-   "title": "Emergencia por lluvias extremas en Piura y Tumbes EN VIVO: Keiko Fujimori supervisa zonas afectadas por inundaciones que ya causaron un fallecido"
+   "text_sha": "f21eebd63ab2ad890b6a9e7f48a35c9ceaed175efea35424918e8967b61b6944",
+   "title": "Emergencia por lluvias extremas en Piura y Tumbes EN VIVO: Keiko Fujimori y ministros supervisan zonas afectadas por inundaciones"
   },
   "https://www.infobae.com/peru/2026/11/28/keiko-fujimori-ya-gestiona-con-el-mef-adelanto-de-bonos-a-familias-afectadas-por-inundaciones/": {
    "checked_at": "2026-11-28T17:54:31.443902-05:00",
@@ -3705,6 +3705,14 @@
    "input_tokens": 2211,
    "output_tokens": 38,
    "run": "2026-11-29T07:45-05:00",
+   "status": "success"
+  },
+  {
+   "cost_usd": 0.0003876,
+   "day": "2026-11-29",
+   "input_tokens": 3626,
+   "output_tokens": 50,
+   "run": "2026-11-29T08:15-05:00",
    "status": "success"
   }
  ],
