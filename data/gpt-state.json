@@ -1964,6 +1964,16 @@
    "text_sha": "ba9497c1112706618985a20dada5ea8a8e6c8613fa2508f91a4699b70919c416",
    "title": "Adulta mayor muere tras falta de atención en Piura: ambulancia no llegó a su casa por inundaciones"
   },
+  "https://larepublica.pe/sociedad/2026/11/28/emergencia-en-piura-hallan-motobombas-sin-operarios-ni-conexion-en-zona-inundada-de-san-ramon-mientras-familias-pierden-mercaderia-y-enseres-2093728": {
+   "checked_at": "2026-11-28T20:24:50.901520-05:00",
+   "extraction": {
+    "incidents": []
+   },
+   "model": "gpt-6-luna",
+   "published_at": "2026-11-29T01:17:13+00:00",
+   "text_sha": "610b4cec4386216ca3d3bee6d686868ce29b7b40975f5e9ca48163bbb22577c3",
+   "title": "Emergencia en Piura: hallan motobombas sin operarios ni conexión en zona inundada de San Ramón mientras familias pierden mercadería y enseres"
+  },
   "https://larepublica.pe/sociedad/2026/11/28/lluvias-extremas-en-piura-dejan-mas-de-2000-familias-damnificadas-y-calles-inundadas-emergencia-ya-cobro-una-vida-325752": {
    "checked_at": "2026-11-28T17:25:36.953962-05:00",
    "extraction": {
@@ -3633,6 +3643,14 @@
    "input_tokens": 1626,
    "output_tokens": 42,
    "run": "2026-11-28T17:54-05:00",
+   "status": "success"
+  },
+  {
+   "cost_usd": 0.000219,
+   "day": "2026-11-28",
+   "input_tokens": 1965,
+   "output_tokens": 45,
+   "run": "2026-11-28T20:24-05:00",
    "status": "success"
   }
  ],
