@@ -248,6 +248,16 @@
    "text_sha": "776a6a393d8fc0a0b85ed2da177aa83e0b1ef01e014f7114adcacce7cff7abbf",
    "title": "Oleaje anómalo causa daños e inunda viviendas en Colán: advierten incremento de intensidad"
   },
+  "https://andina.pe/agencia/noticia-piura-evacuaran-aguas-viviendas-inundadas-y-emitiran-decreto-sobre-manejo-del-sare-1102009.aspx": {
+   "checked_at": "2026-11-30T14:47:27.753839-05:00",
+   "extraction": {
+    "incidents": []
+   },
+   "model": "gpt-6-luna",
+   "published_at": "2026-11-30T14:18:00-05:00",
+   "text_sha": "b404ced945ad81435b41b473e7258f594d62bc4c36d5f0847ca1ce101b669966",
+   "title": "Piura: evacuarán aguas de viviendas inundadas y emitirán decreto sobre el manejo del SARE"
+  },
   "https://andina.pe/agencia/noticia-piura-soporta-ahora-una-lluvia-torrencial-inunda-calles-y-afecta-zonas-vulnerables-1101610.aspx": {
    "checked_at": "2026-11-26T18:20:21.282816-05:00",
    "extraction": {
@@ -4051,6 +4061,14 @@
    "input_tokens": 1661,
    "output_tokens": 38,
    "run": "2026-11-30T13:17-05:00",
+   "status": "success"
+  },
+  {
+   "cost_usd": 0.0001214,
+   "day": "2026-11-30",
+   "input_tokens": 994,
+   "output_tokens": 44,
+   "run": "2026-11-30T14:47-05:00",
    "status": "success"
   }
  ],
