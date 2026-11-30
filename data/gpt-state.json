@@ -2738,6 +2738,16 @@
    "text_sha": "a9fbdb7aee58ff93fdbe563353c52ba3205b363d6f75c482f7819a0d39dcbc3d",
    "title": "El papa León XIV expresa solidaridad con las familias afectadas por las inundaciones en el norte de Perú"
   },
+  "https://www.infobae.com/peru/2026/11/30/el-rastro-de-las-inundaciones-en-piura-calles-cubiertas-de-barro-residuos-y-agua-estancada/": {
+   "checked_at": "2026-11-30T13:17:21.567289-05:00",
+   "extraction": {
+    "incidents": []
+   },
+   "model": "gpt-6-luna",
+   "published_at": "2026-11-30T17:46:12Z",
+   "text_sha": "4e5234201e73d44b4e8b889ce79d6432d512b28196af35ba5458971afe824694",
+   "title": "El rastro de las inundaciones en Piura: calles cubiertas de barro, residuos y agua estancada"
+  },
   "https://www.infobae.com/peru/2026/11/30/fiscalia-pone-en-la-mira-al-ministerio-de-vivienda-por-sistemas-de-evacuacion-inactivos-durante-inundaciones-en-piura/": {
    "checked_at": "2026-11-29T19:46:06.553121-05:00",
    "extraction": {
@@ -4033,6 +4043,14 @@
    "input_tokens": 1398,
    "output_tokens": 52,
    "run": "2026-11-30T10:16-05:00",
+   "status": "success"
+  },
+  {
+   "cost_usd": 0.0001851,
+   "day": "2026-11-30",
+   "input_tokens": 1661,
+   "output_tokens": 38,
+   "run": "2026-11-30T13:17-05:00",
    "status": "success"
   }
  ],
