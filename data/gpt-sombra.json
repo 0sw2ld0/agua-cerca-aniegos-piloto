@@ -1,6 +1,40 @@
 {
- "current": [],
- "generated_at": "2026-11-30T07:46:57.854027-05:00",
+ "current": [
+  {
+   "date_status": "publication_day",
+   "day": "2026-11-30",
+   "district": "Chorrillos",
+   "location": "Asentamiento humano Víctor Raúl Haya de la Torre",
+   "matches_review": null,
+   "point": null,
+   "urls": [
+    "https://larepublica.pe/sociedad/2026/11/30/desborde-del-rio-surco-en-chorrillos-inunda-vias-de-los-cedros-y-dificulta-el-transito-2297580"
+   ]
+  },
+  {
+   "date_status": "publication_day",
+   "day": "2026-11-30",
+   "district": "Chorrillos",
+   "location": "Av. Alameda Sur",
+   "matches_review": null,
+   "point": null,
+   "urls": [
+    "https://larepublica.pe/sociedad/2026/11/30/desborde-del-rio-surco-en-chorrillos-inunda-vias-de-los-cedros-y-dificulta-el-transito-2297580"
+   ]
+  },
+  {
+   "date_status": "publication_day",
+   "day": "2026-11-30",
+   "district": "Chorrillos",
+   "location": "Av. Alameda San Marcos",
+   "matches_review": null,
+   "point": null,
+   "urls": [
+    "https://larepublica.pe/sociedad/2026/11/30/desborde-del-rio-surco-en-chorrillos-inunda-vias-de-los-cedros-y-dificulta-el-transito-2297580"
+   ]
+  }
+ ],
+ "generated_at": "2026-11-30T08:17:13.608690-05:00",
  "mode": "shadow_not_published",
  "model": "gpt-6-luna",
  "schema_version": 1,
@@ -379,6 +413,51 @@
    "summary": "Se menciona agua acumulada que será evacuada mediante motobombas y una conexión a un colector en el sector 1.",
    "urls": [
     "https://elcomercio.pe/lima/sucesos/ministerio-de-vivienda-instala-motobombas-en-villa-el-salvador-y-vmt-para-evitar-inundaciones-por-lluvias-fenomeno-el-nino-apuesplan-ultimas-noticia/"
+   ]
+  },
+  "2026-11-30|Chorrillos|asentamiento humano victor raul haya de la torre": {
+   "date_status": "publication_day",
+   "day": "2026-11-30",
+   "district": "Chorrillos",
+   "district_stated": null,
+   "first_seen": "2026-11-30T08:17:13.608690-05:00",
+   "last_seen": "2026-11-30T08:17:13.608690-05:00",
+   "location": "Asentamiento humano Víctor Raúl Haya de la Torre",
+   "point": null,
+   "rule": null,
+   "summary": "El desborde del río Surco dejó agua acumulada en el asentamiento y dificultó la circulación peatonal y vehicular.",
+   "urls": [
+    "https://larepublica.pe/sociedad/2026/11/30/desborde-del-rio-surco-en-chorrillos-inunda-vias-de-los-cedros-y-dificulta-el-transito-2297580"
+   ]
+  },
+  "2026-11-30|Chorrillos|san marco": {
+   "date_status": "publication_day",
+   "day": "2026-11-30",
+   "district": "Chorrillos",
+   "district_stated": null,
+   "first_seen": "2026-11-30T08:17:13.608690-05:00",
+   "last_seen": "2026-11-30T08:17:13.608690-05:00",
+   "location": "Av. Alameda San Marcos",
+   "point": null,
+   "rule": null,
+   "summary": "El agua ocupaba parte de la circulación vehicular a lo largo de aproximadamente tres cuadras.",
+   "urls": [
+    "https://larepublica.pe/sociedad/2026/11/30/desborde-del-rio-surco-en-chorrillos-inunda-vias-de-los-cedros-y-dificulta-el-transito-2297580"
+   ]
+  },
+  "2026-11-30|Chorrillos|sur": {
+   "date_status": "publication_day",
+   "day": "2026-11-30",
+   "district": "Chorrillos",
+   "district_stated": null,
+   "first_seen": "2026-11-30T08:17:13.608690-05:00",
+   "last_seen": "2026-11-30T08:17:13.608690-05:00",
+   "location": "Av. Alameda Sur",
+   "point": null,
+   "rule": null,
+   "summary": "Se reportó acumulación de agua en la avenida, que dificultaba el tránsito.",
+   "urls": [
+    "https://larepublica.pe/sociedad/2026/11/30/desborde-del-rio-surco-en-chorrillos-inunda-vias-de-los-cedros-y-dificulta-el-transito-2297580"
    ]
   }
  }

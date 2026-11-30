@@ -2034,6 +2034,53 @@
    "text_sha": "5027cbdcf81f7a017186a7f547496a28245281c440e1ee9fb31f0838b423e1ef",
    "title": "Piura: mujeres con discapacidad quedan aisladas por inundaciones y denuncian falta de alimentos y medicinas"
   },
+  "https://larepublica.pe/sociedad/2026/11/30/desborde-del-rio-surco-en-chorrillos-inunda-vias-de-los-cedros-y-dificulta-el-transito-2297580": {
+   "checked_at": "2026-11-30T08:17:13.608690-05:00",
+   "extraction": {
+    "incidents": [
+     {
+      "date_quote": "",
+      "date_relation": "unknown",
+      "district": "Chorrillos",
+      "district_quote": "en Chorrillos",
+      "explicit_date": "",
+      "location": "Asentamiento humano Víctor Raúl Haya de la Torre",
+      "location_quote": "el asentamiento humano Víctor Raúl Haya de la Torre",
+      "summary": "El desborde del río Surco dejó agua acumulada en el asentamiento y dificultó la circulación peatonal y vehicular.",
+      "timing": "current",
+      "water_reported": "yes"
+     },
+     {
+      "date_quote": "",
+      "date_relation": "unknown",
+      "district": "Chorrillos",
+      "district_quote": "en Chorrillos",
+      "explicit_date": "",
+      "location": "Av. Alameda Sur",
+      "location_quote": "las avenidas Alameda Sur y Alameda San Marcos",
+      "summary": "Se reportó acumulación de agua en la avenida, que dificultaba el tránsito.",
+      "timing": "current",
+      "water_reported": "yes"
+     },
+     {
+      "date_quote": "",
+      "date_relation": "unknown",
+      "district": "Chorrillos",
+      "district_quote": "en Chorrillos",
+      "explicit_date": "",
+      "location": "Av. Alameda San Marcos",
+      "location_quote": "Alameda San Marcos",
+      "summary": "El agua ocupaba parte de la circulación vehicular a lo largo de aproximadamente tres cuadras.",
+      "timing": "current",
+      "water_reported": "yes"
+     }
+    ]
+   },
+   "model": "gpt-6-luna",
+   "published_at": "2026-11-30T13:09:01+00:00",
+   "text_sha": "abb271c6e96963bc3c23ec1548c45bc66f963aa607662940f595b6b96ba2c380",
+   "title": "Desborde del río Surco, en Chorrillos, inunda vías de Los Cedros y dificulta el tránsito"
+  },
   "https://rpp.pe/lima/actualidad/lloviznas-en-lima-sur-provocan-aniegos-en-villa-maria-del-triunfo-y-villa-el-salvador-noticia-1716004": {
    "checked_at": "2026-11-06T14:41:59.308614-05:00",
    "extraction": {
@@ -3917,6 +3964,14 @@
    "input_tokens": 2495,
    "output_tokens": 41,
    "run": "2026-11-30T01:46-05:00",
+   "status": "success"
+  },
+  {
+   "cost_usd": 0.0004587,
+   "day": "2026-11-30",
+   "input_tokens": 1382,
+   "output_tokens": 641,
+   "run": "2026-11-30T08:17-05:00",
    "status": "success"
   }
  ],
