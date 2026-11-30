@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-30T09:17:03.440582-05:00",
+  "generated_at": "2026-11-30T09:47:10.584583-05:00",
   "coverage": "partial",
   "source_errors": 0,
   "reports": [
@@ -19,6 +19,24 @@
         {
           "name": "larepublica.pe",
           "url": "https://larepublica.pe/sociedad/2026/11/30/desborde-del-rio-surco-en-chorrillos-inunda-vias-de-los-cedros-y-dificulta-el-transito-2297580"
+        }
+      ]
+    },
+    {
+      "id": -3472715283299609,
+      "kind": "publication",
+      "district": "Chorrillos",
+      "location": "Publicación reciente · por verificar",
+      "summary": "Chorrillos: desborde del canal Surco inunda calles de Los Cedros",
+      "date": "2026-11-30",
+      "expires_at": "2026-12-02T14:32:18+00:00",
+      "status": "Fecha del hecho por verificar",
+      "coordinates": null,
+      "precision": "Sin punto verificado",
+      "sources": [
+        {
+          "name": "elcomercio.pe",
+          "url": "https://elcomercio.pe/lima/sucesos/chorrillos-desborde-del-canal-surco-inunda-calles-de-los-cedros-fenomeno-el-nino-ultimas-noticia/"
         }
       ]
     }

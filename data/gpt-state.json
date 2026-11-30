@@ -866,6 +866,41 @@
    "text_sha": "a47053070092e06af29038859aa1e3023e28623f9faf3f32acc4ea78acbf47e2",
    "title": "Calles de Villa El Salvador y distritos de Lima Sur sufren aniegos por lluvias durante la madrugada"
   },
+  "https://elcomercio.pe/lima/sucesos/chorrillos-desborde-del-canal-surco-inunda-calles-de-los-cedros-fenomeno-el-nino-ultimas-noticia/": {
+   "checked_at": "2026-11-30T09:47:11.992744-05:00",
+   "extraction": {
+    "incidents": [
+     {
+      "date_quote": "durante la madrugada de este lunes 30 de noviembre",
+      "date_relation": "same_day_as_publication",
+      "district": "Chorrillos",
+      "district_quote": "en el distrito de Chorrillos",
+      "explicit_date": "",
+      "location": "Alameda Sur",
+      "location_quote": "las avenidas Alameda Sur",
+      "summary": "El desborde del canal inundó esta avenida y el agua acumulada dificultó el tránsito.",
+      "timing": "current",
+      "water_reported": "yes"
+     },
+     {
+      "date_quote": "durante la madrugada de este lunes 30 de noviembre",
+      "date_relation": "same_day_as_publication",
+      "district": "Chorrillos",
+      "district_quote": "en el distrito de Chorrillos",
+      "explicit_date": "",
+      "location": "Alameda San Marcos",
+      "location_quote": "la avenida Alameda San Marcos",
+      "summary": "El aniego se extendió por aproximadamente tres cuadras y afectó el desplazamiento de vehículos, peatones y ciclistas.",
+      "timing": "current",
+      "water_reported": "yes"
+     }
+    ]
+   },
+   "model": "gpt-6-luna",
+   "published_at": "2026-11-30T14:32:18+00:00",
+   "text_sha": "8eed2a0d38193bcbb83577255ce1f00103f577266ed8e296d5cd6628bdec69a6",
+   "title": "Chorrillos: desborde del canal Surco inunda calles de Los Cedros"
+  },
   "https://elcomercio.pe/lima/sucesos/estos-son-los-116-distritos-de-lima-y-callao-expuestos-a-inundaciones-y-huaicos-por-el-nino-costero-que-deben-hacer-las-municipalidades-apuesplan-noticia/": {
    "checked_at": "2026-11-08T10:46:03.660938-05:00",
    "extraction": {
@@ -3972,6 +4007,14 @@
    "input_tokens": 1382,
    "output_tokens": 641,
    "run": "2026-11-30T08:17-05:00",
+   "status": "success"
+  },
+  {
+   "cost_usd": 0.0006089,
+   "day": "2026-11-30",
+   "input_tokens": 1444,
+   "output_tokens": 929,
+   "run": "2026-11-30T09:47-05:00",
    "status": "success"
   }
  ],
