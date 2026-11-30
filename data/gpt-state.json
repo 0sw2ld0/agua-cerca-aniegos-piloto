@@ -615,6 +615,16 @@
    "text_sha": "ef17449b7d2b4866a464208481e64fccb258dddf5eac38c28af0aeeb2c08df77",
    "title": "De 20 grados a calles inundadas: fuerte lluvia golpeo a Juliaca en horas de la tarde"
   },
+  "https://elbuho.pe/2026/11/desborde-de-quebrada-inunda-viviendas-y-bloquea-carretera-en-san-martin-video/": {
+   "checked_at": "2026-11-30T17:47:43.017126-05:00",
+   "extraction": {
+    "incidents": []
+   },
+   "model": "gpt-6-luna",
+   "published_at": "2026-11-30T22:17:15+00:00",
+   "text_sha": "aabaedb2c79c5563c02231c8e8faee2f92db61888dc06153b46b22681d423f80",
+   "title": "Desborde de quebrada inunda viviendas y bloquea carretera en San Martín (VIDEO)"
+  },
   "https://elbuho.pe/2026/11/las-lluvias-e-inundaciones-en-la-arequipa-del-siglo-xviii-y-la-destruccion-que-dejaron-a-su-paso/": {
    "checked_at": "2026-11-22T18:12:12.865751-05:00",
    "extraction": {
@@ -4069,6 +4079,14 @@
    "input_tokens": 994,
    "output_tokens": 44,
    "run": "2026-11-30T14:47-05:00",
+   "status": "success"
+  },
+  {
+   "cost_usd": 0.0001313,
+   "day": "2026-11-30",
+   "input_tokens": 1123,
+   "output_tokens": 38,
+   "run": "2026-11-30T17:47-05:00",
    "status": "success"
   }
  ],
