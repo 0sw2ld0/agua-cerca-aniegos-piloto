@@ -2557,13 +2557,13 @@
    "title": "Ni las mototaxis pueden avanzar con normalidad: lluvias inundan calles de Iquitos durante más de 12 horas"
   },
   "https://www.infobae.com/peru/2026/11/28/emergencia-por-lluvias-extremas-en-vivo-nuevas-precipitaciones-azotan-piura-y-tumbes-y-senamhi-recomienda-evitar-acercarse-a-las-riberas-en-estas-zonas/": {
-   "checked_at": "2026-11-29T17:15:46.349196-05:00",
+   "checked_at": "2026-11-29T19:46:06.553121-05:00",
    "extraction": {
     "incidents": []
    },
    "model": "gpt-6-luna",
    "published_at": "2026-11-28T12:37:51Z",
-   "text_sha": "120a8e2fc668cad18e6ee7eb55db3af5ad4072a255ab2e746d6669d2225e6a11",
+   "text_sha": "3baefccbac71b449e56b281d1b6b0ac4dc548194bb342c7a7fe76de43d50f2c7",
    "title": "Emergencia por lluvias extremas en Piura y Tumbes EN VIVO: más de 400 rescatados y ministros supervisan las zonas inundadas"
   },
   "https://www.infobae.com/peru/2026/11/28/keiko-fujimori-ya-gestiona-con-el-mef-adelanto-de-bonos-a-familias-afectadas-por-inundaciones/": {
@@ -2635,6 +2635,16 @@
    "published_at": "2026-11-29T12:15:47Z",
    "text_sha": "2785b7177cb065dde6aa017bdb64e903bd2ac69be5b49e61cf224fa1c73fe122",
    "title": "¿Quién responde por las inundaciones en Piura? Gobernador respalda su gestión y culpa al Ministerio de Vivienda"
+  },
+  "https://www.infobae.com/peru/2026/11/30/fiscalia-pone-en-la-mira-al-ministerio-de-vivienda-por-sistemas-de-evacuacion-inactivos-durante-inundaciones-en-piura/": {
+   "checked_at": "2026-11-29T19:46:06.553121-05:00",
+   "extraction": {
+    "incidents": []
+   },
+   "model": "gpt-6-luna",
+   "published_at": "2026-11-30T00:13:03Z",
+   "text_sha": "3cfa7e1ec3f4f60540d9bad1ab6f2de8af7fd566d76a4db9e28dcd20863de33c",
+   "title": "Fiscalía pone en la mira al Ministerio de Vivienda por sistemas de evacuación inactivos durante inundaciones en Piura"
   }
  },
  "attempts": [
@@ -3873,6 +3883,22 @@
    "input_tokens": 1350,
    "output_tokens": 41,
    "run": "2026-11-29T19:15-05:00",
+   "status": "success"
+  },
+  {
+   "cost_usd": 0.0002002,
+   "day": "2026-11-29",
+   "input_tokens": 1777,
+   "output_tokens": 45,
+   "run": "2026-11-29T19:46-05:00",
+   "status": "success"
+  },
+  {
+   "cost_usd": 0.0004135,
+   "day": "2026-11-29",
+   "input_tokens": 3760,
+   "output_tokens": 75,
+   "run": "2026-11-29T19:46-05:00",
    "status": "success"
   }
  ],
