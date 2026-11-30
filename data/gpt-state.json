@@ -348,6 +348,16 @@
    "text_sha": "e0c1d9aa3e950d8c2bb4d1ed01d7c1f3c4aac5015e0b8a11dfd9f266f8339fec",
    "title": "Indeci acusa a alcaldes de Piura de no activar motobombas a tiempo durante las inundaciones: \"Es omisión de funciones\""
   },
+  "https://caretas.pe/nacional/papa-leon-xiv-expresa-solidaridad-con-damnificados-por-las-lluvias-e-inundaciones-en-piura-y-tumbes/": {
+   "checked_at": "2026-11-30T10:16:58.217229-05:00",
+   "extraction": {
+    "incidents": []
+   },
+   "model": "gpt-6-luna",
+   "published_at": "2026-11-30T13:51:27+00:00",
+   "text_sha": "c7561f8ccb1b2c586ab67b6bd1fa8aa031d77a584894183090d6eb460e0de8f5",
+   "title": "Papa León XIV expresa solidaridad con damnificados por las lluvias e inundaciones en Piura y Tumbes"
+  },
   "https://caretas.pe/politica/keiko-fujimori-viaja-a-piura-y-anuncia-bonos-para-afectados-por-las-inundaciones/": {
    "checked_at": "2026-11-28T09:53:21.486435-05:00",
    "extraction": {
@@ -4015,6 +4025,14 @@
    "input_tokens": 1444,
    "output_tokens": 929,
    "run": "2026-11-30T09:47-05:00",
+   "status": "success"
+  },
+  {
+   "cost_usd": 0.0001658,
+   "day": "2026-11-30",
+   "input_tokens": 1398,
+   "output_tokens": 52,
+   "run": "2026-11-30T10:16-05:00",
    "status": "success"
   }
  ],
