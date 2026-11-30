@@ -2024,6 +2024,16 @@
    "text_sha": "0de51643d80587ea2eba6fd136a4a21316beffd50a8cbddec94bca7ef8ddeffe",
    "title": "Irresponsabilidad en medio de las inundaciones en Piura: Cae chofer ebrio que destrozó tubería de drenaje en el cruce de las avenidas Cáceres y Mujica"
   },
+  "https://larepublica.pe/sociedad/2026/11/29/piura-mujeres-con-discapacidad-quedan-aisladas-por-inundaciones-y-denuncian-falta-de-alimentos-y-medicinas-2077415": {
+   "checked_at": "2026-11-29T19:15:53.010818-05:00",
+   "extraction": {
+    "incidents": []
+   },
+   "model": "gpt-6-luna",
+   "published_at": "2026-11-29T23:45:40+00:00",
+   "text_sha": "5027cbdcf81f7a017186a7f547496a28245281c440e1ee9fb31f0838b423e1ef",
+   "title": "Piura: mujeres con discapacidad quedan aisladas por inundaciones y denuncian falta de alimentos y medicinas"
+  },
   "https://rpp.pe/lima/actualidad/lloviznas-en-lima-sur-provocan-aniegos-en-villa-maria-del-triunfo-y-villa-el-salvador-noticia-1716004": {
    "checked_at": "2026-11-06T14:41:59.308614-05:00",
    "extraction": {
@@ -3855,6 +3865,14 @@
    "input_tokens": 1243,
    "output_tokens": 37,
    "run": "2026-11-29T18:16-05:00",
+   "status": "success"
+  },
+  {
+   "cost_usd": 0.0001555,
+   "day": "2026-11-29",
+   "input_tokens": 1350,
+   "output_tokens": 41,
+   "run": "2026-11-29T19:15-05:00",
    "status": "success"
   }
  ],
