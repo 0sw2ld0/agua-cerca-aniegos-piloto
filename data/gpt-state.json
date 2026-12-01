@@ -2788,6 +2788,16 @@
    "text_sha": "3cfa7e1ec3f4f60540d9bad1ab6f2de8af7fd566d76a4db9e28dcd20863de33c",
    "title": "Fiscalía pone en la mira al Ministerio de Vivienda por sistemas de evacuación inactivos durante inundaciones en Piura"
   },
+  "https://www.infobae.com/peru/2026/12/01/lluvias-en-piura-oefa-evalua-riesgos-ambientales-tras-inundaciones-y-pide-explicaciones-por-colapso-del-alcantarillado/": {
+   "checked_at": "2026-11-30T22:17:42.182533-05:00",
+   "extraction": {
+    "incidents": []
+   },
+   "model": "gpt-6-luna",
+   "published_at": "2026-12-01T02:54:49Z",
+   "text_sha": "75403ecda69dbe68dce45c197a4738a7b9817be4dab9a2aa14fc23638edea803",
+   "title": "Lluvias en Piura: OEFA evalúa riesgos ambientales tras inundaciones y pide explicaciones por colapso del alcantarillado"
+  },
   "https://www.infobae.com/peru/2026/12/01/no-somos-adivinos-ministro-de-vivienda-queda-en-aprietos-por-inundaciones-en-piura-y-rafael-belaunde-le-quita-microfono/": {
    "checked_at": "2026-11-30T20:17:39.064530-05:00",
    "extraction": {
@@ -4123,6 +4133,14 @@
    "input_tokens": 1643,
    "output_tokens": 172,
    "run": "2026-11-30T20:17-05:00",
+   "status": "success"
+  },
+  {
+   "cost_usd": 0.0001849,
+   "day": "2026-11-30",
+   "input_tokens": 1644,
+   "output_tokens": 41,
+   "run": "2026-11-30T22:17-05:00",
    "status": "success"
   }
  ],
