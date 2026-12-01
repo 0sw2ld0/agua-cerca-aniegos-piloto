@@ -1,39 +1,8 @@
 {
  "schema_version": 1,
  "fuente": "https://portal.indeci.gob.pe/emergencias/",
- "generated_at": "2026-12-01T12:19:39.430227-05:00",
- "reportes": [
-  {
-   "url": "https://portal.indeci.gob.pe/emergencias/reporte-preliminar-n-1194-30-11-2026-coen-indeci-0610-horas-inundacion-por-desborde-de-rio-en-el-distrito-de-chorrillos-lima/",
-   "titulo": "REPORTE COMPLEMENTARIO N.° 16706 – 30/11/2026 / COEN – INDECI / 18:18 HORAS (REPORTE N° 1) INUNDACIÓN POR DESBORDE DE RÍO EN EL DISTRITO DE CHORRILLOS – LIMA",
-   "tipo": "complementario",
-   "numero": "16706",
-   "reporte_n": 1,
-   "fecha": "2026-11-30T18:18:00-05:00",
-   "evento": "Inundación por desborde de río",
-   "distrito": "Chorrillos",
-   "pdf": "https://portal.indeci.gob.pe/wp-content/uploads/2026/11/REPORTE-COMPLEMENTARIO-N.º-16706-30NOV2026-INUNDACIÓN-POR-DESBORDE-DE-RÍO-EN-EL-DISTRITO-DE-CHORRILLOS-LIMA-1.pdf",
-   "lugares": 1
-  }
- ],
- "incidentes": [
-  {
-   "coordinates": null,
-   "day": "2026-11-30",
-   "district": "Chorrillos",
-   "key": "indeci-a4dd1200fb-distrito",
-   "location": "Chorrillos · ver reporte",
-   "origen": "indeci",
-   "precision": "Sin lugar específico en el reporte",
-   "seccion": "distrito",
-   "sources": [
-    {
-     "name": "COEN-INDECI · Reporte 16706, 30/11 18:18",
-     "url": "https://portal.indeci.gob.pe/emergencias/reporte-preliminar-n-1194-30-11-2026-coen-indeci-0610-horas-inundacion-por-desborde-de-rio-en-el-distrito-de-chorrillos-lima/"
-    }
-   ],
-   "summary": "Reporte complementario N.º 16706 del COEN-INDECI (30/11 18:18): inundación por desborde de río en Chorrillos."
-  }
- ],
+ "generated_at": "2026-12-01T12:49:17.927080-05:00",
+ "reportes": [],
+ "incidentes": [],
  "errores": []
 }
