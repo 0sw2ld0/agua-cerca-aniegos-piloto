@@ -1,11 +1,4 @@
 {
- "https://andina.pe/agencia/noticia-inundaciones-lluvias-y-rios-desbordados-golpean-ecuador-visperas-elecciones-locales-1101848.aspx": {
-  "first_seen": "2026-11-28T20:22:53.227930-05:00",
-  "kind": "publisher",
-  "published_at": "2026-11-28T19:53:31-05:00",
-  "title": "Inundaciones, lluvias y ríos desbordados golpean Ecuador en vísperas de elecciones locales",
-  "url": "https://andina.pe/agencia/noticia-inundaciones-lluvias-y-rios-desbordados-golpean-ecuador-visperas-elecciones-locales-1101848.aspx"
- },
  "https://andina.pe/agencia/noticia-ministerio-salud-supervisa-respuesta-sanitaria-piura-ante-lluvias-e-inundaciones-1101850.aspx": {
   "first_seen": "2026-11-28T21:23:02.806805-05:00",
   "kind": "publisher",
@@ -152,5 +145,12 @@
   "published_at": "2026-11-30T00:17:46+00:00",
   "title": "Fiscalía pone en la mira al Ministerio de Vivienda por sistemas de evacuación inactivos durante inundaciones en Piura",
   "url": "https://www.infobae.com/peru/2026/11/30/fiscalia-pone-en-la-mira-al-ministerio-de-vivienda-por-sistemas-de-evacuacion-inactivos-durante-inundaciones-en-piura/"
+ },
+ "https://www.infobae.com/peru/2026/12/01/no-somos-adivinos-ministro-de-vivienda-queda-en-aprietos-por-inundaciones-en-piura-y-rafael-belaunde-le-quita-microfono/": {
+  "first_seen": "2026-11-30T20:16:39.359862-05:00",
+  "kind": "publisher",
+  "published_at": "2026-12-01T01:14:50+00:00",
+  "title": "“No somos adivinos”: ministro de Vivienda responde sobre inundaciones en Piura y Rafael Belaúnde le quita micrófono",
+  "url": "https://www.infobae.com/peru/2026/12/01/no-somos-adivinos-ministro-de-vivienda-queda-en-aprietos-por-inundaciones-en-piura-y-rafael-belaunde-le-quita-microfono/"
  }
 }

@@ -2787,6 +2787,16 @@
    "published_at": "2026-11-30T00:13:03Z",
    "text_sha": "3cfa7e1ec3f4f60540d9bad1ab6f2de8af7fd566d76a4db9e28dcd20863de33c",
    "title": "Fiscalía pone en la mira al Ministerio de Vivienda por sistemas de evacuación inactivos durante inundaciones en Piura"
+  },
+  "https://www.infobae.com/peru/2026/12/01/no-somos-adivinos-ministro-de-vivienda-queda-en-aprietos-por-inundaciones-en-piura-y-rafael-belaunde-le-quita-microfono/": {
+   "checked_at": "2026-11-30T20:17:39.064530-05:00",
+   "extraction": {
+    "incidents": []
+   },
+   "model": "gpt-6-luna",
+   "published_at": "2026-12-01T01:05:16Z",
+   "text_sha": "b4efa4c3a3d327163719b9d5188eb021ece16ec3078201b575a217742dabec96",
+   "title": "“No somos adivinos”: ministro de Vivienda responde sobre inundaciones en Piura y Rafael Belaúnde le quita micrófono"
   }
  },
  "attempts": [
@@ -4105,6 +4115,14 @@
    "input_tokens": 1911,
    "output_tokens": 59,
    "run": "2026-11-30T19:17-05:00",
+   "status": "success"
+  },
+  {
+   "cost_usd": 0.0002503,
+   "day": "2026-11-30",
+   "input_tokens": 1643,
+   "output_tokens": 172,
+   "run": "2026-11-30T20:17-05:00",
    "status": "success"
   }
  ],
