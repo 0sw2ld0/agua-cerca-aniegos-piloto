@@ -1,6 +1,17 @@
 {
  "current": [
   {
+   "date_status": "stated",
+   "day": "2026-12-01",
+   "district": "Villa El Salvador",
+   "location": "Exteriores del Hospital de la Solidaridad",
+   "matches_review": null,
+   "point": null,
+   "urls": [
+    "https://larepublica.pe/sociedad/2026/12/01/intensas-lloviznas-azotan-lima-y-provocan-aniegos-en-las-principales-avenidas-de-villa-el-salvador-46826"
+   ]
+  },
+  {
    "date_status": "publication_day",
    "day": "2026-11-30",
    "district": "Chorrillos",
@@ -36,7 +47,7 @@
    ]
   }
  ],
- "generated_at": "2026-12-01T15:19:30.593258-05:00",
+ "generated_at": "2026-12-01T15:49:43.909528-05:00",
  "mode": "shadow_not_published",
  "model": "gpt-6-luna",
  "schema_version": 1,
@@ -423,7 +434,7 @@
    "district": "Chorrillos",
    "district_stated": null,
    "first_seen": "2026-11-30T08:17:13.608690-05:00",
-   "last_seen": "2026-12-01T15:19:30.593258-05:00",
+   "last_seen": "2026-12-01T15:49:43.909528-05:00",
    "location": "Asentamiento humano Víctor Raúl Haya de la Torre",
    "point": null,
    "rule": null,
@@ -438,7 +449,7 @@
    "district": "Chorrillos",
    "district_stated": null,
    "first_seen": "2026-11-30T08:17:13.608690-05:00",
-   "last_seen": "2026-12-01T15:19:30.593258-05:00",
+   "last_seen": "2026-12-01T15:49:43.909528-05:00",
    "location": "Av. Alameda San Marcos",
    "point": null,
    "rule": null,
@@ -454,7 +465,7 @@
    "district": "Chorrillos",
    "district_stated": null,
    "first_seen": "2026-11-30T08:17:13.608690-05:00",
-   "last_seen": "2026-12-01T15:19:30.593258-05:00",
+   "last_seen": "2026-12-01T15:49:43.909528-05:00",
    "location": "Av. Alameda Sur",
    "point": null,
    "rule": null,
@@ -462,6 +473,21 @@
    "urls": [
     "https://elcomercio.pe/lima/sucesos/chorrillos-desborde-del-canal-surco-inunda-calles-de-los-cedros-fenomeno-el-nino-ultimas-noticia/",
     "https://larepublica.pe/sociedad/2026/11/30/desborde-del-rio-surco-en-chorrillos-inunda-vias-de-los-cedros-y-dificulta-el-transito-2297580"
+   ]
+  },
+  "2026-12-01|Villa El Salvador|hospital de la solidaridad": {
+   "date_status": "stated",
+   "day": "2026-12-01",
+   "district": "Villa El Salvador",
+   "district_stated": null,
+   "first_seen": "2026-12-01T15:49:43.909528-05:00",
+   "last_seen": "2026-12-01T15:49:43.909528-05:00",
+   "location": "Exteriores del Hospital de la Solidaridad",
+   "point": null,
+   "rule": "landmark",
+   "summary": "Se reportó agua acumulada en los exteriores del hospital, que se secó rápidamente tras labores de limpieza y la salida del sol.",
+   "urls": [
+    "https://larepublica.pe/sociedad/2026/12/01/intensas-lloviznas-azotan-lima-y-provocan-aniegos-en-las-principales-avenidas-de-villa-el-salvador-46826"
    ]
   }
  }

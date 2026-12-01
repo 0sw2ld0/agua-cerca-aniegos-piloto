@@ -2183,6 +2183,10 @@
    "precision": "Referencia: colegio según OpenStreetMap, no el lugar exacto del agua",
    "reason": "verified"
   },
+  "villa el salvador|exteriores del hospital de la solidaridad": {
+   "checked_at": "2026-12-01T15:49:43.909528-05:00",
+   "reason": "landmark_not_found"
+  },
   "villa el salvador|frente al hospital de emergencia de villa el salvador": {
    "checked_at": "2026-11-06T15:13:37.015166-05:00",
    "evidence": "OSM: hospital emergencia villa salvador en Villa El Salvador",

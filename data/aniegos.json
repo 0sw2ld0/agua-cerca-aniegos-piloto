@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T15:19:29.362740-05:00",
+  "generated_at": "2026-12-01T15:49:42.421638-05:00",
   "coverage": "partial",
   "source_errors": 0,
   "reports": [
@@ -11,7 +11,7 @@
       "location": "Publicación reciente · por verificar",
       "summary": "Intensas lloviznas azotan Lima y provocan aniegos en las principales avenidas de Villa El Salvador",
       "date": "2026-12-01",
-      "expires_at": "2026-12-03T13:32:36+00:00",
+      "expires_at": "2026-12-03T20:39:52+00:00",
       "status": "Fecha del hecho por verificar",
       "coordinates": null,
       "precision": "Sin punto verificado",

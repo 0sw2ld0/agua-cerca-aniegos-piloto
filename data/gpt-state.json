@@ -696,13 +696,13 @@
    "title": "Video viral de inundaciones en Tumbes corresponde a abril de 2025 y no a la emergencia actual"
   },
   "https://elbuho.pe/2026/12/no-somos-adivinos-la-desatinada-respuesta-del-ministro-de-vivienda-ante-las-criticas-por-la-respuesta-del-gobierno-a-las-inundaciones-en-piura-video/": {
-   "checked_at": "2026-12-01T11:49:30.580913-05:00",
+   "checked_at": "2026-12-01T15:49:43.909528-05:00",
    "extraction": {
     "incidents": []
    },
    "model": "gpt-6-luna",
    "published_at": "2026-12-01T16:35:26+00:00",
-   "text_sha": "f72e4c3aa40c9015acb3a90d0053fd6c9cc504610ea6156fa9423e815beace4c",
+   "text_sha": "db5a61565aa49407dabfb5e101c10adb156ad9ba4a1997e2ae0c7cd2a5bd2174",
    "title": "«No somos adivinos»: La desatinada respuesta del ministro de Vivienda ante las críticas por la respuesta del gobierno a las inundaciones en Piura (VIDEO)"
   },
   "https://elcomercio.pe/lima/fenomeno-el-nino-como-funciona-la-tecnologia-que-permite-identificar-inundaciones-y-zonas-que-necesitan-ayuda-urgente-apuesplan-noticia/": {
@@ -2187,26 +2187,38 @@
    "title": "Piura y Tumbes vuelven a sufrir por las lluvias: viviendas inundadas, vías afectadas y pérdidas de hasta S/15.000 millones"
   },
   "https://larepublica.pe/sociedad/2026/12/01/intensas-lloviznas-azotan-lima-y-provocan-aniegos-en-las-principales-avenidas-de-villa-el-salvador-46826": {
-   "checked_at": "2026-12-01T08:48:50.960329-05:00",
+   "checked_at": "2026-12-01T15:49:43.909528-05:00",
    "extraction": {
     "incidents": [
      {
-      "date_quote": "desde la madrugada de este martes 1 de diciembre",
-      "date_relation": "same_day_as_publication",
+      "date_quote": "este martes 1 de diciembre",
+      "date_relation": "explicit_date",
       "district": "Villa El Salvador",
-      "district_quote": "en Villa El Salvador",
-      "explicit_date": "",
+      "district_quote": "En Villa El Salvador",
+      "explicit_date": "2026-12-01",
       "location": "Av. Mateo Pumacahua con Av. Unión",
       "location_quote": "el cruce de las avenidas Mateo Pumacahua y Unión",
-      "summary": "La acumulación de agua en el cruce dificulta el tránsito; la municipalidad desplegó equipos para evacuarla.",
+      "summary": "El agua se empozó en el cruce y dificultó el tránsito; la municipalidad desplegó equipos para evacuarla.",
+      "timing": "current",
+      "water_reported": "yes"
+     },
+     {
+      "date_quote": "este martes 1 de diciembre",
+      "date_relation": "explicit_date",
+      "district": "Villa El Salvador",
+      "district_quote": "también en Villa El Salvador",
+      "explicit_date": "2026-12-01",
+      "location": "Exteriores del Hospital de la Solidaridad",
+      "location_quote": "en los exteriores del Hospital de la Solidaridad",
+      "summary": "Se reportó agua acumulada en los exteriores del hospital, que se secó rápidamente tras labores de limpieza y la salida del sol.",
       "timing": "current",
       "water_reported": "yes"
      }
     ]
    },
    "model": "gpt-6-luna",
-   "published_at": "2026-12-01T13:32:36+00:00",
-   "text_sha": "81b250e807fc525cd8ed45f9753b9367d9585525b9852016dedb7752a8c8283b",
+   "published_at": "2026-12-01T20:39:52+00:00",
+   "text_sha": "39343682fd9e34371f6c26fc8109e471c5f094c20210b22c1ed1577f136f6fa8",
    "title": "Intensas lloviznas azotan Lima y provocan aniegos en las principales avenidas de Villa El Salvador"
   },
   "https://rpp.pe/lima/actualidad/lloviznas-en-lima-sur-provocan-aniegos-en-villa-maria-del-triunfo-y-villa-el-salvador-noticia-1716004": {
@@ -4252,6 +4264,22 @@
    "input_tokens": 1401,
    "output_tokens": 63,
    "run": "2026-12-01T12:19-05:00",
+   "status": "success"
+  },
+  {
+   "cost_usd": 0.0004659,
+   "day": "2026-12-01",
+   "input_tokens": 1499,
+   "output_tokens": 632,
+   "run": "2026-12-01T15:49-05:00",
+   "status": "success"
+  },
+  {
+   "cost_usd": 0.0001417,
+   "day": "2026-12-01",
+   "input_tokens": 1197,
+   "output_tokens": 44,
+   "run": "2026-12-01T15:49-05:00",
    "status": "success"
   }
  ],
