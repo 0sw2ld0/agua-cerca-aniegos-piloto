@@ -2331,6 +2331,16 @@
    "text_sha": "88439e232ad70c0d48ace77314f565a2c3452610b1bdbcbaa9dbe0e20be55668",
    "title": "Defensoría del Pueblo despliega personal en Lima Sur para verificar atención de aniegos y limpieza pública"
   },
+  "https://www.defensoria.gob.pe/defensoria-del-pueblo-exige-operatividad-permanente-y-personal-tecnico-en-los-cinco-sares-de-piura-para-prevenir-nuevas-inundaciones/": {
+   "checked_at": "2026-11-30T22:47:58.847580-05:00",
+   "extraction": {
+    "incidents": []
+   },
+   "model": "gpt-6-luna",
+   "published_at": "2026-12-01T03:36:05+00:00",
+   "text_sha": "e7da8f0bb2efbfd388c1e171124e4e32b04bca2c13151cf25e0eef6ad188b3bd",
+   "title": "Defensoría del Pueblo exige operatividad permanente y personal técnico en los cinco SARES de Piura para prevenir nuevas inundaciones"
+  },
   "https://www.defensoria.gob.pe/defensoria-del-pueblo-llama-la-atencion-a-las-autoridades-y-servidores-publicos-por-falta-de-coordinacion-que-impidio-operacion-oportuna-de-motobombas-provocando-inundaciones-y-aniegos-que-afectan-a-m/": {
    "checked_at": "2026-11-27T12:21:59.912668-05:00",
    "extraction": {
@@ -4141,6 +4151,14 @@
    "input_tokens": 1644,
    "output_tokens": 41,
    "run": "2026-11-30T22:17-05:00",
+   "status": "success"
+  },
+  {
+   "cost_usd": 0.0001577,
+   "day": "2026-11-30",
+   "input_tokens": 1387,
+   "output_tokens": 38,
+   "run": "2026-11-30T22:47-05:00",
    "status": "success"
   }
  ],
