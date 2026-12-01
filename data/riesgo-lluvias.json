@@ -1,9 +1,29 @@
 {
  "schema_version": 1,
  "fuente": "CENEPRED / SIGRID",
- "generated_at": "2026-12-01T16:49:37.729183-05:00",
+ "generated_at": "2026-12-01T17:19:49.046716-05:00",
  "lista": "https://sigrid.cenepred.gob.pe/sigridv3/escenarios/lbam",
  "escenarios": [
+  {
+   "id": "1151",
+   "aviso": "493",
+   "ambito": "COSTA SUR",
+   "inicio": "2026-12-01T00:00:00-05:00",
+   "fin": "2026-12-03T00:00:00-05:00",
+   "documento": "https://sigrid.cenepred.gob.pe/sigridv3/documento/23704",
+   "estado": "vigente",
+   "distritos": 25,
+   "niveles": {
+    "Bajo": 10,
+    "Medio": 15
+   },
+   "descargado": "2026-12-01T17:19:49.046716-05:00",
+   "departamentos": [
+    "AREQUIPA",
+    "MOQUEGUA",
+    "TACNA"
+   ]
+  },
   {
    "id": "1150",
    "aviso": "491",
