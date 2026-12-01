@@ -298,6 +298,16 @@
    "text_sha": "d96d6fd29d756abb4e37f89428f744cf25d0dbfd1e51df5c6c525162becde77c",
    "title": "Presidenta anuncia obras de etapa IV del Proyecto de Agua y Alcantarillado de Juliaca"
   },
+  "https://andina.pe/agencia/noticia-san-martin-lluvia-intensa-tarapoto-provoca-inundaciones-y-desborde-del-rio-shilcayo-1102106.aspx": {
+   "checked_at": "2026-12-01T09:18:48.356162-05:00",
+   "extraction": {
+    "incidents": []
+   },
+   "model": "gpt-6-luna",
+   "published_at": "2026-12-01T08:47:00-05:00",
+   "text_sha": "07cdae885fa8f4b0a139b675aea24b39981a030ab9e3913e25250a1cbd6db1cf",
+   "title": "San Martín: lluvia intensa en Tarapoto provoca inundaciones y el desborde del río Shilcayo"
+  },
   "https://andina.pe/agencia/noticia-tumbes-lluvia-intensa-10-horas-inunda-casas-y-provoca-colapso-del-cerco-villa-naval-1101506.aspx": {
    "checked_at": "2026-11-26T08:19:23.426377-05:00",
    "extraction": {
@@ -4190,6 +4200,14 @@
    "input_tokens": 1379,
    "output_tokens": 332,
    "run": "2026-12-01T08:48-05:00",
+   "status": "success"
+  },
+  {
+   "cost_usd": 0.0001194,
+   "day": "2026-12-01",
+   "input_tokens": 974,
+   "output_tokens": 44,
+   "run": "2026-12-01T09:18-05:00",
    "status": "success"
   }
  ],
