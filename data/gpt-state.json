@@ -1320,6 +1320,16 @@
    "text_sha": "6110a72b8f5e0213a2cf83235535bf8f657fb5c6078c0a6f1922a13c6418c1f5",
    "title": "Inundaciones en Piura: una anciana fallece en Urb. Ignacio Merino mientras familias siguen atrapadas por aniegos"
   },
+  "https://elcomercio.pe/peru/piura/lluvias-en-piura-mercadillo-de-sullana-queda-inundado-y-colapsan-20-viviendas-en-la-molina-2-fenomeno-el-nino-ultimas-noticia/": {
+   "checked_at": "2026-12-01T12:19:47.626686-05:00",
+   "extraction": {
+    "incidents": []
+   },
+   "model": "gpt-6-luna",
+   "published_at": "2026-12-01T17:02:04+00:00",
+   "text_sha": "eb4ecdd71a0b2f78cd20b44ea90befebcf7221c8f9ecc7b17f4d4b0b1ecad92f",
+   "title": "Lluvias en Piura: mercadillo de Sullana queda inundado y colapsan 20 viviendas en La Molina 2"
+  },
   "https://elcomercio.pe/peru/piura/piura-amanece-este-domingo-con-calles-y-comercios-inundados-tras-las-fuertes-lluvias-ultimas-noticia/": {
    "checked_at": "2026-11-29T10:15:30.318663-05:00",
    "extraction": {
@@ -4234,6 +4244,14 @@
    "input_tokens": 1222,
    "output_tokens": 50,
    "run": "2026-12-01T11:49-05:00",
+   "status": "success"
+  },
+  {
+   "cost_usd": 0.0001716,
+   "day": "2026-12-01",
+   "input_tokens": 1401,
+   "output_tokens": 63,
+   "run": "2026-12-01T12:19-05:00",
    "status": "success"
   }
  ],
