@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T08:18:44.590034-05:00",
+  "generated_at": "2026-12-01T08:48:49.453022-05:00",
   "coverage": "partial",
   "source_errors": 0,
   "reports": [
@@ -19,6 +19,24 @@
         {
           "name": "COEN-INDECI · Reporte 16706, 30/11 18:18",
           "url": "https://portal.indeci.gob.pe/emergencias/reporte-preliminar-n-1194-30-11-2026-coen-indeci-0610-horas-inundacion-por-desborde-de-rio-en-el-distrito-de-chorrillos-lima/"
+        }
+      ]
+    },
+    {
+      "id": -3411206339378462,
+      "kind": "publication",
+      "district": "Villa El Salvador",
+      "location": "Publicación reciente · por verificar",
+      "summary": "Intensas lloviznas azotan Lima y provocan aniegos en las principales avenidas de Villa El Salvador",
+      "date": "2026-12-01",
+      "expires_at": "2026-12-03T13:32:36+00:00",
+      "status": "Fecha del hecho por verificar",
+      "coordinates": null,
+      "precision": "Sin punto verificado",
+      "sources": [
+        {
+          "name": "larepublica.pe",
+          "url": "https://larepublica.pe/sociedad/2026/12/01/intensas-lloviznas-azotan-lima-y-provocan-aniegos-en-las-principales-avenidas-de-villa-el-salvador-46826"
         }
       ]
     },

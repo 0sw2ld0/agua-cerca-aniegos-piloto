@@ -2156,6 +2156,29 @@
    "text_sha": "f4b4312f52b2c50d2d406cdaa5a8ed0b9f764e83be2e1fc164150b7ff89c1044",
    "title": "Piura y Tumbes vuelven a sufrir por las lluvias: viviendas inundadas, vías afectadas y pérdidas de hasta S/15.000 millones"
   },
+  "https://larepublica.pe/sociedad/2026/12/01/intensas-lloviznas-azotan-lima-y-provocan-aniegos-en-las-principales-avenidas-de-villa-el-salvador-46826": {
+   "checked_at": "2026-12-01T08:48:50.960329-05:00",
+   "extraction": {
+    "incidents": [
+     {
+      "date_quote": "desde la madrugada de este martes 1 de diciembre",
+      "date_relation": "same_day_as_publication",
+      "district": "Villa El Salvador",
+      "district_quote": "en Villa El Salvador",
+      "explicit_date": "",
+      "location": "Av. Mateo Pumacahua con Av. Unión",
+      "location_quote": "el cruce de las avenidas Mateo Pumacahua y Unión",
+      "summary": "La acumulación de agua en el cruce dificulta el tránsito; la municipalidad desplegó equipos para evacuarla.",
+      "timing": "current",
+      "water_reported": "yes"
+     }
+    ]
+   },
+   "model": "gpt-6-luna",
+   "published_at": "2026-12-01T13:32:36+00:00",
+   "text_sha": "81b250e807fc525cd8ed45f9753b9367d9585525b9852016dedb7752a8c8283b",
+   "title": "Intensas lloviznas azotan Lima y provocan aniegos en las principales avenidas de Villa El Salvador"
+  },
   "https://rpp.pe/lima/actualidad/lloviznas-en-lima-sur-provocan-aniegos-en-villa-maria-del-triunfo-y-villa-el-salvador-noticia-1716004": {
    "checked_at": "2026-11-06T14:41:59.308614-05:00",
    "extraction": {
@@ -4159,6 +4182,14 @@
    "input_tokens": 1387,
    "output_tokens": 38,
    "run": "2026-11-30T22:47-05:00",
+   "status": "success"
+  },
+  {
+   "cost_usd": 0.0003039,
+   "day": "2026-12-01",
+   "input_tokens": 1379,
+   "output_tokens": 332,
+   "run": "2026-12-01T08:48-05:00",
    "status": "success"
   }
  ],
