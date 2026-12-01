@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "fuente": "CENEPRED / SIGRID",
- "generated_at": "2026-11-30T23:47:54.088223-05:00",
+ "generated_at": "2026-12-01T00:17:52.471427-05:00",
  "lista": "https://sigrid.cenepred.gob.pe/sigridv3/escenarios/lbam",
  "escenarios": [
   {
@@ -11,7 +11,7 @@
    "inicio": "2026-12-01T00:00:00-05:00",
    "fin": "2026-12-03T00:00:00-05:00",
    "documento": "https://sigrid.cenepred.gob.pe/sigridv3/documento/23629",
-   "estado": "proximo",
+   "estado": "vigente",
    "distritos": 44,
    "niveles": {
     "Alto": 17,
@@ -62,25 +62,6 @@
     "PIURA",
     "PUNO",
     "TUMBES"
-   ]
-  },
-  {
-   "id": "1148",
-   "aviso": "487",
-   "ambito": "COSTA SUR",
-   "inicio": "2026-11-28T00:00:00-05:00",
-   "fin": "2026-12-01T00:00:00-05:00",
-   "documento": "https://sigrid.cenepred.gob.pe/sigridv3/documento/23627",
-   "estado": "vigente",
-   "distritos": 28,
-   "niveles": {
-    "Bajo": 8,
-    "Medio": 20
-   },
-   "descargado": "2026-11-26T18:20:18.451749-05:00",
-   "departamentos": [
-    "AREQUIPA",
-    "TACNA"
    ]
   }
  ],
