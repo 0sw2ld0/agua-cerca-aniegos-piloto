@@ -2146,6 +2146,16 @@
    "text_sha": "abb271c6e96963bc3c23ec1548c45bc66f963aa607662940f595b6b96ba2c380",
    "title": "Desborde del río Surco, en Chorrillos, inunda vías de Los Cedros y dificulta el tránsito"
   },
+  "https://larepublica.pe/sociedad/2026/11/30/piura-y-tumbes-vuelven-a-sufrir-por-las-lluvias-viviendas-inundadas-vias-afectadas-y-perdidas-de-hasta-s15000-millones-2861100": {
+   "checked_at": "2026-11-30T19:17:43.326143-05:00",
+   "extraction": {
+    "incidents": []
+   },
+   "model": "gpt-6-luna",
+   "published_at": "2026-11-30T23:48:24+00:00",
+   "text_sha": "f4b4312f52b2c50d2d406cdaa5a8ed0b9f764e83be2e1fc164150b7ff89c1044",
+   "title": "Piura y Tumbes vuelven a sufrir por las lluvias: viviendas inundadas, vías afectadas y pérdidas de hasta S/15.000 millones"
+  },
   "https://rpp.pe/lima/actualidad/lloviznas-en-lima-sur-provocan-aniegos-en-villa-maria-del-triunfo-y-villa-el-salvador-noticia-1716004": {
    "checked_at": "2026-11-06T14:41:59.308614-05:00",
    "extraction": {
@@ -4087,6 +4097,14 @@
    "input_tokens": 1123,
    "output_tokens": 38,
    "run": "2026-11-30T17:47-05:00",
+   "status": "success"
+  },
+  {
+   "cost_usd": 0.0002206,
+   "day": "2026-11-30",
+   "input_tokens": 1911,
+   "output_tokens": 59,
+   "run": "2026-11-30T19:17-05:00",
    "status": "success"
   }
  ],
