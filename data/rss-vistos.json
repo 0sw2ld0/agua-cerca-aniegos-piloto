@@ -1,4 +1,11 @@
 {
+ "https://andina.pe/agencia/noticia-iquitos-brigadas-unidad-emergencia-105-auxilian-a-menores-cuna-jardin-inundado-1102252.aspx": {
+  "first_seen": "2026-12-02T09:49:50.112381-05:00",
+  "kind": "publisher",
+  "published_at": "2026-12-02T09:29:49-05:00",
+  "title": "Iquitos: brigadas de Unidad de Emergencia 105 auxilian a menores de cuna jardín inundado",
+  "url": "https://andina.pe/agencia/noticia-iquitos-brigadas-unidad-emergencia-105-auxilian-a-menores-cuna-jardin-inundado-1102252.aspx"
+ },
  "https://andina.pe/agencia/noticia-papa-leon-xiv-expreso-su-cercania-afectados-inundaciones-el-peru-1102243.aspx": {
   "first_seen": "2026-12-02T08:49:46.415448-05:00",
   "kind": "publisher",
@@ -40,13 +47,6 @@
   "published_at": "2026-12-01T16:35:26+00:00",
   "title": "«No somos adivinos»: La desatinada respuesta del ministro de Vivienda ante las críticas por la respuesta del gobierno a las inundaciones en Piura (VIDEO)",
   "url": "https://elbuho.pe/2026/12/no-somos-adivinos-la-desatinada-respuesta-del-ministro-de-vivienda-ante-las-criticas-por-la-respuesta-del-gobierno-a-las-inundaciones-en-piura-video/"
- },
- "https://elcomercio.pe/lima/sucesos/chorrillos-desborde-del-canal-surco-inunda-calles-de-los-cedros-fenomeno-el-nino-ultimas-noticia/": {
-  "first_seen": "2026-11-30T09:45:47.517911-05:00",
-  "kind": "publisher",
-  "published_at": "2026-11-30T14:32:18+00:00",
-  "title": "Chorrillos: desborde del canal Surco inunda calles de Los Cedros",
-  "url": "https://elcomercio.pe/lima/sucesos/chorrillos-desborde-del-canal-surco-inunda-calles-de-los-cedros-fenomeno-el-nino-ultimas-noticia/"
  },
  "https://elcomercio.pe/lima/sucesos/papa-leon-xiv-expresa-su-solidaridad-con-los-afectados-por-las-fuertes-inundaciones-registradas-en-el-norte-del-peru-ultimas-noticia/": {
   "first_seen": "2026-12-02T08:19:45.683453-05:00",

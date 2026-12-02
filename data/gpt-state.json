@@ -110,6 +110,16 @@
    "text_sha": "206ffcda3f18ea7b1ec6a55f1244d25d1466f939108ff47cd51a5dc189a9a23b",
    "title": "Indeci, Midagri y Mindef articulan acciones de respuesta ante inundaciones en Piura"
   },
+  "https://andina.pe/agencia/noticia-iquitos-brigadas-unidad-emergencia-105-auxilian-a-menores-cuna-jardin-inundado-1102252.aspx": {
+   "checked_at": "2026-12-02T09:50:44.164785-05:00",
+   "extraction": {
+    "incidents": []
+   },
+   "model": "gpt-6-luna",
+   "published_at": "2026-12-02T09:29:00-05:00",
+   "text_sha": "1510c584ba44a3b3adcce35a6299d34fc2bc6c71b0ee7008759fb4e99619e6b9",
+   "title": "Iquitos: brigadas de Unidad de Emergencia 105 auxilian a menores de cuna jardín inundado"
+  },
   "https://andina.pe/agencia/noticia-la-libertad-lluvia-intensa-inunda-carretera-panamericana-norte-la-provincia-viru-1100547.aspx": {
    "checked_at": "2026-11-18T14:05:07.920082-05:00",
    "extraction": {
@@ -4334,6 +4344,14 @@
    "input_tokens": 978,
    "output_tokens": 41,
    "run": "2026-12-02T08:51-05:00",
+   "status": "success"
+  },
+  {
+   "cost_usd": 0.0001214,
+   "day": "2026-12-02",
+   "input_tokens": 984,
+   "output_tokens": 46,
+   "run": "2026-12-02T09:50-05:00",
    "status": "success"
   }
  ],
