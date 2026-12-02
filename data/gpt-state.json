@@ -368,6 +368,16 @@
    "text_sha": "4e9ebe3c33ca3c0733ab6873192250913c93cb8436ab2a2af1314c39b839dca5",
    "title": "COP31: Inundaciones dejan 8000 muertos en 2026, según Oxfam"
   },
+  "https://caretas.pe/mundo/gaza-tormentas-inundan-20-000-tiendas-de-desplazados/": {
+   "checked_at": "2026-12-02T11:21:08.282511-05:00",
+   "extraction": {
+    "incidents": []
+   },
+   "model": "gpt-6-luna",
+   "published_at": "2026-12-02T15:34:00+00:00",
+   "text_sha": "3ebdd5e3e162b7735be63ae3728cc0c6f2c233725050a05794666faec515baf7",
+   "title": "Gaza: tormentas inundan 20.000 tiendas de desplazados"
+  },
   "https://caretas.pe/nacional/alcalde-de-tumbes-alerta-sobre-inundaciones-en-zonas-agricolas-el-limon-platano-y-arroz-son-los-mas-afectados/": {
    "checked_at": "2026-11-17T14:02:58.081139-05:00",
    "extraction": {
@@ -734,6 +744,16 @@
    "published_at": "2026-12-01T16:35:26+00:00",
    "text_sha": "db5a61565aa49407dabfb5e101c10adb156ad9ba4a1997e2ae0c7cd2a5bd2174",
    "title": "«No somos adivinos»: La desatinada respuesta del ministro de Vivienda ante las críticas por la respuesta del gobierno a las inundaciones en Piura (VIDEO)"
+  },
+  "https://elbuho.pe/2026/12/piuranos-cuestionan-a-keiko-fujimori-y-autoridades-regionales-tras-fuertes-inundaciones-video/": {
+   "checked_at": "2026-12-02T11:21:08.282511-05:00",
+   "extraction": {
+    "incidents": []
+   },
+   "model": "gpt-6-luna",
+   "published_at": "2026-12-02T15:59:31+00:00",
+   "text_sha": "6939e776169b8593f3f514e3bae34ede661fb8f55e8fffa2f9b6833d3879197d",
+   "title": "Piuranos cuestionan a Keiko Fujimori y autoridades regionales tras fuertes inundaciones (VIDEO)"
   },
   "https://elcomercio.pe/lima/fenomeno-el-nino-como-funciona-la-tecnologia-que-permite-identificar-inundaciones-y-zonas-que-necesitan-ayuda-urgente-apuesplan-noticia/": {
    "checked_at": "2026-11-23T12:44:12.797162-05:00",
@@ -4370,6 +4390,22 @@
    "input_tokens": 957,
    "output_tokens": 37,
    "run": "2026-12-02T10:50-05:00",
+   "status": "success"
+  },
+  {
+   "cost_usd": 0.0002628,
+   "day": "2026-12-02",
+   "input_tokens": 2453,
+   "output_tokens": 35,
+   "run": "2026-12-02T11:21-05:00",
+   "status": "success"
+  },
+  {
+   "cost_usd": 0.0001403,
+   "day": "2026-12-02",
+   "input_tokens": 1213,
+   "output_tokens": 38,
+   "run": "2026-12-02T11:21-05:00",
    "status": "success"
   }
  ],

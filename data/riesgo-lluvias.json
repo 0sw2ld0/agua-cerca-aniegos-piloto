@@ -1,9 +1,36 @@
 {
  "schema_version": 1,
  "fuente": "CENEPRED / SIGRID",
- "generated_at": "2026-12-02T10:50:51.060091-05:00",
+ "generated_at": "2026-12-02T11:21:04.625864-05:00",
  "lista": "https://sigrid.cenepred.gob.pe/sigridv3/escenarios/lbam",
  "escenarios": [
+  {
+   "id": "1153",
+   "aviso": "497",
+   "ambito": "SELVA",
+   "inicio": "2026-12-03T00:00:00-05:00",
+   "fin": "2026-12-06T00:00:00-05:00",
+   "documento": "https://sigrid.cenepred.gob.pe/sigridv3/documento/23713",
+   "estado": "proximo",
+   "distritos": 94,
+   "niveles": {
+    "Bajo": 10,
+    "Alto": 33,
+    "Medio": 48,
+    "Muy alto": 3
+   },
+   "descargado": "2026-12-02T11:21:04.625864-05:00",
+   "departamentos": [
+    "CUSCO",
+    "HUANUCO",
+    "JUNIN",
+    "LORETO",
+    "MADRE DE DIOS",
+    "PASCO",
+    "PUNO",
+    "UCAYALI"
+   ]
+  },
   {
    "id": "1152",
    "aviso": "496",
