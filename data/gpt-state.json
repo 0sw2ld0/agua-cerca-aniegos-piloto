@@ -2963,6 +2963,16 @@
    "text_sha": "b4efa4c3a3d327163719b9d5188eb021ece16ec3078201b575a217742dabec96",
    "title": "“No somos adivinos”: ministro de Vivienda responde sobre inundaciones en Piura y Rafael Belaúnde le quita micrófono"
   },
+  "https://www.infobae.com/peru/2026/12/02/mindef-garantiza-albergues-temporales-ante-riesgo-de-inundaciones-en-el-norte-del-peru/": {
+   "checked_at": "2026-12-02T17:51:43.668162-05:00",
+   "extraction": {
+    "incidents": []
+   },
+   "model": "gpt-6-luna",
+   "published_at": "2026-12-02T22:42:14Z",
+   "text_sha": "3403edd44fcbe0e3fe8539d2603836e797acbbac6cbc72caa346dec721131787",
+   "title": "Mindef garantiza albergues temporales ante riesgo de inundaciones en el norte del Perú"
+  },
   "https://www.infobae.com/peru/2026/12/02/piura-familias-construyen-muros-para-proteger-sus-viviendas-ante-nuevas-lluvias-e-inundaciones/": {
    "checked_at": "2026-12-02T11:51:28.472711-05:00",
    "extraction": {
@@ -4460,6 +4470,14 @@
    "input_tokens": 1428,
    "output_tokens": 46,
    "run": "2026-12-02T12:21-05:00",
+   "status": "success"
+  },
+  {
+   "cost_usd": 0.0002507,
+   "day": "2026-12-02",
+   "input_tokens": 1672,
+   "output_tokens": 167,
+   "run": "2026-12-02T17:51-05:00",
    "status": "success"
   }
  ],

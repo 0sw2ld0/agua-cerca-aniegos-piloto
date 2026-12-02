@@ -1,9 +1,32 @@
 {
  "schema_version": 1,
  "fuente": "CENEPRED / SIGRID",
- "generated_at": "2026-12-02T17:21:34.320816-05:00",
+ "generated_at": "2026-12-02T17:51:40.630103-05:00",
  "lista": "https://sigrid.cenepred.gob.pe/sigridv3/escenarios/lbam",
  "escenarios": [
+  {
+   "id": "1154",
+   "aviso": "498",
+   "ambito": "COSTA CENTRO Y SUR",
+   "inicio": "2026-12-03T00:00:00-05:00",
+   "fin": "2026-12-06T00:00:00-05:00",
+   "documento": "https://sigrid.cenepred.gob.pe/sigridv3/documento/23725",
+   "estado": "proximo",
+   "distritos": 80,
+   "niveles": {
+    "Bajo": 27,
+    "Medio": 46,
+    "Alto": 7
+   },
+   "descargado": "2026-12-02T17:51:40.630103-05:00",
+   "departamentos": [
+    "AREQUIPA",
+    "CALLAO",
+    "LIMA",
+    "MOQUEGUA",
+    "TACNA"
+   ]
+  },
   {
    "id": "1153",
    "aviso": "497",
