@@ -12,7 +12,7 @@
    ]
   }
  ],
- "generated_at": "2026-12-02T01:20:22.076715-05:00",
+ "generated_at": "2026-12-02T01:50:04.909771-05:00",
  "mode": "shadow_not_published",
  "model": "gpt-6-luna",
  "schema_version": 1,
@@ -446,7 +446,7 @@
    "district": "Villa El Salvador",
    "district_stated": null,
    "first_seen": "2026-12-01T15:49:43.909528-05:00",
-   "last_seen": "2026-12-02T01:20:22.076715-05:00",
+   "last_seen": "2026-12-02T01:50:04.909771-05:00",
    "location": "Exteriores del Hospital de la Solidaridad",
    "point": null,
    "rule": "landmark",
