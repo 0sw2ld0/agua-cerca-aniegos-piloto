@@ -1099,6 +1099,16 @@
    "text_sha": "ed05a7605b0060d99a700a91dddf5189f43920fce9c1e4d0e05262dce37d9dc6",
    "title": "Oleajes anómalos en San Bartolo inundan viviendas y dejan cerca de 30 forados en el malecón"
   },
+  "https://elcomercio.pe/lima/sucesos/papa-leon-xiv-expresa-su-solidaridad-con-los-afectados-por-las-fuertes-inundaciones-registradas-en-el-norte-del-peru-ultimas-noticia/": {
+   "checked_at": "2026-12-02T08:20:52.608578-05:00",
+   "extraction": {
+    "incidents": []
+   },
+   "model": "gpt-6-luna",
+   "published_at": "2026-12-02T13:00:35+00:00",
+   "text_sha": "cb9cbf77435117ed08e0a3c8eb32a8c916647f63d993cbaf8da0345b16def063",
+   "title": "Papa León XIV expresa su solidaridad con los afectados por las fuertes inundaciones registradas en el norte del Perú"
+  },
   "https://elcomercio.pe/lima/sucesos/villa-el-salvador-amanece-con-calles-inundadas-y-desagues-colapsados-por-lluvias-apuesplan-ultimas-noticia/": {
    "checked_at": "2026-11-06T14:41:59.308614-05:00",
    "extraction": {
@@ -4298,6 +4308,14 @@
    "input_tokens": 2139,
    "output_tokens": 42,
    "run": "2026-12-02T07:20-05:00",
+   "status": "success"
+  },
+  {
+   "cost_usd": 0.0001534,
+   "day": "2026-12-02",
+   "input_tokens": 1334,
+   "output_tokens": 40,
+   "run": "2026-12-02T08:20-05:00",
    "status": "success"
   }
  ],
