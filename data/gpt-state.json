@@ -2291,6 +2291,16 @@
    "text_sha": "39343682fd9e34371f6c26fc8109e471c5f094c20210b22c1ed1577f136f6fa8",
    "title": "Intensas lloviznas azotan Lima y provocan aniegos en las principales avenidas de Villa El Salvador"
   },
+  "https://larepublica.pe/sociedad/2026/12/02/papa-leon-xiv-expresa-su-pesar-por-inundaciones-en-el-peru-y-dedica-mensaje-a-las-familias-afectadas-33154": {
+   "checked_at": "2026-12-02T12:21:36.212202-05:00",
+   "extraction": {
+    "incidents": []
+   },
+   "model": "gpt-6-luna",
+   "published_at": "2026-12-02T17:00:27+00:00",
+   "text_sha": "e550d6baabf6c4939ba6c9cc115f6899dc9bf17cb46c3926c22aa156444a158a",
+   "title": "Papa León XIV expresa su pesar por inundaciones en el Perú y dedica mensaje a las familias afectadas"
+  },
   "https://rpp.pe/lima/actualidad/lloviznas-en-lima-sur-provocan-aniegos-en-villa-maria-del-triunfo-y-villa-el-salvador-noticia-1716004": {
    "checked_at": "2026-11-06T14:41:59.308614-05:00",
    "extraction": {
@@ -4442,6 +4452,14 @@
    "input_tokens": 1819,
    "output_tokens": 43,
    "run": "2026-12-02T11:51-05:00",
+   "status": "success"
+  },
+  {
+   "cost_usd": 0.0001658,
+   "day": "2026-12-02",
+   "input_tokens": 1428,
+   "output_tokens": 46,
+   "run": "2026-12-02T12:21-05:00",
    "status": "success"
   }
  ],
