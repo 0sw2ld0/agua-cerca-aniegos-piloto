@@ -90,6 +90,16 @@
    "text_sha": "8d6cbfe5a1a5d6abdebb12bee87c303fb08289d0ba923998f5a60cd868be47c2",
    "title": "Fenómeno El Niño en Piura: con motobombas evacúan agua de casas inundadas en Tambogrande"
   },
+  "https://andina.pe/agencia/noticia-gobierno-incorporara-mas-motobombas-y-equipos-para-atender-inundaciones-piura-1102256.aspx": {
+   "checked_at": "2026-12-02T10:50:52.165073-05:00",
+   "extraction": {
+    "incidents": []
+   },
+   "model": "gpt-6-luna",
+   "published_at": "2026-12-02T10:28:00-05:00",
+   "text_sha": "a3694c4035b92aefb35055a02440532cf6599f6cfa84bf751823f6f43bf0c3d0",
+   "title": "Gobierno incorporará más motobombas y equipos para atender inundaciones en Piura"
+  },
   "https://andina.pe/agencia/noticia-ica-oleajes-anomalos-inundan-calles-y-zonas-turisticas-del-balneario-paracas-1101362.aspx": {
    "checked_at": "2026-11-25T11:18:27.198126-05:00",
    "extraction": {
@@ -4352,6 +4362,14 @@
    "input_tokens": 984,
    "output_tokens": 46,
    "run": "2026-12-02T09:50-05:00",
+   "status": "success"
+  },
+  {
+   "cost_usd": 0.0001142,
+   "day": "2026-12-02",
+   "input_tokens": 957,
+   "output_tokens": 37,
+   "run": "2026-12-02T10:50-05:00",
    "status": "success"
   }
  ],
