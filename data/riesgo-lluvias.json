@@ -1,9 +1,32 @@
 {
  "schema_version": 1,
  "fuente": "CENEPRED / SIGRID",
- "generated_at": "2026-12-01T18:49:40.329715-05:00",
+ "generated_at": "2026-12-01T19:19:39.472321-05:00",
  "lista": "https://sigrid.cenepred.gob.pe/sigridv3/escenarios/lbam",
  "escenarios": [
+  {
+   "id": "1152",
+   "aviso": "496",
+   "ambito": "COSTA NORTE Y SIERRA",
+   "inicio": "2026-12-03T00:00:00-05:00",
+   "fin": "2026-12-06T00:00:00-05:00",
+   "documento": "https://sigrid.cenepred.gob.pe/sigridv3/documento/23705",
+   "estado": "proximo",
+   "distritos": 125,
+   "niveles": {
+    "Alto": 50,
+    "Muy alto": 53,
+    "Medio": 18,
+    "Bajo": 4
+   },
+   "descargado": "2026-12-01T19:19:39.472321-05:00",
+   "departamentos": [
+    "CAJAMARCA",
+    "LAMBAYEQUE",
+    "PIURA",
+    "TUMBES"
+   ]
+  },
   {
    "id": "1151",
    "aviso": "493",

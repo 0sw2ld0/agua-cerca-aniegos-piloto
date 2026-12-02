@@ -1,8 +1,39 @@
 {
  "schema_version": 1,
  "fuente": "https://portal.indeci.gob.pe/emergencias/",
- "generated_at": "2026-12-01T18:49:35.342459-05:00",
- "reportes": [],
- "incidentes": [],
+ "generated_at": "2026-12-01T19:19:30.504751-05:00",
+ "reportes": [
+  {
+   "url": "https://portal.indeci.gob.pe/emergencias/reporte-preliminar-n-1194-30-11-2026-coen-indeci-0610-horas-inundacion-por-desborde-de-rio-en-el-distrito-de-chorrillos-lima/",
+   "titulo": "REPORTE COMPLEMENTARIO N.° 16770 – 1/12/2026 / COEN – INDECI / 18:15 HORAS (Reporte N.° 2) INUNDACIÓN POR DESBORDE DE RÍO EN EL DISTRITO DE CHORRILLOS – LIMA",
+   "tipo": "complementario",
+   "numero": "16770",
+   "reporte_n": 2,
+   "fecha": "2026-12-01T18:15:00-05:00",
+   "evento": "Inundación por desborde de río",
+   "distrito": "Chorrillos",
+   "pdf": "https://portal.indeci.gob.pe/wp-content/uploads/2026/11/REPORTE-COMPLEMENTARIO-N.º-16770-1DIC2026-INUNDACIÓN-POR-DESBORDE-DE-RÍO-EN-EL-DISTRITO-DE-CHORRILLOS-LIMA-2.pdf",
+   "lugares": 1
+  }
+ ],
+ "incidentes": [
+  {
+   "key": "indeci-a4dd1200fb-distrito",
+   "district": "Chorrillos",
+   "location": "Chorrillos · ver reporte",
+   "summary": "Reporte complementario N.º 16770 del COEN-INDECI (01/12 18:15): inundación por desborde de río en Chorrillos.",
+   "day": "2026-12-01",
+   "coordinates": null,
+   "precision": "Sin lugar específico en el reporte",
+   "sources": [
+    {
+     "name": "COEN-INDECI · Reporte 16770, 01/12 18:15",
+     "url": "https://portal.indeci.gob.pe/emergencias/reporte-preliminar-n-1194-30-11-2026-coen-indeci-0610-horas-inundacion-por-desborde-de-rio-en-el-distrito-de-chorrillos-lima/"
+    }
+   ],
+   "origen": "indeci",
+   "seccion": "distrito"
+  }
+ ],
  "errores": []
 }
