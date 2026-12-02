@@ -2882,6 +2882,16 @@
    "published_at": "2026-12-01T01:05:16Z",
    "text_sha": "b4efa4c3a3d327163719b9d5188eb021ece16ec3078201b575a217742dabec96",
    "title": "“No somos adivinos”: ministro de Vivienda responde sobre inundaciones en Piura y Rafael Belaúnde le quita micrófono"
+  },
+  "https://www.infobae.com/peru/2026/12/02/por-que-piura-no-logra-evacuar-las-tormentas-intensas-y-las-cuencas-ciegas-agravan-las-inundaciones-por-precipitaciones/": {
+   "checked_at": "2026-12-02T07:20:46.021705-05:00",
+   "extraction": {
+    "incidents": []
+   },
+   "model": "gpt-6-luna",
+   "published_at": "2026-12-02T12:05:04Z",
+   "text_sha": "fe02210503506c6f4432095d1c75973d872ce37ad4eba0e567a85ca83e64f7fc",
+   "title": "¿Por qué Piura no logra evacuar las tormentas intensas y las cuencas ciegas agravan las inundaciones por precipitaciones?"
   }
  },
  "attempts": [
@@ -4280,6 +4290,14 @@
    "input_tokens": 1197,
    "output_tokens": 44,
    "run": "2026-12-01T15:49-05:00",
+   "status": "success"
+  },
+  {
+   "cost_usd": 0.0002349,
+   "day": "2026-12-02",
+   "input_tokens": 2139,
+   "output_tokens": 42,
+   "run": "2026-12-02T07:20-05:00",
    "status": "success"
   }
  ],
