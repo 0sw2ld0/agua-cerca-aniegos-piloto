@@ -3073,6 +3073,16 @@
    "text_sha": "fe02210503506c6f4432095d1c75973d872ce37ad4eba0e567a85ca83e64f7fc",
    "title": "¿Por qué Piura no logra evacuar las tormentas intensas y las cuencas ciegas agravan las inundaciones por precipitaciones?"
   },
+  "https://www.infobae.com/peru/2026/12/03/fenomeno-el-nino-golpea-piura-casi-1000-damnificados-y-mas-de-500-viviendas-inhabitables-tras-las-inundaciones/": {
+   "checked_at": "2026-12-03T17:54:12.369480-05:00",
+   "extraction": {
+    "incidents": []
+   },
+   "model": "gpt-6-luna",
+   "published_at": "2026-12-03T22:39:40Z",
+   "text_sha": "be79437df96ac0cde0a467cec99de8c8368ca929718e7a3519476c4cabb360a5",
+   "title": "Fenómeno El Niño golpea Piura: Casi 1.000 damnificados y más de 500 viviendas inhabitables tras las inundaciones"
+  },
   "https://www.infobae.com/peru/2026/12/03/que-ocurrio-en-piura-tras-las-lluvias-que-inundaron-viviendas-y-obligaron-a-rescatar-a-mas-de-350-personas/": {
    "checked_at": "2026-12-03T10:23:02.333597-05:00",
    "extraction": {
@@ -4664,6 +4674,14 @@
    "input_tokens": 1019,
    "output_tokens": 40,
    "run": "2026-12-03T17:23-05:00",
+   "status": "success"
+  },
+  {
+   "cost_usd": 0.0001923,
+   "day": "2026-12-03",
+   "input_tokens": 1733,
+   "output_tokens": 38,
+   "run": "2026-12-03T17:54-05:00",
    "status": "success"
   }
  ],
