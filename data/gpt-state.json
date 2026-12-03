@@ -1451,13 +1451,13 @@
    "title": "Piura: despliegan maquinaria y equipos técnicos para drenar zonas inundadas y resguardar viviendas"
   },
   "https://elcomercio.pe/peru/piura/piura-en-alerta-por-lluvias-colegios-profesionales-exigen-acelerar-obras-de-drenaje-y-control-de-inundaciones-conrede-fenomeno-el-nino-ultimas-noticia/": {
-   "checked_at": "2026-12-03T11:53:04.501795-05:00",
+   "checked_at": "2026-12-03T12:23:15.598620-05:00",
    "extraction": {
     "incidents": []
    },
    "model": "gpt-6-luna",
    "published_at": "2026-12-03T16:41:46+00:00",
-   "text_sha": "d5bab0419940d33024d03f05267557cc69c06d7310dbc96c3b15eba252ac0773",
+   "text_sha": "8a27e0e0e41af926bb08592f7b0c5e5281df4e84a0898675c31fdbd3efb611c2",
    "title": "Piura en alerta por lluvias: Colegios profesionales exigen acelerar obras de drenaje y control de inundaciones"
   },
   "https://elcomercio.pe/peru/piura/piura-lluvias-torrenciales-inundan-la-plaza-tres-culturas-y-otras-zonas-vulnerables-fenomeno-el-nino-senamhi-ayabaca-morropon-ultimas-noticia/": {
@@ -4612,6 +4612,14 @@
    "input_tokens": 1985,
    "output_tokens": 40,
    "run": "2026-12-03T11:53-05:00",
+   "status": "success"
+  },
+  {
+   "cost_usd": 0.0002184,
+   "day": "2026-12-03",
+   "input_tokens": 1989,
+   "output_tokens": 39,
+   "run": "2026-12-03T12:23-05:00",
    "status": "success"
   }
  ],
