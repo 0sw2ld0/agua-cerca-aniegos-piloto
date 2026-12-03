@@ -19525,6 +19525,78 @@
           "output_tokens": 134
         }
       }
+    },
+    "e1057063cbdfa5819386b87e1965b000db47a2edd6dcdb3d8e8a469dd5445b4c": {
+      "status": "success",
+      "response": {
+        "model": "jev-1.14.0",
+        "answers": {
+          "has_place": {
+            "type": "noul",
+            "noul": 0.03
+          },
+          "passage_0__observed": {
+            "type": "noul",
+            "noul": 0.97
+          },
+          "passage_0__historical": {
+            "type": "noul",
+            "noul": 0.12
+          },
+          "passage_0__water_present": {
+            "type": "noul",
+            "noul": 0.58
+          },
+          "passage_0__attended": {
+            "type": "noul",
+            "noul": 0.15
+          },
+          "passage_0__removal_work": {
+            "type": "noul",
+            "noul": 0.03
+          }
+        },
+        "usage": {
+          "input_tokens": 1157,
+          "output_tokens": 134
+        }
+      }
+    },
+    "430ad03884362ad6350a04f5546157c983a2ae8f8ddf778797fe99ec2d798014": {
+      "status": "success",
+      "response": {
+        "model": "jev-1.14.0",
+        "answers": {
+          "has_place": {
+            "type": "noul",
+            "noul": 0.03
+          },
+          "passage_0__observed": {
+            "type": "noul",
+            "noul": 0.97
+          },
+          "passage_0__historical": {
+            "type": "noul",
+            "noul": 0.19
+          },
+          "passage_0__water_present": {
+            "type": "noul",
+            "noul": 0.98
+          },
+          "passage_0__attended": {
+            "type": "noul",
+            "noul": 0.05
+          },
+          "passage_0__removal_work": {
+            "type": "noul",
+            "noul": 0.03
+          }
+        },
+        "usage": {
+          "input_tokens": 1126,
+          "output_tokens": 134
+        }
+      }
     }
   },
   "attempts": [
@@ -23004,6 +23076,20 @@
       "committed_usd": 4.0656000000000005e-05,
       "status": "success",
       "sha256": "5a097e6304f51df7b585959d19a83722b67c6b5cae2ee7268a1bc49c72471705"
+    },
+    {
+      "day": "2026-12-03",
+      "run": "2026-12-03T07:52-05:00",
+      "committed_usd": 4.859400000000001e-05,
+      "status": "success",
+      "sha256": "e1057063cbdfa5819386b87e1965b000db47a2edd6dcdb3d8e8a469dd5445b4c"
+    },
+    {
+      "day": "2026-12-03",
+      "run": "2026-12-03T07:52-05:00",
+      "committed_usd": 4.729200000000001e-05,
+      "status": "success",
+      "sha256": "430ad03884362ad6350a04f5546157c983a2ae8f8ddf778797fe99ec2d798014"
     }
   ]
 }
