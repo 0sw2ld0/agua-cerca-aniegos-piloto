@@ -2331,6 +2331,16 @@
    "text_sha": "e550d6baabf6c4939ba6c9cc115f6899dc9bf17cb46c3926c22aa156444a158a",
    "title": "Papa León XIV expresa su pesar por inundaciones en el Perú y dedica mensaje a las familias afectadas"
   },
+  "https://larepublica.pe/sociedad/2026/12/03/onu-alerta-de-que-el-nino-llegara-a-su-pico-entre-diciembre-y-enero-agravara-sequias-inundaciones-y-calor-132576": {
+   "checked_at": "2026-12-03T09:22:53.386782-05:00",
+   "extraction": {
+    "incidents": []
+   },
+   "model": "gpt-6-luna",
+   "published_at": "2026-12-03T14:03:52+00:00",
+   "text_sha": "8c542fe4cea362344e3dd320075aa49fa5900c4fac1e37970814bb24152621e4",
+   "title": "ONU alerta de que El Niño llegará a su pico entre diciembre y enero: agravará sequías, inundaciones y calor"
+  },
   "https://rpp.pe/lima/actualidad/lloviznas-en-lima-sur-provocan-aniegos-en-villa-maria-del-triunfo-y-villa-el-salvador-noticia-1716004": {
    "checked_at": "2026-11-06T14:41:59.308614-05:00",
    "extraction": {
@@ -4550,6 +4560,14 @@
    "input_tokens": 1014,
    "output_tokens": 37,
    "run": "2026-12-03T06:52-05:00",
+   "status": "success"
+  },
+  {
+   "cost_usd": 0.0002074,
+   "day": "2026-12-03",
+   "input_tokens": 1774,
+   "output_tokens": 60,
+   "run": "2026-12-03T09:22-05:00",
    "status": "success"
   }
  ],
