@@ -1450,6 +1450,16 @@
    "text_sha": "c95922e697e128714af418eafa02c01c3758171bf44e66217420044ee69f3204",
    "title": "Piura: despliegan maquinaria y equipos técnicos para drenar zonas inundadas y resguardar viviendas"
   },
+  "https://elcomercio.pe/peru/piura/piura-en-alerta-por-lluvias-colegios-profesionales-exigen-acelerar-obras-de-drenaje-y-control-de-inundaciones-conrede-fenomeno-el-nino-ultimas-noticia/": {
+   "checked_at": "2026-12-03T11:53:04.501795-05:00",
+   "extraction": {
+    "incidents": []
+   },
+   "model": "gpt-6-luna",
+   "published_at": "2026-12-03T16:41:46+00:00",
+   "text_sha": "d5bab0419940d33024d03f05267557cc69c06d7310dbc96c3b15eba252ac0773",
+   "title": "Piura en alerta por lluvias: Colegios profesionales exigen acelerar obras de drenaje y control de inundaciones"
+  },
   "https://elcomercio.pe/peru/piura/piura-lluvias-torrenciales-inundan-la-plaza-tres-culturas-y-otras-zonas-vulnerables-fenomeno-el-nino-senamhi-ayabaca-morropon-ultimas-noticia/": {
    "checked_at": "2026-11-26T19:20:21.096881-05:00",
    "extraction": {
@@ -2332,13 +2342,13 @@
    "title": "Papa León XIV expresa su pesar por inundaciones en el Perú y dedica mensaje a las familias afectadas"
   },
   "https://larepublica.pe/sociedad/2026/12/03/onu-alerta-de-que-el-nino-llegara-a-su-pico-entre-diciembre-y-enero-agravara-sequias-inundaciones-y-calor-132576": {
-   "checked_at": "2026-12-03T09:22:53.386782-05:00",
+   "checked_at": "2026-12-03T11:53:04.501795-05:00",
    "extraction": {
     "incidents": []
    },
    "model": "gpt-6-luna",
-   "published_at": "2026-12-03T14:03:52+00:00",
-   "text_sha": "8c542fe4cea362344e3dd320075aa49fa5900c4fac1e37970814bb24152621e4",
+   "published_at": "2026-12-03T16:24:15+00:00",
+   "text_sha": "829537e3cb96706e42025f6139cf649aa5411b5cc3353eb85dafc5822f13600c",
    "title": "ONU alerta de que El Niño llegará a su pico entre diciembre y enero: agravará sequías, inundaciones y calor"
   },
   "https://rpp.pe/lima/actualidad/lloviznas-en-lima-sur-provocan-aniegos-en-villa-maria-del-triunfo-y-villa-el-salvador-noticia-1716004": {
@@ -4586,6 +4596,22 @@
    "input_tokens": 2083,
    "output_tokens": 43,
    "run": "2026-12-03T10:23-05:00",
+   "status": "success"
+  },
+  {
+   "cost_usd": 0.0002401,
+   "day": "2026-12-03",
+   "input_tokens": 2151,
+   "output_tokens": 50,
+   "run": "2026-12-03T11:53-05:00",
+   "status": "success"
+  },
+  {
+   "cost_usd": 0.0002185,
+   "day": "2026-12-03",
+   "input_tokens": 1985,
+   "output_tokens": 40,
+   "run": "2026-12-03T11:53-05:00",
    "status": "success"
   }
  ],
