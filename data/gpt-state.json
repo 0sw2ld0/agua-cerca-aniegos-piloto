@@ -2963,6 +2963,16 @@
    "text_sha": "b4efa4c3a3d327163719b9d5188eb021ece16ec3078201b575a217742dabec96",
    "title": "“No somos adivinos”: ministro de Vivienda responde sobre inundaciones en Piura y Rafael Belaúnde le quita micrófono"
   },
+  "https://www.infobae.com/peru/2026/12/02/lluvias-e-inundaciones-afectan-colegios-de-piura-entregan-37-motobombas-para-retirar-el-agua-de-sus-instalaciones/": {
+   "checked_at": "2026-12-02T19:21:41.519805-05:00",
+   "extraction": {
+    "incidents": []
+   },
+   "model": "gpt-6-luna",
+   "published_at": "2026-12-02T23:49:19Z",
+   "text_sha": "f36925d5593d1ead7930494788a618598256c2191dc0409cbb417efc2b4523ca",
+   "title": "Lluvias e inundaciones afectan colegios de Piura: entregan 37 motobombas para retirar el agua de sus instalaciones"
+  },
   "https://www.infobae.com/peru/2026/12/02/mindef-garantiza-albergues-temporales-ante-riesgo-de-inundaciones-en-el-norte-del-peru/": {
    "checked_at": "2026-12-02T17:51:43.668162-05:00",
    "extraction": {
@@ -4478,6 +4488,14 @@
    "input_tokens": 1672,
    "output_tokens": 167,
    "run": "2026-12-02T17:51-05:00",
+   "status": "success"
+  },
+  {
+   "cost_usd": 0.0001877,
+   "day": "2026-12-02",
+   "input_tokens": 1662,
+   "output_tokens": 43,
+   "run": "2026-12-02T19:21-05:00",
    "status": "success"
   }
  ],
