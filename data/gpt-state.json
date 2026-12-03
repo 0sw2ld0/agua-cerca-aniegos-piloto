@@ -3042,6 +3042,16 @@
    "published_at": "2026-12-02T12:05:04Z",
    "text_sha": "fe02210503506c6f4432095d1c75973d872ce37ad4eba0e567a85ca83e64f7fc",
    "title": "¿Por qué Piura no logra evacuar las tormentas intensas y las cuencas ciegas agravan las inundaciones por precipitaciones?"
+  },
+  "https://www.infobae.com/peru/2026/12/03/que-ocurrio-en-piura-tras-las-lluvias-que-inundaron-viviendas-y-obligaron-a-rescatar-a-mas-de-350-personas/": {
+   "checked_at": "2026-12-03T10:23:02.333597-05:00",
+   "extraction": {
+    "incidents": []
+   },
+   "model": "gpt-6-luna",
+   "published_at": "2026-12-03T14:50:14Z",
+   "text_sha": "dca60c3aa49d6b7150fde2a877ab7690be35052ece79e0f6b5a0f065a26059e2",
+   "title": "¿Qué ocurrió en Piura tras las lluvias que inundaron viviendas y obligaron a rescatar a más de 350 personas?"
   }
  },
  "attempts": [
@@ -4568,6 +4578,14 @@
    "input_tokens": 1774,
    "output_tokens": 60,
    "run": "2026-12-03T09:22-05:00",
+   "status": "success"
+  },
+  {
+   "cost_usd": 0.0002298,
+   "day": "2026-12-03",
+   "input_tokens": 2083,
+   "output_tokens": 43,
+   "run": "2026-12-03T10:23-05:00",
    "status": "success"
   }
  ],
