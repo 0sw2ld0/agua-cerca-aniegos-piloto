@@ -238,6 +238,16 @@
    "text_sha": "83ebcc5036d1d599e1091dd094c49546ae761baf5eceecd05734780b36e62f54",
    "title": "Lluvias en Piura: brigadas de la Policía y Ejército rescatan a atrapados por inundaciones"
   },
+  "https://andina.pe/agencia/noticia-lluvias-y-desborde-rios-inundan-viviendas-y-cultivos-comunidades-campesinas-cusco-1102356.aspx": {
+   "checked_at": "2026-12-02T20:52:00.676752-05:00",
+   "extraction": {
+    "incidents": []
+   },
+   "model": "gpt-6-luna",
+   "published_at": "2026-12-02T20:24:00-05:00",
+   "text_sha": "97d15af13b5815c19991353d934884b90049d026c1193d56d3ed91f3ee37e5ff",
+   "title": "Lluvias y desborde de ríos inundan viviendas y cultivos en comunidades campesinas de Cusco"
+  },
   "https://andina.pe/agencia/noticia-ministerio-vivienda-culmina-construccion-camaras-bombeo-para-prevenir-aniegos-1100895.aspx": {
    "checked_at": "2026-11-20T21:09:45.231021-05:00",
    "extraction": {
@@ -4496,6 +4506,14 @@
    "input_tokens": 1662,
    "output_tokens": 43,
    "run": "2026-12-02T19:21-05:00",
+   "status": "success"
+  },
+  {
+   "cost_usd": 0.0001131,
+   "day": "2026-12-02",
+   "input_tokens": 961,
+   "output_tokens": 34,
+   "run": "2026-12-02T20:52-05:00",
    "status": "success"
   }
  ],
