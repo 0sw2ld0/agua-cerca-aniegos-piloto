@@ -40,15 +40,25 @@
    "text_sha": "fd01b05634b3ab972423f2596b38e4d6b0854011f7e6a8bf45fa29f4402b31c6",
    "title": "Comando FEN: Vivienda creará programa nacional de drenaje pluvial contra inundaciones"
   },
-  "https://andina.pe/agencia/noticia-el-nino-inundaciones-piura-han-dejado-947-damnificados-y-539-viviendas-inhabitables-1102475.aspx": {
-   "checked_at": "2026-12-03T16:53:29.083760-05:00",
+  "https://andina.pe/agencia/noticia-el-nino-inundacion-piura-ha-dejado-947-damnificados-y-539-viviendas-inhabitables-1102475.aspx": {
+   "checked_at": "2026-12-03T17:23:46.174509-05:00",
    "extraction": {
     "incidents": []
    },
    "model": "gpt-6-luna",
    "published_at": "2026-12-03T16:37:00-05:00",
-   "text_sha": "25bf5aa9c5b010ed20abc10c364de47ea0ee67cfbcfbb2963479d704967dcc63",
-   "title": "El Niño: inundaciones en Piura han dejado 947 damnificados y 539 viviendas inhabitables"
+   "text_sha": "c726f471a95a18a699574a604a1f3ee6cd6acb06f2bcf45247e159c6597c2c12",
+   "title": "El Niño: inundación en Piura ha dejado 947 damnificados y 539 viviendas inhabitables"
+  },
+  "https://andina.pe/agencia/noticia-el-nino-inundaciones-piura-han-dejado-947-damnificados-y-539-viviendas-inhabitables-1102475.aspx": {
+   "checked_at": "2026-12-03T17:23:46.174509-05:00",
+   "extraction": {
+    "incidents": []
+   },
+   "model": "gpt-6-luna",
+   "published_at": "2026-12-03T16:37:00-05:00",
+   "text_sha": "c726f471a95a18a699574a604a1f3ee6cd6acb06f2bcf45247e159c6597c2c12",
+   "title": "El Niño: inundación en Piura ha dejado 947 damnificados y 539 viviendas inhabitables"
   },
   "https://andina.pe/agencia/noticia-el-nino-sutran-pide-a-conductores-eviten-transitar-tramos-inundados-lluvias-1101728.aspx": {
    "checked_at": "2026-11-27T16:24:12.979551-05:00",
@@ -4638,6 +4648,22 @@
    "input_tokens": 1013,
    "output_tokens": 47,
    "run": "2026-12-03T16:53-05:00",
+   "status": "success"
+  },
+  {
+   "cost_usd": 0.0001219,
+   "day": "2026-12-03",
+   "input_tokens": 1019,
+   "output_tokens": 40,
+   "run": "2026-12-03T17:23-05:00",
+   "status": "success"
+  },
+  {
+   "cost_usd": 0.0001219,
+   "day": "2026-12-03",
+   "input_tokens": 1019,
+   "output_tokens": 40,
+   "run": "2026-12-03T17:23-05:00",
    "status": "success"
   }
  ],
