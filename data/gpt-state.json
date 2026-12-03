@@ -1179,6 +1179,16 @@
    "text_sha": "cb9cbf77435117ed08e0a3c8eb32a8c916647f63d993cbaf8da0345b16def063",
    "title": "Papa León XIV expresa su solidaridad con los afectados por las fuertes inundaciones registradas en el norte del Perú"
   },
+  "https://elcomercio.pe/lima/sucesos/segunda-vuelta-electoral-en-piura-y-tumbes-reasignan-locales-de-votacion-y-sedes-alternas-ante-posibles-lluvias-intensas-noticia/": {
+   "checked_at": "2026-12-03T00:21:56.495866-05:00",
+   "extraction": {
+    "incidents": []
+   },
+   "model": "gpt-6-luna",
+   "published_at": "2026-12-03T05:01:00+00:00",
+   "text_sha": "c8a4f0e084648fff4ef915ecaa7648c70f22b1f2b6cf0ecfc7d89fbe80a2824b",
+   "title": "Elecciones bajo amenaza de El Niño: locales de votación inundados, cambios de última hora y el riesgo de nuevas lluvias  "
+  },
   "https://elcomercio.pe/lima/sucesos/villa-el-salvador-amanece-con-calles-inundadas-y-desagues-colapsados-por-lluvias-apuesplan-ultimas-noticia/": {
    "checked_at": "2026-11-06T14:41:59.308614-05:00",
    "extraction": {
@@ -4514,6 +4524,14 @@
    "input_tokens": 961,
    "output_tokens": 34,
    "run": "2026-12-02T20:52-05:00",
+   "status": "success"
+  },
+  {
+   "cost_usd": 0.0003132,
+   "day": "2026-12-03",
+   "input_tokens": 2577,
+   "output_tokens": 111,
+   "run": "2026-12-03T00:21-05:00",
    "status": "success"
   }
  ],

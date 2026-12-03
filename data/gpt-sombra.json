@@ -1,18 +1,6 @@
 {
- "current": [
-  {
-   "date_status": "stated",
-   "day": "2026-12-01",
-   "district": "Villa El Salvador",
-   "location": "Exteriores del Hospital de la Solidaridad",
-   "matches_review": null,
-   "point": null,
-   "urls": [
-    "https://larepublica.pe/sociedad/2026/12/01/intensas-lloviznas-azotan-lima-y-provocan-aniegos-en-las-principales-avenidas-de-villa-el-salvador-46826"
-   ]
-  }
- ],
- "generated_at": "2026-12-02T23:51:43.494156-05:00",
+ "current": [],
+ "generated_at": "2026-12-03T00:21:56.495866-05:00",
  "mode": "shadow_not_published",
  "model": "gpt-6-luna",
  "schema_version": 1,
