@@ -288,6 +288,16 @@
    "text_sha": "7b6933a48c4206bfc365d9a1985a4c8189de1ed109b2ad24ab8f17f799147478",
    "title": "Papa León XIV expresó su cercanía con afectados por inundaciones en el Perú"
   },
+  "https://andina.pe/agencia/noticia-piura-alumnos-de-policia-nacional-despliegan-jornada-limpieza-lugares-inundados-1102382.aspx": {
+   "checked_at": "2026-12-03T06:52:32.158593-05:00",
+   "extraction": {
+    "incidents": []
+   },
+   "model": "gpt-6-luna",
+   "published_at": "2026-12-03T06:25:00-05:00",
+   "text_sha": "85c2c2b3184232284ad8994a97db5e081d9e4cea7f56b0577b4afffd23ada43b",
+   "title": "Piura: alumnos de la Policía Nacional despliegan jornada de limpieza en lugares inundados"
+  },
   "https://andina.pe/agencia/noticia-piura-evacuaran-aguas-viviendas-inundadas-y-emitiran-decreto-sobre-manejo-del-sare-1102009.aspx": {
    "checked_at": "2026-11-30T14:47:27.753839-05:00",
    "extraction": {
@@ -4532,6 +4542,14 @@
    "input_tokens": 2577,
    "output_tokens": 111,
    "run": "2026-12-03T00:21-05:00",
+   "status": "success"
+  },
+  {
+   "cost_usd": 0.0001199,
+   "day": "2026-12-03",
+   "input_tokens": 1014,
+   "output_tokens": 37,
+   "run": "2026-12-03T06:52-05:00",
    "status": "success"
   }
  ],
