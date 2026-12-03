@@ -2361,6 +2361,16 @@
    "text_sha": "e550d6baabf6c4939ba6c9cc115f6899dc9bf17cb46c3926c22aa156444a158a",
    "title": "Papa León XIV expresa su pesar por inundaciones en el Perú y dedica mensaje a las familias afectadas"
   },
+  "https://larepublica.pe/sociedad/2026/12/03/inundacion-en-piura-deja-947-damnificados-y-539-viviendas-inhabitables-por-lluvias-intensas-152889": {
+   "checked_at": "2026-12-03T18:53:50.626262-05:00",
+   "extraction": {
+    "incidents": []
+   },
+   "model": "gpt-6-luna",
+   "published_at": "2026-12-03T23:50:00+00:00",
+   "text_sha": "6a3d5402e335c06d12c3f1069fefe06e925282ea364d7cccc5f7db8769d628d3",
+   "title": "Inundación en Piura deja 947 damnificados y 539 viviendas inhabitables por lluvias intensas"
+  },
   "https://larepublica.pe/sociedad/2026/12/03/onu-alerta-de-que-el-nino-llegara-a-su-pico-entre-diciembre-y-enero-agravara-sequias-inundaciones-y-calor-132576": {
    "checked_at": "2026-12-03T11:53:04.501795-05:00",
    "extraction": {
@@ -4682,6 +4692,14 @@
    "input_tokens": 1733,
    "output_tokens": 38,
    "run": "2026-12-03T17:54-05:00",
+   "status": "success"
+  },
+  {
+   "cost_usd": 0.000196,
+   "day": "2026-12-03",
+   "input_tokens": 1750,
+   "output_tokens": 42,
+   "run": "2026-12-03T18:53-05:00",
    "status": "success"
   }
  ],
