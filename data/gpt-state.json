@@ -2372,13 +2372,13 @@
    "title": "Inundación en Piura deja 947 damnificados y 539 viviendas inhabitables por lluvias intensas"
   },
   "https://larepublica.pe/sociedad/2026/12/03/onu-alerta-de-que-el-nino-llegara-a-su-pico-entre-diciembre-y-enero-agravara-sequias-inundaciones-y-calor-132576": {
-   "checked_at": "2026-12-03T11:53:04.501795-05:00",
+   "checked_at": "2026-12-04T09:54:52.907376-05:00",
    "extraction": {
     "incidents": []
    },
    "model": "gpt-6-luna",
-   "published_at": "2026-12-03T16:24:15+00:00",
-   "text_sha": "829537e3cb96706e42025f6139cf649aa5411b5cc3353eb85dafc5822f13600c",
+   "published_at": "2026-12-04T14:35:09+00:00",
+   "text_sha": "651c1bb2e16515d8f85a78936f899c570895ad53cc20fbb20b8b1255b20354a5",
    "title": "ONU alerta de que El Niño llegará a su pico entre diciembre y enero: agravará sequías, inundaciones y calor"
   },
   "https://rpp.pe/lima/actualidad/lloviznas-en-lima-sur-provocan-aniegos-en-villa-maria-del-triunfo-y-villa-el-salvador-noticia-1716004": {
@@ -4700,6 +4700,14 @@
    "input_tokens": 1750,
    "output_tokens": 42,
    "run": "2026-12-03T18:53-05:00",
+   "status": "success"
+  },
+  {
+   "cost_usd": 0.000239,
+   "day": "2026-12-04",
+   "input_tokens": 2150,
+   "output_tokens": 48,
+   "run": "2026-12-04T09:54-05:00",
    "status": "success"
   }
  ],
