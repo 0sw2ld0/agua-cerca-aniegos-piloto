@@ -278,6 +278,16 @@
    "text_sha": "97d15af13b5815c19991353d934884b90049d026c1193d56d3ed91f3ee37e5ff",
    "title": "Lluvias y desborde de ríos inundan viviendas y cultivos en comunidades campesinas de Cusco"
   },
+  "https://andina.pe/agencia/noticia-marina-guerra-despliega-anfibios-para-rescatar-personas-zonas-inundadas-piura-1102695.aspx": {
+   "checked_at": "2026-12-05T13:57:40.868075-05:00",
+   "extraction": {
+    "incidents": []
+   },
+   "model": "gpt-6-luna",
+   "published_at": "2026-12-05T12:30:00-05:00",
+   "text_sha": "83ce75cb19dc1653f89873c58fdeed38d05a06677dc04b873dce9524c08e4257",
+   "title": "Marina de Guerra despliega anfibios para rescatar personas en zonas inundadas de Piura"
+  },
   "https://andina.pe/agencia/noticia-ministerio-vivienda-culmina-construccion-camaras-bombeo-para-prevenir-aniegos-1100895.aspx": {
    "checked_at": "2026-11-20T21:09:45.231021-05:00",
    "extraction": {
@@ -2440,6 +2450,16 @@
    "published_at": "2026-12-05T16:16:14+00:00",
    "text_sha": "c29ac7bb9449ffb58bf2a6853b81ca667b5c09006829986a2964a4ccbc09d881",
    "title": "Marina de Guerra desplegará vehículos anfibios en Piura para rescatar a personas en zonas inundadas"
+  },
+  "https://larepublica.pe/sociedad/2026/12/05/piura-vecinos-utilizan-tinas-para-desplazarse-por-inundaciones-que-superan-el-metro-de-altura-468425": {
+   "checked_at": "2026-12-05T13:57:40.868075-05:00",
+   "extraction": {
+    "incidents": []
+   },
+   "model": "gpt-6-luna",
+   "published_at": "2026-12-05T18:43:42+00:00",
+   "text_sha": "ba6b9319a263d540b5ff30e49cc9186d032680565fd6c786743066ba465bc9e4",
+   "title": "Piura: vecinos utilizan tinas para desplazarse por inundaciones que superan el metro de altura"
   },
   "https://rpp.pe/lima/actualidad/lloviznas-en-lima-sur-provocan-aniegos-en-villa-maria-del-triunfo-y-villa-el-salvador-noticia-1716004": {
    "checked_at": "2026-11-06T14:41:59.308614-05:00",
@@ -4973,6 +4993,22 @@
    "input_tokens": 3746,
    "output_tokens": 92,
    "run": "2026-12-05T13:27-05:00",
+   "status": "success"
+  },
+  {
+   "cost_usd": 0.0001787,
+   "day": "2026-12-05",
+   "input_tokens": 1572,
+   "output_tokens": 43,
+   "run": "2026-12-05T13:57-05:00",
+   "status": "success"
+  },
+  {
+   "cost_usd": 0.0001305,
+   "day": "2026-12-05",
+   "input_tokens": 1115,
+   "output_tokens": 38,
+   "run": "2026-12-05T13:57-05:00",
    "status": "success"
   }
  ],
