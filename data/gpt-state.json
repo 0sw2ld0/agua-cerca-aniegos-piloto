@@ -2451,6 +2451,16 @@
    "text_sha": "c29ac7bb9449ffb58bf2a6853b81ca667b5c09006829986a2964a4ccbc09d881",
    "title": "Marina de Guerra desplegará vehículos anfibios en Piura para rescatar a personas en zonas inundadas"
   },
+  "https://larepublica.pe/sociedad/2026/12/05/nos-sentimos-abandonados-el-drama-de-las-familias-y-una-reportera-afectadas-por-las-inundaciones-en-piura-308545": {
+   "checked_at": "2026-12-05T16:57:53.498694-05:00",
+   "extraction": {
+    "incidents": []
+   },
+   "model": "gpt-6-luna",
+   "published_at": "2026-12-05T21:49:12+00:00",
+   "text_sha": "777fb18770a291e5473498780924a449f105ecb3f24d217490bad538efa8441f",
+   "title": "“Nos sentimos abandonados”: el drama de las familias y una reportera afectadas por las inundaciones en Piura"
+  },
   "https://larepublica.pe/sociedad/2026/12/05/piura-vecinos-utilizan-tinas-para-desplazarse-por-inundaciones-que-superan-el-metro-de-altura-468425": {
    "checked_at": "2026-12-05T13:57:40.868075-05:00",
    "extraction": {
@@ -5009,6 +5019,14 @@
    "input_tokens": 1115,
    "output_tokens": 38,
    "run": "2026-12-05T13:57-05:00",
+   "status": "success"
+  },
+  {
+   "cost_usd": 0.0001669,
+   "day": "2026-12-05",
+   "input_tokens": 1469,
+   "output_tokens": 40,
+   "run": "2026-12-05T16:57-05:00",
    "status": "success"
   }
  ],

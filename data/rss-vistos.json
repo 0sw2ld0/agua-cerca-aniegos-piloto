@@ -1,18 +1,4 @@
 {
- "https://andina.pe/agencia/noticia-el-nino-inundacion-piura-ha-dejado-947-damnificados-y-539-viviendas-inhabitables-1102475.aspx": {
-  "first_seen": "2026-12-03T17:22:33.175396-05:00",
-  "kind": "publisher",
-  "published_at": "2026-12-03T16:37:34-05:00",
-  "title": "El Niño: inundación en Piura ha dejado 947 damnificados y 539 viviendas inhabitables",
-  "url": "https://andina.pe/agencia/noticia-el-nino-inundacion-piura-ha-dejado-947-damnificados-y-539-viviendas-inhabitables-1102475.aspx"
- },
- "https://andina.pe/agencia/noticia-el-nino-inundaciones-piura-han-dejado-947-damnificados-y-539-viviendas-inhabitables-1102475.aspx": {
-  "first_seen": "2026-12-03T16:52:29.806429-05:00",
-  "kind": "publisher",
-  "published_at": "2026-12-03T16:37:34-05:00",
-  "title": "El Niño: inundaciones en Piura han dejado 947 damnificados y 539 viviendas inhabitables",
-  "url": "https://andina.pe/agencia/noticia-el-nino-inundaciones-piura-han-dejado-947-damnificados-y-539-viviendas-inhabitables-1102475.aspx"
- },
  "https://andina.pe/agencia/noticia-lluvias-piura-volvieron-a-inundar-calles-y-rio-chira-esta-alerta-roja-1102694.aspx": {
   "first_seen": "2026-12-05T09:25:20.252763-05:00",
   "kind": "publisher",
@@ -82,6 +68,13 @@
   "published_at": "2026-12-05T16:16:14+00:00",
   "title": "\n                                 Marina de Guerra desplegará vehículos anfibios en Piura para rescatar a personas en zonas inundadas \n                            ",
   "url": "https://larepublica.pe/sociedad/2026/12/05/marina-de-guerra-desplegara-vehiculos-anfibios-en-piura-para-rescatar-a-personas-en-zonas-inundadas-457405"
+ },
+ "https://larepublica.pe/sociedad/2026/12/05/nos-sentimos-abandonados-el-drama-de-las-familias-y-una-reportera-afectadas-por-las-inundaciones-en-piura-308545": {
+  "first_seen": "2026-12-05T16:56:53.909957-05:00",
+  "kind": "publisher",
+  "published_at": "2026-12-05T21:49:12+00:00",
+  "title": "\n                                 “Nos sentimos abandonados”: el drama de las familias y una reportera afectadas por las inundaciones en Piura \n                            ",
+  "url": "https://larepublica.pe/sociedad/2026/12/05/nos-sentimos-abandonados-el-drama-de-las-familias-y-una-reportera-afectadas-por-las-inundaciones-en-piura-308545"
  },
  "https://larepublica.pe/sociedad/2026/12/05/piura-vecinos-utilizan-tinas-para-desplazarse-por-inundaciones-que-superan-el-metro-de-altura-468425": {
   "first_seen": "2026-12-05T13:56:41.512649-05:00",
