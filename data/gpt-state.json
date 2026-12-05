@@ -2391,6 +2391,16 @@
    "text_sha": "1009ab40b2404a0efeaa8e8b1c310eb7c6a97b2fdbe0185793c82ed130ffe814",
    "title": "Fuertes lluvias inundan calles de Piura y provocan desborde del río Chipillico: vecinos intentan proteger sus viviendas"
   },
+  "https://larepublica.pe/sociedad/2026/12/04/lluvias-en-piura-inundan-el-real-plaza-y-dejan-pasadizos-anegados-en-medio-de-emergencia-climatica-en-el-norte-por-el-fenomeno-del-nino-368588": {
+   "checked_at": "2026-12-04T22:25:40.897781-05:00",
+   "extraction": {
+    "incidents": []
+   },
+   "model": "gpt-6-luna",
+   "published_at": "2026-12-05T03:01:36+00:00",
+   "text_sha": "fb370abe948f42e5bfa1ffce9337f5050e319143749c2cc477f6db19fb176cf2",
+   "title": "Lluvias en Piura inundan el Real Plaza y dejan pasadizos anegados en medio de emergencia climática en el norte por el Fenómeno del Niño"
+  },
   "https://rpp.pe/lima/actualidad/lloviznas-en-lima-sur-provocan-aniegos-en-villa-maria-del-triunfo-y-villa-el-salvador-noticia-1716004": {
    "checked_at": "2026-11-06T14:41:59.308614-05:00",
    "extraction": {
@@ -3114,13 +3124,13 @@
    "title": "¿Qué ocurrió en Piura tras las lluvias que inundaron viviendas y obligaron a rescatar a más de 350 personas?"
   },
   "https://www.infobae.com/peru/2026/12/05/nuevas-lluvias-intensas-vuelven-a-inundar-piura-el-agua-llega-hasta-la-cintura-en-varios-sectores-de-la-ciudad/": {
-   "checked_at": "2026-12-04T21:55:20.595302-05:00",
+   "checked_at": "2026-12-04T22:25:40.897781-05:00",
    "extraction": {
     "incidents": []
    },
    "model": "gpt-6-luna",
    "published_at": "2026-12-05T00:07:21Z",
-   "text_sha": "e548505e96630bf7ec68cb7aebddd2675505bd9ee6b0a0e4b1d85443801251ef",
+   "text_sha": "8ac007d02b4fe72628f91c1fcb762b1ea993cdac552cf07b8c27e510e93737ec",
    "title": "Nuevas lluvias intensas vuelven a inundar Piura EN VIVO: el agua llega hasta la cintura en varios sectores de la ciudad"
   }
  },
@@ -4784,6 +4794,22 @@
    "input_tokens": 2732,
    "output_tokens": 47,
    "run": "2026-12-04T21:55-05:00",
+   "status": "success"
+  },
+  {
+   "cost_usd": 0.0003595,
+   "day": "2026-12-04",
+   "input_tokens": 3360,
+   "output_tokens": 47,
+   "run": "2026-12-04T22:25-05:00",
+   "status": "success"
+  },
+  {
+   "cost_usd": 0.0001408,
+   "day": "2026-12-04",
+   "input_tokens": 1213,
+   "output_tokens": 39,
+   "run": "2026-12-04T22:25-05:00",
    "status": "success"
   }
  ],
