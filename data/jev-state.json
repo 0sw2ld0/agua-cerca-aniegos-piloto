@@ -21093,6 +21093,130 @@
           "output_tokens": 170
         }
       }
+    },
+    "f522e3fa8622efdc63eade0359ca735c3bf8ac42069dc482f824973790725623": {
+      "status": "success",
+      "response": {
+        "model": "jev-1.14.0",
+        "answers": {
+          "has_place": {
+            "type": "noul",
+            "noul": 0.03
+          },
+          "date_0": {
+            "type": "noul",
+            "noul": 0.13
+          },
+          "date_1": {
+            "type": "noul",
+            "noul": 0.83
+          },
+          "date_2": {
+            "type": "noul",
+            "noul": 0.23
+          },
+          "passage_0__observed": {
+            "type": "noul",
+            "noul": 0.82
+          },
+          "passage_0__historical": {
+            "type": "noul",
+            "noul": 0.6
+          },
+          "passage_0__water_present": {
+            "type": "noul",
+            "noul": 0.12
+          },
+          "passage_0__attended": {
+            "type": "noul",
+            "noul": 0.03
+          },
+          "passage_0__removal_work": {
+            "type": "noul",
+            "noul": 0.04
+          }
+        },
+        "usage": {
+          "input_tokens": 1687,
+          "output_tokens": 188
+        }
+      }
+    },
+    "97c274cc8bb7abcfc8b66ca875ae3adb3335f25785831f1ccc00904834545cdc": {
+      "status": "success",
+      "response": {
+        "model": "jev-1.14.0",
+        "answers": {
+          "has_place": {
+            "type": "noul",
+            "noul": 0.03
+          },
+          "date_0": {
+            "type": "noul",
+            "noul": 0.97
+          },
+          "passage_0__observed": {
+            "type": "noul",
+            "noul": 0.98
+          },
+          "passage_0__historical": {
+            "type": "noul",
+            "noul": 0.07
+          },
+          "passage_0__water_present": {
+            "type": "noul",
+            "noul": 0.96
+          },
+          "passage_0__attended": {
+            "type": "noul",
+            "noul": 0.02
+          },
+          "passage_0__removal_work": {
+            "type": "noul",
+            "noul": 0.02
+          }
+        },
+        "usage": {
+          "input_tokens": 1263,
+          "output_tokens": 152
+        }
+      }
+    },
+    "66cdd0ce7b2ea948fd67dde4830bb8ba166ebb1ed942e37c4021cd10c4491bf2": {
+      "status": "success",
+      "response": {
+        "model": "jev-1.14.0",
+        "answers": {
+          "has_place": {
+            "type": "noul",
+            "noul": 0.03
+          },
+          "passage_0__observed": {
+            "type": "noul",
+            "noul": 0.97
+          },
+          "passage_0__historical": {
+            "type": "noul",
+            "noul": 0.09
+          },
+          "passage_0__water_present": {
+            "type": "noul",
+            "noul": 0.96
+          },
+          "passage_0__attended": {
+            "type": "noul",
+            "noul": 0.02
+          },
+          "passage_0__removal_work": {
+            "type": "noul",
+            "noul": 0.03
+          }
+        },
+        "usage": {
+          "input_tokens": 1127,
+          "output_tokens": 134
+        }
+      }
     }
   },
   "attempts": [
@@ -24859,6 +24983,27 @@
       "committed_usd": 6.308400000000001e-05,
       "status": "success",
       "sha256": "7b39eed16e568133276c8b137a4e4babb6ad80f6174f84ecd001bf41fe53c056"
+    },
+    {
+      "day": "2026-12-04",
+      "run": "2026-12-04T22:25-05:00",
+      "committed_usd": 7.085400000000001e-05,
+      "status": "success",
+      "sha256": "f522e3fa8622efdc63eade0359ca735c3bf8ac42069dc482f824973790725623"
+    },
+    {
+      "day": "2026-12-04",
+      "run": "2026-12-04T22:25-05:00",
+      "committed_usd": 5.304600000000001e-05,
+      "status": "success",
+      "sha256": "97c274cc8bb7abcfc8b66ca875ae3adb3335f25785831f1ccc00904834545cdc"
+    },
+    {
+      "day": "2026-12-04",
+      "run": "2026-12-04T22:25-05:00",
+      "committed_usd": 4.7334000000000005e-05,
+      "status": "success",
+      "sha256": "66cdd0ce7b2ea948fd67dde4830bb8ba166ebb1ed942e37c4021cd10c4491bf2"
     }
   ]
 }
