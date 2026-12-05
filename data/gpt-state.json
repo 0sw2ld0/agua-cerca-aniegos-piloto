@@ -3123,6 +3123,29 @@
    "text_sha": "dca60c3aa49d6b7150fde2a877ab7690be35052ece79e0f6b5a0f065a26059e2",
    "title": "¿Qué ocurrió en Piura tras las lluvias que inundaron viviendas y obligaron a rescatar a más de 350 personas?"
   },
+  "https://www.infobae.com/peru/2026/12/05/el-nino-en-el-norte-piura-busca-una-salida-al-riesgo-de-inundaciones/": {
+   "checked_at": "2026-12-05T07:26:01.740611-05:00",
+   "extraction": {
+    "incidents": [
+     {
+      "date_quote": "",
+      "date_relation": "unknown",
+      "district": "",
+      "district_quote": "",
+      "explicit_date": "",
+      "location": "pasos a desnivel",
+      "location_quote": "pasos a desnivel donde el agua puede acumularse durante lluvias inusuales",
+      "summary": "En Lima se identificaron 22 puntos críticos, incluidos pasos a desnivel vulnerables a acumulaciones de agua durante lluvias inusuales.",
+      "timing": "forecast_or_risk",
+      "water_reported": "no"
+     }
+    ]
+   },
+   "model": "gpt-6-luna",
+   "published_at": "2026-12-05T12:17:17Z",
+   "text_sha": "a126f4084a64fa70cd006640f6e9b2b24a167e820fc07b35b33a71b631e42c81",
+   "title": "El Niño en el norte: Piura busca una salida al riesgo de inundaciones "
+  },
   "https://www.infobae.com/peru/2026/12/05/nuevas-lluvias-intensas-vuelven-a-inundar-piura-el-agua-llega-hasta-la-cintura-en-varios-sectores-de-la-ciudad/": {
    "checked_at": "2026-12-04T23:55:26.951688-05:00",
    "extraction": {
@@ -4826,6 +4849,14 @@
    "input_tokens": 3883,
    "output_tokens": 49,
    "run": "2026-12-04T23:55-05:00",
+   "status": "success"
+  },
+  {
+   "cost_usd": 0.0004384,
+   "day": "2026-12-05",
+   "input_tokens": 2244,
+   "output_tokens": 428,
+   "run": "2026-12-05T07:26-05:00",
    "status": "success"
   }
  ],
