@@ -3195,6 +3195,16 @@
    "published_at": "2026-12-05T00:07:21Z",
    "text_sha": "eaf65504c369331f85494ae271115cda43c1bdafcfd954026d3167451ba3571e",
    "title": "Nuevas lluvias intensas vuelven a inundar Piura EN VIVO: el agua llega hasta la cintura en varios sectores de la ciudad"
+  },
+  "https://www.infobae.com/peru/2026/12/05/piura-vuelve-a-quedar-bajo-el-agua-tras-casi-cinco-horas-de-lluvias-torrenciales-viviendas-calles-y-comercios-inundados/": {
+   "checked_at": "2026-12-05T12:26:36.412980-05:00",
+   "extraction": {
+    "incidents": []
+   },
+   "model": "gpt-6-luna",
+   "published_at": "2026-12-05T17:19:45Z",
+   "text_sha": "9fbad03f397cca7104a393ae4f128dbed3e481c4c9d6e577cf6ae232cabf7635",
+   "title": "Piura vuelve a quedar bajo el agua tras casi cinco horas de lluvias torrenciales: viviendas, calles y comercios inundados"
   }
  },
  "attempts": [
@@ -4937,6 +4947,14 @@
    "input_tokens": 1018,
    "output_tokens": 64,
    "run": "2026-12-05T11:26-05:00",
+   "status": "success"
+  },
+  {
+   "cost_usd": 0.0002761,
+   "day": "2026-12-05",
+   "input_tokens": 2526,
+   "output_tokens": 47,
+   "run": "2026-12-05T12:26-05:00",
    "status": "success"
   }
  ],
