@@ -3124,13 +3124,13 @@
    "title": "¿Qué ocurrió en Piura tras las lluvias que inundaron viviendas y obligaron a rescatar a más de 350 personas?"
   },
   "https://www.infobae.com/peru/2026/12/05/nuevas-lluvias-intensas-vuelven-a-inundar-piura-el-agua-llega-hasta-la-cintura-en-varios-sectores-de-la-ciudad/": {
-   "checked_at": "2026-12-04T22:25:40.897781-05:00",
+   "checked_at": "2026-12-04T22:55:18.926710-05:00",
    "extraction": {
     "incidents": []
    },
    "model": "gpt-6-luna",
    "published_at": "2026-12-05T00:07:21Z",
-   "text_sha": "8ac007d02b4fe72628f91c1fcb762b1ea993cdac552cf07b8c27e510e93737ec",
+   "text_sha": "7ffc9c70b6e435fbd97ab568d8c446d36d712036ae9a5cda370b1774aeb6111c",
    "title": "Nuevas lluvias intensas vuelven a inundar Piura EN VIVO: el agua llega hasta la cintura en varios sectores de la ciudad"
   }
  },
@@ -4810,6 +4810,14 @@
    "input_tokens": 1213,
    "output_tokens": 39,
    "run": "2026-12-04T22:25-05:00",
+   "status": "success"
+  },
+  {
+   "cost_usd": 0.0003966,
+   "day": "2026-12-04",
+   "input_tokens": 3731,
+   "output_tokens": 47,
+   "run": "2026-12-04T22:55-05:00",
    "status": "success"
   }
  ],
