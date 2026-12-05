@@ -258,6 +258,16 @@
    "text_sha": "83ebcc5036d1d599e1091dd094c49546ae761baf5eceecd05734780b36e62f54",
    "title": "Lluvias en Piura: brigadas de la Policía y Ejército rescatan a atrapados por inundaciones"
   },
+  "https://andina.pe/agencia/noticia-lluvias-piura-volvieron-a-inundar-calles-y-rio-chira-esta-alerta-roja-1102694.aspx": {
+   "checked_at": "2026-12-05T09:26:05.968926-05:00",
+   "extraction": {
+    "incidents": []
+   },
+   "model": "gpt-6-luna",
+   "published_at": "2026-12-05T09:05:00-05:00",
+   "text_sha": "841e5aa5a44101d41d2b86cfd4fac3535377cd9203953ec31629f5d1e21f12f1",
+   "title": "Lluvias en Piura volvieron a inundar calles y el río Chira está en alerta roja"
+  },
   "https://andina.pe/agencia/noticia-lluvias-y-desborde-rios-inundan-viviendas-y-cultivos-comunidades-campesinas-cusco-1102356.aspx": {
    "checked_at": "2026-12-02T20:52:00.676752-05:00",
    "extraction": {
@@ -4865,6 +4875,14 @@
    "input_tokens": 4079,
    "output_tokens": 52,
    "run": "2026-12-05T07:56-05:00",
+   "status": "success"
+  },
+  {
+   "cost_usd": 0.0001478,
+   "day": "2026-12-05",
+   "input_tokens": 1253,
+   "output_tokens": 45,
+   "run": "2026-12-05T09:26-05:00",
    "status": "success"
   }
  ],
