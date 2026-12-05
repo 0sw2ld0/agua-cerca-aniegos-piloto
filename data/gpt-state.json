@@ -2381,6 +2381,16 @@
    "text_sha": "651c1bb2e16515d8f85a78936f899c570895ad53cc20fbb20b8b1255b20354a5",
    "title": "ONU alerta de que El Niño llegará a su pico entre diciembre y enero: agravará sequías, inundaciones y calor"
   },
+  "https://larepublica.pe/sociedad/2026/12/04/fuertes-lluvias-inundan-calles-de-piura-y-provocan-desborde-del-rio-chipillico-vecinos-intentan-proteger-sus-viviendas-399836": {
+   "checked_at": "2026-12-04T19:55:07.028169-05:00",
+   "extraction": {
+    "incidents": []
+   },
+   "model": "gpt-6-luna",
+   "published_at": "2026-12-05T00:45:03+00:00",
+   "text_sha": "c71b1258500254ab29c4fa270e27c79678dbd4455ce38e1a2b5d2139b40a98d7",
+   "title": "Fuertes lluvias inundan calles de Piura y provocan desborde del río Chipillico: vecinos intentan proteger sus viviendas"
+  },
   "https://rpp.pe/lima/actualidad/lloviznas-en-lima-sur-provocan-aniegos-en-villa-maria-del-triunfo-y-villa-el-salvador-noticia-1716004": {
    "checked_at": "2026-11-06T14:41:59.308614-05:00",
    "extraction": {
@@ -3104,13 +3114,13 @@
    "title": "¿Qué ocurrió en Piura tras las lluvias que inundaron viviendas y obligaron a rescatar a más de 350 personas?"
   },
   "https://www.infobae.com/peru/2026/12/05/nuevas-lluvias-intensas-vuelven-a-inundar-piura-el-agua-llega-hasta-la-cintura-en-varios-sectores-de-la-ciudad/": {
-   "checked_at": "2026-12-04T19:12:53.375222-05:00",
+   "checked_at": "2026-12-04T19:55:07.028169-05:00",
    "extraction": {
     "incidents": []
    },
    "model": "gpt-6-luna",
    "published_at": "2026-12-05T00:07:21Z",
-   "text_sha": "03df618f8e2181c63b515cc50e01b1a0befcc8951dc8ea0259f2eafeba604555",
+   "text_sha": "93f2c6deee746715a2eb261852528246a924c208f679f6f80df3da96f6886d77",
    "title": "Nuevas lluvias intensas vuelven a inundar Piura: el agua llega hasta la cintura en varios sectores de la ciudad"
   }
  },
@@ -4726,6 +4736,22 @@
    "input_tokens": 1864,
    "output_tokens": 43,
    "run": "2026-12-04T19:12-05:00",
+   "status": "success"
+  },
+  {
+   "cost_usd": 0.0002199,
+   "day": "2026-12-04",
+   "input_tokens": 2014,
+   "output_tokens": 37,
+   "run": "2026-12-04T19:55-05:00",
+   "status": "success"
+  },
+  {
+   "cost_usd": 0.0002088,
+   "day": "2026-12-04",
+   "input_tokens": 1848,
+   "output_tokens": 48,
+   "run": "2026-12-04T19:55-05:00",
    "status": "success"
   }
  ],
