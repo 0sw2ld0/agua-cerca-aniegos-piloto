@@ -3266,6 +3266,16 @@
    "text_sha": "f1f88a5b8234dd239669d5603987ea6f52b961d5402aa0a2212176277691b1dd",
    "title": "Ejército envía 100 soldados de Lima a Piura ante las inundaciones y para reforzar la atención de emergencias"
   },
+  "https://www.infobae.com/peru/2026/12/06/elecciones-2026-vecinos-de-salitral-y-polvorines-en-piura-no-podran-votar-por-inundaciones/": {
+   "checked_at": "2026-12-06T10:29:05.580260-05:00",
+   "extraction": {
+    "incidents": []
+   },
+   "model": "gpt-6-luna",
+   "published_at": "2026-12-06T15:12:21Z",
+   "text_sha": "d406300ac7d2c879b761f31e2bd35c34f8321fec6d4bfa8f3e1d718ef2df0d87",
+   "title": "Elecciones 2026: Vecinos de Salitral y Polvorines en Piura no podrán votar por inundaciones"
+  },
   "https://www.infobae.com/peru/2026/12/06/encuentran-agujero-de-mas-de-un-metro-en-penal-ancon-i-para-ocultar-objetos-prohibidos-estaba-junto-al-desague/": {
    "checked_at": "2026-12-05T19:58:09.205981-05:00",
    "extraction": {
@@ -5081,6 +5091,14 @@
    "input_tokens": 967,
    "output_tokens": 35,
    "run": "2026-12-06T08:58-05:00",
+   "status": "success"
+  },
+  {
+   "cost_usd": 0.0001585,
+   "day": "2026-12-06",
+   "input_tokens": 1390,
+   "output_tokens": 39,
+   "run": "2026-12-06T10:29-05:00",
    "status": "success"
   }
  ],
