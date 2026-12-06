@@ -27,13 +27,6 @@
   "title": "Piura vuelve a inundarse: dirigente denuncia que motobombas no funcionaron y reta a Keiko Fujimori a recorrer las zonas afectadas",
   "url": "https://caretas.pe/nacional/piura-vuelve-a-inundarse-dirigente-denuncia-que-motobombas-no-funcionaron-y-reta-a-keiko-fujimori-a-recorrer-las-zonas-afectadas/"
  },
- "https://elcomercio.pe/lima/sucesos/segunda-vuelta-electoral-en-piura-y-tumbes-reasignan-locales-de-votacion-y-sedes-alternas-ante-posibles-lluvias-intensas-noticia/": {
-  "first_seen": "2026-12-05T00:54:45.215379-05:00",
-  "kind": "publisher",
-  "published_at": "2026-12-04T00:49:34+00:00",
-  "title": "Elecciones bajo amenaza de El Niño: locales de votación inundados, cambios de última hora y el riesgo de nuevas lluvias    ",
-  "url": "https://elcomercio.pe/lima/sucesos/segunda-vuelta-electoral-en-piura-y-tumbes-reasignan-locales-de-votacion-y-sedes-alternas-ante-posibles-lluvias-intensas-noticia/"
- },
  "https://larepublica.pe/sociedad/2026/12/03/onu-alerta-de-que-el-nino-llegara-a-su-pico-entre-diciembre-y-enero-agravara-sequias-inundaciones-y-calor-132576": {
   "first_seen": "2026-12-05T09:55:22.920841-05:00",
   "kind": "publisher",
@@ -103,5 +96,12 @@
   "published_at": "2026-12-05T18:02:57+00:00",
   "title": "¿Por qué Piura y el norte del Perú se inundan cada vez que llueve? La explicación científica detrás de una emergencia que se repite con El Niño",
   "url": "https://www.infobae.com/peru/2026/12/05/por-que-piura-y-el-norte-del-peru-se-inundan-cada-vez-que-llueve-la-explicacion-cientifica-detras-de-una-emergencia-que-se-repite-con-el-nino/"
+ },
+ "https://www.infobae.com/peru/2026/12/06/encuentran-agujero-de-mas-de-un-metro-en-penal-ancon-i-para-ocultar-objetos-prohibidos-estaba-junto-al-desague/": {
+  "first_seen": "2026-12-05T19:57:10.799120-05:00",
+  "kind": "publisher",
+  "published_at": "2026-12-06T00:48:17+00:00",
+  "title": "Encuentran agujero de más de un metro en penal Ancón I para ocultar objetos prohibidos: estaba junto al desagüe",
+  "url": "https://www.infobae.com/peru/2026/12/06/encuentran-agujero-de-mas-de-un-metro-en-penal-ancon-i-para-ocultar-objetos-prohibidos-estaba-junto-al-desague/"
  }
 }
