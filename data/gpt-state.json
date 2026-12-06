@@ -3305,6 +3305,11 @@
    "published_at": "2026-12-06T00:48:17Z",
    "text_sha": "7024716105545fb8c1fc339706f30ae27c90bd69b70700f30f9df357cdbc12c0",
    "title": "Encuentran agujero de más de un metro en penal Ancón I para ocultar objetos prohibidos: estaba junto al desagüe"
+  },
+  "https://www.infobae.com/peru/2026/12/06/lluvias-torrenciales-afectan-lambayeque-y-piura-alertan-por-riesgo-de-inundaciones-en-el-norte-del-pais/": {
+   "error": "RuntimeError",
+   "failed_at": "2026-12-06T17:59:50.892540-05:00",
+   "text_sha": "48f0f56d94b213650910a078a6115c4646fa4fa406c63b996a87bc1d6dcb0b0a"
   }
  },
  "attempts": [
@@ -5136,6 +5141,12 @@
    "output_tokens": 45,
    "run": "2026-12-06T12:29-05:00",
    "status": "success"
+  },
+  {
+   "cost_usd": 0.0022815,
+   "day": "2026-12-06",
+   "run": "2026-12-06T17:59-05:00",
+   "status": "error"
   }
  ],
  "previous_estimated_cost_usd": 0.0183851,
