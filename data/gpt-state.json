@@ -3246,6 +3246,16 @@
    "text_sha": "2ebd40aa319fc7939a7623e1623dcd351a009ac1b2f1d48cda825000f2c88fb8",
    "title": "¿Por qué Piura y el norte del Perú se inundan cada vez que llueve? La explicación científica detrás de una emergencia que se repite con El Niño"
   },
+  "https://www.infobae.com/peru/2026/12/06/ejercito-envia-100-soldados-de-lima-a-piura-ante-las-inundaciones-y-para-reforzar-la-atencion-de-emergencias/": {
+   "checked_at": "2026-12-05T21:28:19.699813-05:00",
+   "extraction": {
+    "incidents": []
+   },
+   "model": "gpt-6-luna",
+   "published_at": "2026-12-06T02:08:24Z",
+   "text_sha": "f1f88a5b8234dd239669d5603987ea6f52b961d5402aa0a2212176277691b1dd",
+   "title": "Ejército envía 100 soldados de Lima a Piura ante las inundaciones y para reforzar la atención de emergencias"
+  },
   "https://www.infobae.com/peru/2026/12/06/encuentran-agujero-de-mas-de-un-metro-en-penal-ancon-i-para-ocultar-objetos-prohibidos-estaba-junto-al-desague/": {
    "checked_at": "2026-12-05T19:58:09.205981-05:00",
    "extraction": {
@@ -5045,6 +5055,14 @@
    "input_tokens": 1769,
    "output_tokens": 62,
    "run": "2026-12-05T19:58-05:00",
+   "status": "success"
+  },
+  {
+   "cost_usd": 0.0002164,
+   "day": "2026-12-05",
+   "input_tokens": 1854,
+   "output_tokens": 62,
+   "run": "2026-12-05T21:28-05:00",
    "status": "success"
   }
  ],
