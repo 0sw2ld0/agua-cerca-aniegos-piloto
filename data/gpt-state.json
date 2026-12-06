@@ -298,6 +298,16 @@
    "text_sha": "c2aa48a0c41be1e1cde0ad778d1a5cbebe9f2ab1fa54c34b3b155a18e19862a3",
    "title": "Ministerio de Vivienda culmina construcción de cámaras de bombeo para prevenir aniegos"
   },
+  "https://andina.pe/agencia/noticia-ministro-belaunde-se-evaluan-alternativas-para-evitar-inundaciones-piura-por-nino-1102777.aspx": {
+   "checked_at": "2026-12-06T08:58:54.876048-05:00",
+   "extraction": {
+    "incidents": []
+   },
+   "model": "gpt-6-luna",
+   "published_at": "2026-12-06T08:46:00-05:00",
+   "text_sha": "9c17a0b86a8ace67617e1b625c15ddd21a5c52329997c9c5715a6e88df14002a",
+   "title": "Ministro Belaúnde: Se evalúan alternativas para evitar inundaciones en Piura por El Niño"
+  },
   "https://andina.pe/agencia/noticia-ministro-vinelli-se-instalo-equipos-para-acelerar-drenaje-zonas-inundadas-piura-1101746.aspx": {
    "checked_at": "2026-11-27T18:52:48.831234-05:00",
    "extraction": {
@@ -5063,6 +5073,14 @@
    "input_tokens": 1854,
    "output_tokens": 62,
    "run": "2026-12-05T21:28-05:00",
+   "status": "success"
+  },
+  {
+   "cost_usd": 0.0001142,
+   "day": "2026-12-06",
+   "input_tokens": 967,
+   "output_tokens": 35,
+   "run": "2026-12-06T08:58-05:00",
    "status": "success"
   }
  ],
