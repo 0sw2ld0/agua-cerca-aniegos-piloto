@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "fuente": "CENEPRED / SIGRID",
- "generated_at": "2026-12-05T23:58:18.838867-05:00",
+ "generated_at": "2026-12-06T00:28:13.353738-05:00",
  "lista": "https://sigrid.cenepred.gob.pe/sigridv3/escenarios/lbam",
  "escenarios": [
   {
@@ -11,7 +11,7 @@
    "inicio": "2026-12-06T00:00:00-05:00",
    "fin": "2026-12-09T00:00:00-05:00",
    "documento": "https://sigrid.cenepred.gob.pe/sigridv3/documento/23738",
-   "estado": "proximo",
+   "estado": "vigente",
    "distritos": 246,
    "niveles": {
     "Muy alto": 140,
@@ -24,79 +24,6 @@
     "ANCASH",
     "CAJAMARCA",
     "LA LIBERTAD",
-    "LAMBAYEQUE",
-    "PIURA",
-    "TUMBES"
-   ]
-  },
-  {
-   "id": "1154",
-   "aviso": "498",
-   "ambito": "COSTA CENTRO Y SUR",
-   "inicio": "2026-12-03T00:00:00-05:00",
-   "fin": "2026-12-06T00:00:00-05:00",
-   "documento": "https://sigrid.cenepred.gob.pe/sigridv3/documento/23725",
-   "estado": "vigente",
-   "distritos": 80,
-   "niveles": {
-    "Bajo": 27,
-    "Medio": 46,
-    "Alto": 7
-   },
-   "descargado": "2026-12-02T17:51:40.630103-05:00",
-   "departamentos": [
-    "AREQUIPA",
-    "CALLAO",
-    "LIMA",
-    "MOQUEGUA",
-    "TACNA"
-   ]
-  },
-  {
-   "id": "1153",
-   "aviso": "497",
-   "ambito": "SELVA",
-   "inicio": "2026-12-03T00:00:00-05:00",
-   "fin": "2026-12-06T00:00:00-05:00",
-   "documento": "https://sigrid.cenepred.gob.pe/sigridv3/documento/23713",
-   "estado": "vigente",
-   "distritos": 94,
-   "niveles": {
-    "Bajo": 10,
-    "Alto": 33,
-    "Medio": 48,
-    "Muy alto": 3
-   },
-   "descargado": "2026-12-02T11:21:04.625864-05:00",
-   "departamentos": [
-    "CUSCO",
-    "HUANUCO",
-    "JUNIN",
-    "LORETO",
-    "MADRE DE DIOS",
-    "PASCO",
-    "PUNO",
-    "UCAYALI"
-   ]
-  },
-  {
-   "id": "1152",
-   "aviso": "496",
-   "ambito": "COSTA NORTE Y SIERRA",
-   "inicio": "2026-12-03T00:00:00-05:00",
-   "fin": "2026-12-06T00:00:00-05:00",
-   "documento": "https://sigrid.cenepred.gob.pe/sigridv3/documento/23705",
-   "estado": "vigente",
-   "distritos": 125,
-   "niveles": {
-    "Alto": 50,
-    "Muy alto": 53,
-    "Medio": 18,
-    "Bajo": 4
-   },
-   "descargado": "2026-12-01T19:19:39.472321-05:00",
-   "departamentos": [
-    "CAJAMARCA",
     "LAMBAYEQUE",
     "PIURA",
     "TUMBES"
