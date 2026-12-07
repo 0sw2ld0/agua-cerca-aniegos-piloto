@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "fuente": "https://portal.indeci.gob.pe/emergencias/",
- "generated_at": "2026-12-07T08:20:12.782737-05:00",
+ "generated_at": "2026-12-07T08:30:49.470766-05:00",
  "reportes": [
   {
    "url": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-17053-7-12-2026-coen-indeci-0800-horas-reporte-n-1-lluvias-intensas-en-el-distrito-de-villa-maria-del-triunfo-lima/",
@@ -18,21 +18,21 @@
  ],
  "incidentes": [
   {
-   "key": "indeci-0faee663ca-jr-progreso-con-av-villa-maria",
-   "district": "Villa María del Triunfo",
-   "location": "Jr. Progreso con Av. Villa María",
-   "summary": "Reporte complementario N.º 17053 del COEN-INDECI (07/12 08:00): lluvias intensas en Villa María del Triunfo. El reporte menciona este lugar en los hechos.",
-   "day": "2026-12-07",
    "coordinates": null,
+   "day": "2026-12-07",
+   "district": "Villa María del Triunfo",
+   "key": "indeci-0faee663ca-jr-progreso-con-av-villa-maria",
+   "location": "Jr. Progreso con Av. Villa María",
+   "origen": "indeci",
    "precision": "Sin punto verificado",
+   "seccion": "hechos",
    "sources": [
     {
      "name": "COEN-INDECI · Reporte 17053, 07/12 08:00",
      "url": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-17053-7-12-2026-coen-indeci-0800-horas-reporte-n-1-lluvias-intensas-en-el-distrito-de-villa-maria-del-triunfo-lima/"
     }
    ],
-   "origen": "indeci",
-   "seccion": "hechos"
+   "summary": "Reporte complementario N.º 17053 del COEN-INDECI (07/12 08:00): lluvias intensas en Villa María del Triunfo. El reporte menciona este lugar en los hechos."
   }
  ],
  "errores": []
