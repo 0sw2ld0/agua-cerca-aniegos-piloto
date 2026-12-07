@@ -242,7 +242,7 @@
   },
   "https://andina.pe/agencia/noticia-lluvias-lambayeque-inundan-calles-provocan-desborde-canales-y-activan-quebradas-1102856.aspx": {
    "error": "RuntimeError",
-   "failed_at": "2026-12-07T08:00:52.639592-05:00",
+   "failed_at": "2026-12-07T14:01:14.138190-05:00",
    "text_sha": "489cedd751a006a04273785ee6ddac24a3fc8c13bf5cbf28d206cd964d8042e6"
   },
   "https://andina.pe/agencia/noticia-lluvias-lima-conoce-los-21-bypass-riesgo-aniego-falta-drenaje-1098769.aspx": {
@@ -5231,6 +5231,12 @@
    "cost_usd": 0.0022815,
    "day": "2026-12-07",
    "run": "2026-12-07T12:01-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.0021344,
+   "day": "2026-12-07",
+   "run": "2026-12-07T14:01-05:00",
    "status": "error"
   }
  ],
