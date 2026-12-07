@@ -2503,7 +2503,7 @@
   },
   "https://larepublica.pe/sociedad/2026/12/07/lambayeque-en-emergencia-por-lluvias-precipitaciones-desbordan-canales-e-inundan-calles-en-varios-distritos-356440": {
    "error": "RuntimeError",
-   "failed_at": "2026-12-07T09:31:14.297221-05:00",
+   "failed_at": "2026-12-07T15:35:49.151875-05:00",
    "text_sha": "95b19b170dec1f0509b5674457d7a262cf2642b31128634cfb5fef53e7af2ddc"
   },
   "https://larepublica.pe/sociedad/2026/12/07/piura-mas-de-500-familias-siguen-afectadas-por-inundaciones-y-lluvias-en-veintiseis-de-octubre-358813": {
@@ -5249,6 +5249,12 @@
    "cost_usd": 0.00213147,
    "day": "2026-12-07",
    "run": "2026-12-07T15:05-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00223013,
+   "day": "2026-12-07",
+   "run": "2026-12-07T15:35-05:00",
    "status": "error"
   }
  ],
