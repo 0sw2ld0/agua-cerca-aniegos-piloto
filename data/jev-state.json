@@ -22313,6 +22313,114 @@
           "output_tokens": 134
         }
       }
+    },
+    "b30f163583ceaf27e0a3b1e2deb1b457d4953ceef2ed433fa94fd91896f82707": {
+      "status": "success",
+      "response": {
+        "model": "jev-1.14.0",
+        "answers": {
+          "has_place": {
+            "type": "noul",
+            "noul": 0.02
+          },
+          "passage_0__observed": {
+            "type": "noul",
+            "noul": 0.97
+          },
+          "passage_0__historical": {
+            "type": "noul",
+            "noul": 0.07
+          },
+          "passage_0__water_present": {
+            "type": "noul",
+            "noul": 0.43
+          },
+          "passage_0__attended": {
+            "type": "noul",
+            "noul": 0.02
+          },
+          "passage_0__removal_work": {
+            "type": "noul",
+            "noul": 0.03
+          }
+        },
+        "usage": {
+          "input_tokens": 1062,
+          "output_tokens": 134
+        }
+      }
+    },
+    "daa9ea1d1d481a1c5f6dc441443120dcf40735167811cf6931bd3cbb7ff0f07b": {
+      "status": "success",
+      "response": {
+        "model": "jev-1.14.0",
+        "answers": {
+          "has_place": {
+            "type": "noul",
+            "noul": 0.03
+          },
+          "passage_0__observed": {
+            "type": "noul",
+            "noul": 0.53
+          },
+          "passage_0__historical": {
+            "type": "noul",
+            "noul": 0.06
+          },
+          "passage_0__water_present": {
+            "type": "noul",
+            "noul": 0.83
+          },
+          "passage_0__attended": {
+            "type": "noul",
+            "noul": 0.02
+          },
+          "passage_0__removal_work": {
+            "type": "noul",
+            "noul": 0.07
+          }
+        },
+        "usage": {
+          "input_tokens": 1107,
+          "output_tokens": 134
+        }
+      }
+    },
+    "f3f9806422d56731eb38db6104b5e0264c1f88d95afc0c9fbbf460f5bdb1327d": {
+      "status": "success",
+      "response": {
+        "model": "jev-1.14.0",
+        "answers": {
+          "has_place": {
+            "type": "noul",
+            "noul": 0.03
+          },
+          "passage_0__observed": {
+            "type": "noul",
+            "noul": 0.96
+          },
+          "passage_0__historical": {
+            "type": "noul",
+            "noul": 0.05
+          },
+          "passage_0__water_present": {
+            "type": "noul",
+            "noul": 0.8
+          },
+          "passage_0__attended": {
+            "type": "noul",
+            "noul": 0.02
+          },
+          "passage_0__removal_work": {
+            "type": "noul",
+            "noul": 0.03
+          }
+        },
+        "usage": {
+          "input_tokens": 978,
+          "output_tokens": 134
+        }
+      }
     }
   },
   "attempts": [
@@ -26303,6 +26411,27 @@
       "committed_usd": 4.368000000000001e-05,
       "status": "success",
       "sha256": "cf1dbfc04b106369a7352afe1341573794fbff85eaf775493681affa139a234b"
+    },
+    {
+      "day": "2026-12-07",
+      "run": "2026-12-07T09:00-05:00",
+      "committed_usd": 4.460400000000001e-05,
+      "status": "success",
+      "sha256": "b30f163583ceaf27e0a3b1e2deb1b457d4953ceef2ed433fa94fd91896f82707"
+    },
+    {
+      "day": "2026-12-07",
+      "run": "2026-12-07T09:00-05:00",
+      "committed_usd": 4.6494000000000006e-05,
+      "status": "success",
+      "sha256": "daa9ea1d1d481a1c5f6dc441443120dcf40735167811cf6931bd3cbb7ff0f07b"
+    },
+    {
+      "day": "2026-12-07",
+      "run": "2026-12-07T09:00-05:00",
+      "committed_usd": 4.1076000000000004e-05,
+      "status": "success",
+      "sha256": "f3f9806422d56731eb38db6104b5e0264c1f88d95afc0c9fbbf460f5bdb1327d"
     }
   ]
 }
