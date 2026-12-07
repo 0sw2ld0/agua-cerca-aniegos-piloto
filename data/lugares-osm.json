@@ -2261,6 +2261,16 @@
    "precision": "Debajo del paso a desnivel según OpenStreetMap · punto referencial (±50 m)",
    "reason": "verified"
   },
+  "villa maria del triunfo|jr progreso con av villa maria": {
+   "checked_at": "2026-12-07T08:20:20.782864-05:00",
+   "evidence": "OSM: cruce de progreso y villa maria",
+   "point": [
+    -76.947427,
+    -12.164114
+   ],
+   "precision": "Cruce de vías según OpenStreetMap · punto referencial (±50 m)",
+   "reason": "verified"
+  },
   "villa maria del triunfo|paso a desnivel de la avenida pachacutec con la avenida 26 de noviembre": {
    "checked_at": "2026-11-06T14:41:59.308614-05:00",
    "evidence": "OSM: cruce de pachacutec y 26 de noviembre; estructura vial a desnivel junto al cruce",
