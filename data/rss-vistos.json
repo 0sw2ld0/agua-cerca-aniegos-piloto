@@ -27,13 +27,6 @@
   "title": "Lluvias en Lambayeque inundan calles, provocan desborde de canales y activan quebradas",
   "url": "https://andina.pe/agencia/noticia-lluvias-lambayeque-inundan-calles-provocan-desborde-canales-y-activan-quebradas-1102856.aspx"
  },
- "https://andina.pe/agencia/noticia-lluvias-piura-volvieron-a-inundar-calles-y-rio-chira-esta-alerta-roja-1102694.aspx": {
-  "first_seen": "2026-12-05T09:25:20.252763-05:00",
-  "kind": "publisher",
-  "published_at": "2026-12-05T09:05:59-05:00",
-  "title": "Lluvias en Piura volvieron a inundar calles y el río Chira está en alerta roja",
-  "url": "https://andina.pe/agencia/noticia-lluvias-piura-volvieron-a-inundar-calles-y-rio-chira-esta-alerta-roja-1102694.aspx"
- },
  "https://andina.pe/agencia/noticia-marina-guerra-despliega-anfibios-para-rescatar-personas-zonas-inundadas-piura-1102695.aspx": {
   "first_seen": "2026-12-05T12:56:38.044975-05:00",
   "kind": "publisher",
@@ -82,6 +75,13 @@
   "published_at": "2026-12-05T18:43:42+00:00",
   "title": "\n                                 Piura: vecinos utilizan tinas para desplazarse por inundaciones que superan el metro de altura \n                            ",
   "url": "https://larepublica.pe/sociedad/2026/12/05/piura-vecinos-utilizan-tinas-para-desplazarse-por-inundaciones-que-superan-el-metro-de-altura-468425"
+ },
+ "https://larepublica.pe/sociedad/2026/12/07/lambayeque-en-emergencia-por-lluvias-precipitaciones-desbordan-canales-e-inundan-calles-en-varios-distritos-356440": {
+  "first_seen": "2026-12-07T09:30:00.787397-05:00",
+  "kind": "publisher",
+  "published_at": "2026-12-07T14:16:50+00:00",
+  "title": "\n                                 Lambayeque en emergencia por lluvias: precipitaciones desbordan canales e inundan calles en varios distritos \n                            ",
+  "url": "https://larepublica.pe/sociedad/2026/12/07/lambayeque-en-emergencia-por-lluvias-precipitaciones-desbordan-canales-e-inundan-calles-en-varios-distritos-356440"
  },
  "https://larepublica.pe/sociedad/2026/12/07/piura-mas-de-500-familias-siguen-afectadas-por-inundaciones-y-lluvias-en-veintiseis-de-octubre-358813": {
   "first_seen": "2026-12-07T08:59:59.474890-05:00",
