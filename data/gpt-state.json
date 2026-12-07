@@ -80,6 +80,11 @@
    "text_sha": "344f356ed22d346053d0a49154bf975a08df14b9fadfa9e4ced2915689938884",
    "title": "El Niño: Sutran pide a conductores que eviten transitar por tramos inundados por lluvias"
   },
+  "https://andina.pe/agencia/noticia-emergencia-lambayeque-lluvias-intensas-inundan-cerca-del-90-viviendas-pacora-1102864.aspx": {
+   "error": "RuntimeError",
+   "failed_at": "2026-12-07T09:01:28.338472-05:00",
+   "text_sha": "e36729e96148f3573b27bf77786e4281fba2c174ba1d03aed6eeb310b125a608"
+  },
   "https://andina.pe/agencia/noticia-fenomeno-nino-comerciantes-piura-colocan-sacos-arena-ante-posibles-inundaciones-1100675.aspx": {
    "checked_at": "2026-11-19T13:36:48.248443-05:00",
    "extraction": {
@@ -2495,6 +2500,11 @@
    "published_at": "2026-12-05T18:43:42+00:00",
    "text_sha": "ba6b9319a263d540b5ff30e49cc9186d032680565fd6c786743066ba465bc9e4",
    "title": "Piura: vecinos utilizan tinas para desplazarse por inundaciones que superan el metro de altura"
+  },
+  "https://larepublica.pe/sociedad/2026/12/07/piura-mas-de-500-familias-siguen-afectadas-por-inundaciones-y-lluvias-en-veintiseis-de-octubre-358813": {
+   "error": "RuntimeError",
+   "failed_at": "2026-12-07T09:01:28.338472-05:00",
+   "text_sha": "3ac90900f4ceffd8062444755aef21d19267e800fa556e2c19679ddb868f77ba"
   },
   "https://rpp.pe/lima/actualidad/lloviznas-en-lima-sur-provocan-aniegos-en-villa-maria-del-triunfo-y-villa-el-salvador-noticia-1716004": {
    "checked_at": "2026-11-06T14:41:59.308614-05:00",
@@ -5186,6 +5196,18 @@
    "cost_usd": 0.0021344,
    "day": "2026-12-07",
    "run": "2026-12-07T08:00-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00223183,
+   "day": "2026-12-07",
+   "run": "2026-12-07T09:01-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00213147,
+   "day": "2026-12-07",
+   "run": "2026-12-07T09:01-05:00",
    "status": "error"
   }
  ],
