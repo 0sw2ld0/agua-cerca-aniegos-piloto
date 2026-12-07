@@ -82,7 +82,7 @@
   },
   "https://andina.pe/agencia/noticia-emergencia-lambayeque-lluvias-intensas-inundan-cerca-del-90-viviendas-pacora-1102864.aspx": {
    "error": "RuntimeError",
-   "failed_at": "2026-12-07T09:01:28.338472-05:00",
+   "failed_at": "2026-12-07T15:05:48.450877-05:00",
    "text_sha": "e36729e96148f3573b27bf77786e4281fba2c174ba1d03aed6eeb310b125a608"
   },
   "https://andina.pe/agencia/noticia-fenomeno-nino-comerciantes-piura-colocan-sacos-arena-ante-posibles-inundaciones-1100675.aspx": {
@@ -2508,7 +2508,7 @@
   },
   "https://larepublica.pe/sociedad/2026/12/07/piura-mas-de-500-familias-siguen-afectadas-por-inundaciones-y-lluvias-en-veintiseis-de-octubre-358813": {
    "error": "RuntimeError",
-   "failed_at": "2026-12-07T09:01:28.338472-05:00",
+   "failed_at": "2026-12-07T15:05:48.450877-05:00",
    "text_sha": "3ac90900f4ceffd8062444755aef21d19267e800fa556e2c19679ddb868f77ba"
   },
   "https://rpp.pe/lima/actualidad/lloviznas-en-lima-sur-provocan-aniegos-en-villa-maria-del-triunfo-y-villa-el-salvador-noticia-1716004": {
@@ -5237,6 +5237,18 @@
    "cost_usd": 0.0021344,
    "day": "2026-12-07",
    "run": "2026-12-07T14:01-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00223183,
+   "day": "2026-12-07",
+   "run": "2026-12-07T15:05-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00213147,
+   "day": "2026-12-07",
+   "run": "2026-12-07T15:05-05:00",
    "status": "error"
   }
  ],
