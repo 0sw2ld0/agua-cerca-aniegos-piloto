@@ -87,7 +87,7 @@
   },
   "https://andina.pe/agencia/noticia-emergencia-lambayeque-lluvias-intensas-inundan-cerca-del-90-viviendas-pacora-1102864.aspx": {
    "error": "RuntimeError",
-   "failed_at": "2026-12-08T03:06:18.131829-05:00",
+   "failed_at": "2026-12-08T09:07:03.688365-05:00",
    "text_sha": "e36729e96148f3573b27bf77786e4281fba2c174ba1d03aed6eeb310b125a608"
   },
   "https://andina.pe/agencia/noticia-eventual-crecida-del-rio-ica-amenaza-inundar-zonas-entre-puentes-grau-y-puno-1102959.aspx": {
@@ -377,6 +377,11 @@
    "published_at": "2026-12-03T06:25:00-05:00",
    "text_sha": "85c2c2b3184232284ad8994a97db5e081d9e4cea7f56b0577b4afffd23ada43b",
    "title": "Piura: alumnos de la Policía Nacional despliegan jornada de limpieza en lugares inundados"
+  },
+  "https://andina.pe/agencia/noticia-piura-amanece-lluvia-fuerte-intensidad-vuelve-a-inundar-sectores-de-ciudad-1103028.aspx": {
+   "error": "RuntimeError",
+   "failed_at": "2026-12-08T09:07:03.688365-05:00",
+   "text_sha": "0010aae1791d340cd6c73b4bf3c34fe7df948d27e4a77abb09b30dcd89dd2081"
   },
   "https://andina.pe/agencia/noticia-piura-evacuaran-aguas-viviendas-inundadas-y-emitiran-decreto-sobre-manejo-del-sare-1102009.aspx": {
    "checked_at": "2026-11-30T14:47:27.753839-05:00",
@@ -2518,8 +2523,13 @@
   },
   "https://larepublica.pe/sociedad/2026/12/07/piura-mas-de-500-familias-siguen-afectadas-por-inundaciones-y-lluvias-en-veintiseis-de-octubre-358813": {
    "error": "RuntimeError",
-   "failed_at": "2026-12-08T03:06:18.131829-05:00",
+   "failed_at": "2026-12-08T09:07:03.688365-05:00",
    "text_sha": "3ac90900f4ceffd8062444755aef21d19267e800fa556e2c19679ddb868f77ba"
+  },
+  "https://larepublica.pe/sociedad/2026/12/08/el-nino-costero-153-distritos-y-mas-de-53-millones-de-personas-en-riesgo-muy-alto-de-inundaciones-hasta-febrero-de-2027-590560": {
+   "error": "RuntimeError",
+   "failed_at": "2026-12-08T09:07:03.688365-05:00",
+   "text_sha": "6d50179799945193e6caa5b1e61faabcc75185ff4c1b74ee2310f9b53f5e4f57"
   },
   "https://rpp.pe/lima/actualidad/lloviznas-en-lima-sur-provocan-aniegos-en-villa-maria-del-triunfo-y-villa-el-salvador-noticia-1716004": {
    "checked_at": "2026-11-06T14:41:59.308614-05:00",
@@ -5425,6 +5435,30 @@
    "cost_usd": 0.0022643,
    "day": "2026-12-08",
    "run": "2026-12-08T08:36-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00222843,
+   "day": "2026-12-08",
+   "run": "2026-12-08T09:07-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00223183,
+   "day": "2026-12-08",
+   "run": "2026-12-08T09:07-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00213787,
+   "day": "2026-12-08",
+   "run": "2026-12-08T09:07-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00213147,
+   "day": "2026-12-08",
+   "run": "2026-12-08T09:07-05:00",
    "status": "error"
   }
  ],
