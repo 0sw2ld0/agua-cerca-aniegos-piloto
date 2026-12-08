@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T21:06:05.191668-05:00",
+  "generated_at": "2026-12-07T21:35:57.759027-05:00",
   "coverage": "partial",
   "source_errors": 0,
   "reports": [
@@ -22,24 +22,6 @@
         {
           "name": "COEN-INDECI · Reporte 17053, 07/12 08:00",
           "url": "https://portal.indeci.gob.pe/emergencias/reporte-complementario-n-o-17053-7-12-2026-coen-indeci-0800-horas-reporte-n-1-lluvias-intensas-en-el-distrito-de-villa-maria-del-triunfo-lima/"
-        }
-      ]
-    },
-    {
-      "id": -1697759633140942,
-      "kind": "publication",
-      "district": "Lima Metropolitana",
-      "location": "Publicación reciente · por verificar",
-      "summary": "Ejército envía 100 soldados de Lima a Piura ante las inundaciones y para reforzar la atención de emergencias",
-      "date": "2026-12-05",
-      "expires_at": "2026-12-08T02:08:24+00:00",
-      "status": "Fecha del hecho por verificar",
-      "coordinates": null,
-      "precision": "Sin punto verificado",
-      "sources": [
-        {
-          "name": "www.infobae.com",
-          "url": "https://www.infobae.com/peru/2026/12/06/ejercito-envia-100-soldados-de-lima-a-piura-ante-las-inundaciones-y-para-reforzar-la-atencion-de-emergencias/"
         }
       ]
     }
