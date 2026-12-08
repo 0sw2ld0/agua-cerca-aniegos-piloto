@@ -3353,7 +3353,7 @@
   },
   "https://www.infobae.com/peru/2026/12/08/el-nino-costero-en-peru-mas-de-53-millones-de-personas-estan-en-riesgo-muy-alto-por-inundaciones/": {
    "error": "RuntimeError",
-   "failed_at": "2026-12-08T02:36:20.805212-05:00",
+   "failed_at": "2026-12-08T08:36:51.354980-05:00",
    "text_sha": "6cdcf97ea4a91f6db34449e5fe9d49f7f228c1dba5ad87936104c975dd3bc4b4"
   }
  },
@@ -5419,6 +5419,12 @@
    "cost_usd": 0.0021344,
    "day": "2026-12-08",
    "run": "2026-12-08T08:07-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.0022643,
+   "day": "2026-12-08",
+   "run": "2026-12-08T08:36-05:00",
    "status": "error"
   }
  ],
