@@ -3340,6 +3340,11 @@
    "error": "RuntimeError",
    "failed_at": "2026-12-07T18:05:50.348400-05:00",
    "text_sha": "48f0f56d94b213650910a078a6115c4646fa4fa406c63b996a87bc1d6dcb0b0a"
+  },
+  "https://www.infobae.com/peru/2026/12/08/el-nino-costero-en-peru-mas-de-53-millones-de-personas-estan-en-riesgo-muy-alto-por-inundaciones/": {
+   "error": "RuntimeError",
+   "failed_at": "2026-12-07T20:36:13.714659-05:00",
+   "text_sha": "6cdcf97ea4a91f6db34449e5fe9d49f7f228c1dba5ad87936104c975dd3bc4b4"
   }
  },
  "attempts": [
@@ -5284,6 +5289,12 @@
    "cost_usd": 0.0021344,
    "day": "2026-12-07",
    "run": "2026-12-07T20:06-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.0022643,
+   "day": "2026-12-07",
+   "run": "2026-12-07T20:36-05:00",
    "status": "error"
   }
  ],
