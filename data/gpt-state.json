@@ -10,6 +10,11 @@
    "text_sha": "ca15707ad18f371bb4f28b3063dc9818bd74ffa46bfe15e5f1d6c90a82b7339f",
    "title": "Áncash: oleaje anómalo provoca inundación en playa El Dorado de Nuevo Chimbote"
   },
+  "https://andina.pe/agencia/noticia-atencion-mas-53-millones-personas-estan-riesgo-muy-alto-inundaciones-1102979.aspx": {
+   "error": "RuntimeError",
+   "failed_at": "2026-12-07T20:06:10.800439-05:00",
+   "text_sha": "69b908ecf388be39030037d7474138ec9d14929dcb4b7d060bea2df367257586"
+  },
   "https://andina.pe/agencia/noticia-ayacucho-lluvia-fuerte-intensidad-sorprende-a-pobladores-e-inunda-viviendas-y-calles-1099621.aspx": {
    "checked_at": "2026-11-12T10:23:33.629764-05:00",
    "extraction": {
@@ -242,7 +247,7 @@
   },
   "https://andina.pe/agencia/noticia-lluvias-lambayeque-inundan-calles-provocan-desborde-canales-y-activan-quebradas-1102856.aspx": {
    "error": "RuntimeError",
-   "failed_at": "2026-12-07T14:01:14.138190-05:00",
+   "failed_at": "2026-12-07T20:06:10.800439-05:00",
    "text_sha": "489cedd751a006a04273785ee6ddac24a3fc8c13bf5cbf28d206cd964d8042e6"
   },
   "https://andina.pe/agencia/noticia-lluvias-lima-conoce-los-21-bypass-riesgo-aniego-falta-drenaje-1098769.aspx": {
@@ -5267,6 +5272,18 @@
    "cost_usd": 0.0022815,
    "day": "2026-12-07",
    "run": "2026-12-07T18:05-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00213533,
+   "day": "2026-12-07",
+   "run": "2026-12-07T20:06-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.0021344,
+   "day": "2026-12-07",
+   "run": "2026-12-07T20:06-05:00",
    "status": "error"
   }
  ],
