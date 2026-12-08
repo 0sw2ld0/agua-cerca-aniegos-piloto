@@ -92,7 +92,7 @@
   },
   "https://andina.pe/agencia/noticia-eventual-crecida-del-rio-ica-amenaza-inundar-zonas-entre-puentes-grau-y-puno-1102959.aspx": {
    "error": "RuntimeError",
-   "failed_at": "2026-12-08T05:06:30.270972-05:00",
+   "failed_at": "2026-12-08T11:07:07.533669-05:00",
    "text_sha": "30deec66cabd155ce6b42874f455b161f511518434a0ef2ce97b7fb9a9357457"
   },
   "https://andina.pe/agencia/noticia-fenomeno-nino-comerciantes-piura-colocan-sacos-arena-ante-posibles-inundaciones-1100675.aspx": {
@@ -2530,6 +2530,11 @@
    "error": "RuntimeError",
    "failed_at": "2026-12-08T09:07:03.688365-05:00",
    "text_sha": "6d50179799945193e6caa5b1e61faabcc75185ff4c1b74ee2310f9b53f5e4f57"
+  },
+  "https://larepublica.pe/sociedad/2026/12/08/lluvias-intensas-en-piura-vuelven-a-inundar-calles-y-provocan-colapso-de-puente-en-ayabaca-425368": {
+   "error": "RuntimeError",
+   "failed_at": "2026-12-08T11:07:07.533669-05:00",
+   "text_sha": "b8ce4740def5ea4e5902a761033ecbdbe4468edcdce7eba6492072d1bfde2aa2"
   },
   "https://rpp.pe/lima/actualidad/lloviznas-en-lima-sur-provocan-aniegos-en-villa-maria-del-triunfo-y-villa-el-salvador-noticia-1716004": {
    "checked_at": "2026-11-06T14:41:59.308614-05:00",
@@ -5465,6 +5470,18 @@
    "cost_usd": 0.00223013,
    "day": "2026-12-08",
    "run": "2026-12-08T09:37-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00219053,
+   "day": "2026-12-08",
+   "run": "2026-12-08T11:07-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00213787,
+   "day": "2026-12-08",
+   "run": "2026-12-08T11:07-05:00",
    "status": "error"
   }
  ],
