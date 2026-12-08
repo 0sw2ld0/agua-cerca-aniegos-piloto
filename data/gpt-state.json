@@ -2641,7 +2641,7 @@
   },
   "https://www.defensoria.gob.pe/alerta-por-inundaciones-en-diversos-departamentos-del-pais/": {
    "error": "RuntimeError",
-   "failed_at": "2026-12-07T23:36:23.604584-05:00",
+   "failed_at": "2026-12-08T05:36:29.669392-05:00",
    "text_sha": "4c34c32bab247416f6666a64ef2e29255936cae924488da1e8bc7c3cd3fc1497"
   },
   "https://www.defensoria.gob.pe/defensoria-del-pueblo-advierte-riesgos-en-la-instalacion-de-hospital-de-campana-en-tumbes-tras-inundacion-del-terreno-por-intensas-lluvias/": {
@@ -5389,6 +5389,12 @@
    "cost_usd": 0.00213787,
    "day": "2026-12-08",
    "run": "2026-12-08T05:06-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00220243,
+   "day": "2026-12-08",
+   "run": "2026-12-08T05:36-05:00",
    "status": "error"
   }
  ],
