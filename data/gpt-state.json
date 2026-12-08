@@ -87,7 +87,7 @@
   },
   "https://andina.pe/agencia/noticia-emergencia-lambayeque-lluvias-intensas-inundan-cerca-del-90-viviendas-pacora-1102864.aspx": {
    "error": "RuntimeError",
-   "failed_at": "2026-12-08T09:07:03.688365-05:00",
+   "failed_at": "2026-12-08T15:07:27.729514-05:00",
    "text_sha": "e36729e96148f3573b27bf77786e4281fba2c174ba1d03aed6eeb310b125a608"
   },
   "https://andina.pe/agencia/noticia-emergencia-pasco-desborde-rio-inunda-casas-y-plantaciones-el-distrito-palcazu-1103067.aspx": {
@@ -385,7 +385,7 @@
   },
   "https://andina.pe/agencia/noticia-piura-amanece-lluvia-fuerte-intensidad-vuelve-a-inundar-sectores-de-ciudad-1103028.aspx": {
    "error": "RuntimeError",
-   "failed_at": "2026-12-08T09:07:03.688365-05:00",
+   "failed_at": "2026-12-08T15:07:27.729514-05:00",
    "text_sha": "0010aae1791d340cd6c73b4bf3c34fe7df948d27e4a77abb09b30dcd89dd2081"
   },
   "https://andina.pe/agencia/noticia-piura-evacuaran-aguas-viviendas-inundadas-y-emitiran-decreto-sobre-manejo-del-sare-1102009.aspx": {
@@ -2533,12 +2533,12 @@
   },
   "https://larepublica.pe/sociedad/2026/12/07/piura-mas-de-500-familias-siguen-afectadas-por-inundaciones-y-lluvias-en-veintiseis-de-octubre-358813": {
    "error": "RuntimeError",
-   "failed_at": "2026-12-08T09:07:03.688365-05:00",
+   "failed_at": "2026-12-08T15:07:27.729514-05:00",
    "text_sha": "3ac90900f4ceffd8062444755aef21d19267e800fa556e2c19679ddb868f77ba"
   },
   "https://larepublica.pe/sociedad/2026/12/08/el-nino-costero-153-distritos-y-mas-de-53-millones-de-personas-en-riesgo-muy-alto-de-inundaciones-hasta-febrero-de-2027-590560": {
    "error": "RuntimeError",
-   "failed_at": "2026-12-08T09:07:03.688365-05:00",
+   "failed_at": "2026-12-08T15:07:27.729514-05:00",
    "text_sha": "6d50179799945193e6caa5b1e61faabcc75185ff4c1b74ee2310f9b53f5e4f57"
   },
   "https://larepublica.pe/sociedad/2026/12/08/lluvias-intensas-en-piura-vuelven-a-inundar-calles-y-provocan-colapso-de-puente-en-ayabaca-425368": {
@@ -5540,6 +5540,30 @@
    "cost_usd": 0.0022643,
    "day": "2026-12-08",
    "run": "2026-12-08T14:37-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00222843,
+   "day": "2026-12-08",
+   "run": "2026-12-08T15:07-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00223183,
+   "day": "2026-12-08",
+   "run": "2026-12-08T15:07-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00213147,
+   "day": "2026-12-08",
+   "run": "2026-12-08T15:07-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00213787,
+   "day": "2026-12-08",
+   "run": "2026-12-08T15:07-05:00",
    "status": "error"
   }
  ],
