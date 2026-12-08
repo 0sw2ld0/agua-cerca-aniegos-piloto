@@ -2773,7 +2773,7 @@
   },
   "https://www.defensoria.gob.pe/defensoria-del-pueblo-reporta-zonas-en-alerta-por-posibles-inundaciones-en-el-pais/": {
    "error": "RuntimeError",
-   "failed_at": "2026-12-08T12:07:18.314691-05:00",
+   "failed_at": "2026-12-08T18:07:46.971021-05:00",
    "text_sha": "88be64db42633b63acc38dd7bfbfe71e79411f8500a1a6e185e39914b11e5cc4"
   },
   "https://www.defensoria.gob.pe/defensoria-del-pueblo-supervisa-atencion-de-aniegos-en-distritos-de-lima-metropolitana-y-solicita-medidas-urgentes-para-proteger-la-salud-de-la-poblacion/": {
@@ -5610,6 +5610,12 @@
    "cost_usd": 0.00220243,
    "day": "2026-12-08",
    "run": "2026-12-08T17:37-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00218467,
+   "day": "2026-12-08",
+   "run": "2026-12-08T18:07-05:00",
    "status": "error"
   }
  ],
