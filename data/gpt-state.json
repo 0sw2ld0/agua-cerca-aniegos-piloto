@@ -2543,8 +2543,8 @@
   },
   "https://larepublica.pe/sociedad/2026/12/08/lluvias-intensas-en-piura-vuelven-a-inundar-calles-y-provocan-colapso-de-puente-en-ayabaca-425368": {
    "error": "RuntimeError",
-   "failed_at": "2026-12-08T11:07:07.533669-05:00",
-   "text_sha": "b8ce4740def5ea4e5902a761033ecbdbe4468edcdce7eba6492072d1bfde2aa2"
+   "failed_at": "2026-12-08T15:37:28.449001-05:00",
+   "text_sha": "07b5df3da63242ee34886003e5d440da995d7a655808f62cce621a8af417afed"
   },
   "https://rpp.pe/lima/actualidad/lloviznas-en-lima-sur-provocan-aniegos-en-villa-maria-del-triunfo-y-villa-el-salvador-noticia-1716004": {
    "checked_at": "2026-11-06T14:41:59.308614-05:00",
@@ -5564,6 +5564,12 @@
    "cost_usd": 0.00213787,
    "day": "2026-12-08",
    "run": "2026-12-08T15:07-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.0022105,
+   "day": "2026-12-08",
+   "run": "2026-12-08T15:37-05:00",
    "status": "error"
   }
  ],
