@@ -2639,6 +2639,11 @@
    "text_sha": "b488d35077d4a7d315eae44ba6871bde92e4452b4b171a7336be0dbb42fb2116",
    "title": "Emergencia en VES: al menos 50 familias afectadas tras colapso del sistema de alcantarillado por la intensa llovizna"
   },
+  "https://www.defensoria.gob.pe/alerta-por-inundaciones-en-diversos-departamentos-del-pais/": {
+   "error": "RuntimeError",
+   "failed_at": "2026-12-07T23:36:23.604584-05:00",
+   "text_sha": "4c34c32bab247416f6666a64ef2e29255936cae924488da1e8bc7c3cd3fc1497"
+  },
   "https://www.defensoria.gob.pe/defensoria-del-pueblo-advierte-riesgos-en-la-instalacion-de-hospital-de-campana-en-tumbes-tras-inundacion-del-terreno-por-intensas-lluvias/": {
    "checked_at": "2026-11-06T14:41:59.308614-05:00",
    "extraction": {
@@ -5324,6 +5329,12 @@
    "cost_usd": 0.00213787,
    "day": "2026-12-07",
    "run": "2026-12-07T23:06-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00220243,
+   "day": "2026-12-07",
+   "run": "2026-12-07T23:36-05:00",
    "status": "error"
   }
  ],
