@@ -2743,7 +2743,7 @@
   },
   "https://www.defensoria.gob.pe/defensoria-del-pueblo-reporta-zonas-en-alerta-por-posibles-inundaciones-en-el-pais/": {
    "error": "RuntimeError",
-   "failed_at": "2026-12-08T00:06:12.898635-05:00",
+   "failed_at": "2026-12-08T06:07:01.688847-05:00",
    "text_sha": "88be64db42633b63acc38dd7bfbfe71e79411f8500a1a6e185e39914b11e5cc4"
   },
   "https://www.defensoria.gob.pe/defensoria-del-pueblo-supervisa-atencion-de-aniegos-en-distritos-de-lima-metropolitana-y-solicita-medidas-urgentes-para-proteger-la-salud-de-la-poblacion/": {
@@ -3348,7 +3348,7 @@
   },
   "https://www.infobae.com/peru/2026/12/06/lluvias-torrenciales-afectan-lambayeque-y-piura-alertan-por-riesgo-de-inundaciones-en-el-norte-del-pais/": {
    "error": "RuntimeError",
-   "failed_at": "2026-12-08T00:06:12.898635-05:00",
+   "failed_at": "2026-12-08T06:07:01.688847-05:00",
    "text_sha": "48f0f56d94b213650910a078a6115c4646fa4fa406c63b996a87bc1d6dcb0b0a"
   },
   "https://www.infobae.com/peru/2026/12/08/el-nino-costero-en-peru-mas-de-53-millones-de-personas-estan-en-riesgo-muy-alto-por-inundaciones/": {
@@ -5395,6 +5395,18 @@
    "cost_usd": 0.00220243,
    "day": "2026-12-08",
    "run": "2026-12-08T05:36-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00218467,
+   "day": "2026-12-08",
+   "run": "2026-12-08T06:07-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.0022815,
+   "day": "2026-12-08",
+   "run": "2026-12-08T06:07-05:00",
    "status": "error"
   }
  ],
