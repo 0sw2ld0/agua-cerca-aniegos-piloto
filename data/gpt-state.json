@@ -255,6 +255,11 @@
    "text_sha": "80174cebbd181a09152e8a65fb0e6b6cfa7253014d1fb5c9384db8fb2b48aa60",
    "title": "Lluvias causan inundaciones en viviendas y vías públicas al colapsar desagüe en Iquitos"
   },
+  "https://andina.pe/agencia/noticia-lluvias-huaicos-e-inundaciones-ponen-riesgo-a-305-distritos-de-costa-norte-y-sierra-1103088.aspx": {
+   "error": "RuntimeError",
+   "failed_at": "2026-12-09T06:38:42.594854-05:00",
+   "text_sha": "e5a2cca655c4397c1a035111b0b68c8064dc4ad641e8ca4c2ebecd0ade0f2284"
+  },
   "https://andina.pe/agencia/noticia-lluvias-lambayeque-inundan-calles-provocan-desborde-canales-y-activan-quebradas-1102856.aspx": {
    "error": "RuntimeError",
    "failed_at": "2026-12-09T02:38:16.838763-05:00",
@@ -5813,6 +5818,12 @@
    "cost_usd": 0.00224357,
    "day": "2026-12-09",
    "run": "2026-12-09T06:08-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00213833,
+   "day": "2026-12-09",
+   "run": "2026-12-09T06:38-05:00",
    "status": "error"
   }
  ],
