@@ -2561,6 +2561,11 @@
    "failed_at": "2026-12-09T06:08:46.229794-05:00",
    "text_sha": "07b5df3da63242ee34886003e5d440da995d7a655808f62cce621a8af417afed"
   },
+  "https://larepublica.pe/sociedad/2026/12/09/305-distritos-de-costa-y-sierra-en-riesgo-por-lluvias-intensas-huaicos-e-inundaciones-hasta-el-viernes-165033": {
+   "error": "RuntimeError",
+   "failed_at": "2026-12-09T09:09:30.801533-05:00",
+   "text_sha": "6ccee17e9371d5f44c53db550f01e75e4a2fdcd09e171275f843637a1c6d671f"
+  },
   "https://rpp.pe/lima/actualidad/lloviznas-en-lima-sur-provocan-aniegos-en-villa-maria-del-triunfo-y-villa-el-salvador-noticia-1716004": {
    "checked_at": "2026-11-06T14:41:59.308614-05:00",
    "extraction": {
@@ -5864,6 +5869,12 @@
    "cost_usd": 0.00213763,
    "day": "2026-12-09",
    "run": "2026-12-09T08:39-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00221883,
+   "day": "2026-12-09",
+   "run": "2026-12-09T09:09-05:00",
    "status": "error"
   }
  ],
