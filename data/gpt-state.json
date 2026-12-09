@@ -2571,6 +2571,11 @@
    "failed_at": "2026-12-09T09:39:23.331355-05:00",
    "text_sha": "cfe22e11a7848d71a2c01c2f1abe077af585e40852989b88eddc9fa58669b5a5"
   },
+  "https://larepublica.pe/sociedad/2026/12/09/fuertes-lluvias-vuelven-a-inundar-cerro-de-pasco-y-vecinos-reclaman-mejoras-en-el-drenaje-494100": {
+   "error": "RuntimeError",
+   "failed_at": "2026-12-09T11:09:19.440978-05:00",
+   "text_sha": "4720e329c67b3d4e1cca1f44a3ae137084565e465d8d8ea577a7204a5fdf28e2"
+  },
   "https://rpp.pe/lima/actualidad/lloviznas-en-lima-sur-provocan-aniegos-en-villa-maria-del-triunfo-y-villa-el-salvador-noticia-1716004": {
    "checked_at": "2026-11-06T14:41:59.308614-05:00",
    "extraction": {
@@ -5886,6 +5891,12 @@
    "cost_usd": 0.00219143,
    "day": "2026-12-09",
    "run": "2026-12-09T09:39-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00220183,
+   "day": "2026-12-09",
+   "run": "2026-12-09T11:09-05:00",
    "status": "error"
   }
  ],
