@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "fuente": "CENEPRED / SIGRID",
- "generated_at": "2026-12-08T23:38:20.050956-05:00",
+ "generated_at": "2026-12-09T00:08:07.199450-05:00",
  "lista": "https://sigrid.cenepred.gob.pe/sigridv3/escenarios/lbam",
  "escenarios": [
   {
@@ -11,7 +11,7 @@
    "inicio": "2026-12-09T00:00:00-05:00",
    "fin": "2026-12-12T00:00:00-05:00",
    "documento": "https://sigrid.cenepred.gob.pe/sigridv3/documento/23765",
-   "estado": "proximo",
+   "estado": "vigente",
    "distritos": 339,
    "niveles": {
     "Alto": 110,
@@ -52,31 +52,6 @@
     "LIMA",
     "MOQUEGUA",
     "TACNA"
-   ]
-  },
-  {
-   "id": "1155",
-   "aviso": "501",
-   "ambito": "COSTA NORTE Y SIERRA",
-   "inicio": "2026-12-06T00:00:00-05:00",
-   "fin": "2026-12-09T00:00:00-05:00",
-   "documento": "https://sigrid.cenepred.gob.pe/sigridv3/documento/23738",
-   "estado": "vigente",
-   "distritos": 246,
-   "niveles": {
-    "Muy alto": 140,
-    "Alto": 84,
-    "Medio": 20,
-    "Bajo": 2
-   },
-   "descargado": "2026-12-04T17:55:06.042973-05:00",
-   "departamentos": [
-    "ANCASH",
-    "CAJAMARCA",
-    "LA LIBERTAD",
-    "LAMBAYEQUE",
-    "PIURA",
-    "TUMBES"
    ]
   }
  ],

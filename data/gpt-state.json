@@ -87,7 +87,7 @@
   },
   "https://andina.pe/agencia/noticia-emergencia-lambayeque-lluvias-intensas-inundan-cerca-del-90-viviendas-pacora-1102864.aspx": {
    "error": "RuntimeError",
-   "failed_at": "2026-12-08T15:07:27.729514-05:00",
+   "failed_at": "2026-12-09T00:08:08.488180-05:00",
    "text_sha": "e36729e96148f3573b27bf77786e4281fba2c174ba1d03aed6eeb310b125a608"
   },
   "https://andina.pe/agencia/noticia-emergencia-pasco-desborde-rio-inunda-casas-y-plantaciones-el-distrito-palcazu-1103067.aspx": {
@@ -97,7 +97,7 @@
   },
   "https://andina.pe/agencia/noticia-eventual-crecida-del-rio-ica-amenaza-inundar-zonas-entre-puentes-grau-y-puno-1102959.aspx": {
    "error": "RuntimeError",
-   "failed_at": "2026-12-08T17:07:55.400186-05:00",
+   "failed_at": "2026-12-09T00:08:08.488180-05:00",
    "text_sha": "30deec66cabd155ce6b42874f455b161f511518434a0ef2ce97b7fb9a9357457"
   },
   "https://andina.pe/agencia/noticia-fenomeno-nino-comerciantes-piura-colocan-sacos-arena-ante-posibles-inundaciones-1100675.aspx": {
@@ -385,7 +385,7 @@
   },
   "https://andina.pe/agencia/noticia-piura-amanece-lluvia-fuerte-intensidad-vuelve-a-inundar-sectores-de-ciudad-1103028.aspx": {
    "error": "RuntimeError",
-   "failed_at": "2026-12-08T15:07:27.729514-05:00",
+   "failed_at": "2026-12-09T00:08:08.488180-05:00",
    "text_sha": "0010aae1791d340cd6c73b4bf3c34fe7df948d27e4a77abb09b30dcd89dd2081"
   },
   "https://andina.pe/agencia/noticia-piura-evacuaran-aguas-viviendas-inundadas-y-emitiran-decreto-sobre-manejo-del-sare-1102009.aspx": {
@@ -867,7 +867,7 @@
   },
   "https://elbuho.pe/2026/12/cabritas-atrapadas-no-solo-las-familias-sufren-animales-tambien-son-victimas-de-las-inundaciones-video/": {
    "error": "RuntimeError",
-   "failed_at": "2026-12-08T16:37:37.966786-05:00",
+   "failed_at": "2026-12-09T00:08:08.488180-05:00",
    "text_sha": "3e27fe497c59b1670638ba597c2eb62a0dd314fa621c4cd68df9bf5b9a792cc0"
   },
   "https://elbuho.pe/2026/12/la-sonrisa-de-keiko-fujimori-tras-inundaciones-en-piura-el-contexto-que-omiten-las-publicaciones-virales/": {
@@ -2533,22 +2533,22 @@
   },
   "https://larepublica.pe/sociedad/2026/12/07/lambayeque-en-emergencia-por-lluvias-precipitaciones-desbordan-canales-e-inundan-calles-en-varios-distritos-356440": {
    "error": "RuntimeError",
-   "failed_at": "2026-12-08T16:08:08.920138-05:00",
+   "failed_at": "2026-12-09T00:08:08.488180-05:00",
    "text_sha": "95b19b170dec1f0509b5674457d7a262cf2642b31128634cfb5fef53e7af2ddc"
   },
   "https://larepublica.pe/sociedad/2026/12/07/piura-mas-de-500-familias-siguen-afectadas-por-inundaciones-y-lluvias-en-veintiseis-de-octubre-358813": {
    "error": "RuntimeError",
-   "failed_at": "2026-12-08T15:07:27.729514-05:00",
+   "failed_at": "2026-12-09T00:08:08.488180-05:00",
    "text_sha": "3ac90900f4ceffd8062444755aef21d19267e800fa556e2c19679ddb868f77ba"
   },
   "https://larepublica.pe/sociedad/2026/12/08/el-nino-costero-153-distritos-y-mas-de-53-millones-de-personas-en-riesgo-muy-alto-de-inundaciones-hasta-febrero-de-2027-590560": {
    "error": "RuntimeError",
-   "failed_at": "2026-12-08T15:07:27.729514-05:00",
+   "failed_at": "2026-12-09T00:08:08.488180-05:00",
    "text_sha": "6d50179799945193e6caa5b1e61faabcc75185ff4c1b74ee2310f9b53f5e4f57"
   },
   "https://larepublica.pe/sociedad/2026/12/08/lluvias-intensas-en-piura-vuelven-a-inundar-calles-y-provocan-colapso-de-puente-en-ayabaca-425368": {
    "error": "RuntimeError",
-   "failed_at": "2026-12-08T15:37:28.449001-05:00",
+   "failed_at": "2026-12-09T00:08:08.488180-05:00",
    "text_sha": "07b5df3da63242ee34886003e5d440da995d7a655808f62cce621a8af417afed"
   },
   "https://rpp.pe/lima/actualidad/lloviznas-en-lima-sur-provocan-aniegos-en-villa-maria-del-triunfo-y-villa-el-salvador-noticia-1716004": {
@@ -2669,9 +2669,14 @@
    "text_sha": "b488d35077d4a7d315eae44ba6871bde92e4452b4b171a7336be0dbb42fb2116",
    "title": "Emergencia en VES: al menos 50 familias afectadas tras colapso del sistema de alcantarillado por la intensa llovizna"
   },
+  "https://www.defensoria.gob.pe/alerta-por-inundaciones-en-diversos-departamentos-del-pais-2/": {
+   "error": "RuntimeError",
+   "failed_at": "2026-12-09T00:08:08.488180-05:00",
+   "text_sha": "d23640f4468576751161115a0acfbd7493e12cf0cf3006fda844e228fe70959c"
+  },
   "https://www.defensoria.gob.pe/alerta-por-inundaciones-en-diversos-departamentos-del-pais/": {
    "error": "RuntimeError",
-   "failed_at": "2026-12-08T17:37:49.975599-05:00",
+   "failed_at": "2026-12-09T00:08:08.488180-05:00",
    "text_sha": "4c34c32bab247416f6666a64ef2e29255936cae924488da1e8bc7c3cd3fc1497"
   },
   "https://www.defensoria.gob.pe/defensoria-del-pueblo-advierte-riesgos-en-la-instalacion-de-hospital-de-campana-en-tumbes-tras-inundacion-del-terreno-por-intensas-lluvias/": {
@@ -3383,12 +3388,12 @@
   },
   "https://www.infobae.com/peru/2026/12/08/el-nino-costero-en-peru-mas-de-53-millones-de-personas-estan-en-riesgo-muy-alto-por-inundaciones/": {
    "error": "RuntimeError",
-   "failed_at": "2026-12-08T14:37:38.015945-05:00",
+   "failed_at": "2026-12-09T00:08:08.488180-05:00",
    "text_sha": "6cdcf97ea4a91f6db34449e5fe9d49f7f228c1dba5ad87936104c975dd3bc4b4"
   },
   "https://www.infobae.com/peru/2026/12/08/lluvias-en-pasco-desbordan-rios-inundan-viviendas-y-dejan-a-una-nina-de-tres-anos-desaparecida-tras-vuelco-de-bote/": {
    "error": "RuntimeError",
-   "failed_at": "2026-12-08T17:07:55.400186-05:00",
+   "failed_at": "2026-12-09T00:08:08.488180-05:00",
    "text_sha": "18eb73f94b04f8a66706fb54cdfd1d3285d076cd8beb5c2162fa5a24c6b52273"
   }
  },
@@ -5640,6 +5645,78 @@
    "cost_usd": 0.0021344,
    "day": "2026-12-08",
    "run": "2026-12-08T20:37-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.0022018,
+   "day": "2026-12-09",
+   "run": "2026-12-09T00:08-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00220243,
+   "day": "2026-12-09",
+   "run": "2026-12-09T00:08-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00224357,
+   "day": "2026-12-09",
+   "run": "2026-12-09T00:08-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.0022105,
+   "day": "2026-12-09",
+   "run": "2026-12-09T00:08-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00222843,
+   "day": "2026-12-09",
+   "run": "2026-12-09T00:08-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00223013,
+   "day": "2026-12-09",
+   "run": "2026-12-09T00:08-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00223183,
+   "day": "2026-12-09",
+   "run": "2026-12-09T00:08-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00217063,
+   "day": "2026-12-09",
+   "run": "2026-12-09T00:08-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00213147,
+   "day": "2026-12-09",
+   "run": "2026-12-09T00:08-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00213787,
+   "day": "2026-12-09",
+   "run": "2026-12-09T00:08-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00213787,
+   "day": "2026-12-09",
+   "run": "2026-12-09T00:08-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.0022643,
+   "day": "2026-12-09",
+   "run": "2026-12-09T00:08-05:00",
    "status": "error"
   }
  ],
