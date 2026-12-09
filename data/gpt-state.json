@@ -3400,6 +3400,11 @@
    "error": "RuntimeError",
    "failed_at": "2026-12-09T06:08:46.229794-05:00",
    "text_sha": "18eb73f94b04f8a66706fb54cdfd1d3285d076cd8beb5c2162fa5a24c6b52273"
+  },
+  "https://www.infobae.com/peru/2026/12/09/piura-11-dias-de-aniegos-y-desbordes-de-desague-errores-en-el-sistema-de-alcantarillado-se-evidencian-tras-intensas-lluvias/": {
+   "error": "RuntimeError",
+   "failed_at": "2026-12-09T07:09:04.304998-05:00",
+   "text_sha": "30af27580850949fb32d6e5deb1fc3711be417fc78c0c42296569a0fa93be5a1"
   }
  },
  "attempts": [
@@ -5824,6 +5829,12 @@
    "cost_usd": 0.00213833,
    "day": "2026-12-09",
    "run": "2026-12-09T06:38-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00229057,
+   "day": "2026-12-09",
+   "run": "2026-12-09T07:09-05:00",
    "status": "error"
   }
  ],
