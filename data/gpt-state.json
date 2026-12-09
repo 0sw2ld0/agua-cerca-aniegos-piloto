@@ -443,6 +443,11 @@
    "text_sha": "d96d6fd29d756abb4e37f89428f744cf25d0dbfd1e51df5c6c525162becde77c",
    "title": "Presidenta anuncia obras de etapa IV del Proyecto de Agua y Alcantarillado de Juliaca"
   },
+  "https://andina.pe/agencia/noticia-pucallpa-alerta-rio-ucayali-supera-umbral-rojo-y-advierten-posibles-inundaciones-1103116.aspx": {
+   "error": "RuntimeError",
+   "failed_at": "2026-12-09T07:39:01.610701-05:00",
+   "text_sha": "a70deb05f1151c1e57c695afb463a7f2ab39f6475bc03a5150fc9c3e709fbc39"
+  },
   "https://andina.pe/agencia/noticia-san-martin-lluvia-intensa-tarapoto-provoca-inundaciones-y-desborde-del-rio-shilcayo-1102106.aspx": {
    "checked_at": "2026-12-01T10:19:56.014017-05:00",
    "extraction": {
@@ -5835,6 +5840,12 @@
    "cost_usd": 0.00229057,
    "day": "2026-12-09",
    "run": "2026-12-09T07:09-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00213407,
+   "day": "2026-12-09",
+   "run": "2026-12-09T07:39-05:00",
    "status": "error"
   }
  ],
