@@ -97,7 +97,7 @@
   },
   "https://andina.pe/agencia/noticia-eventual-crecida-del-rio-ica-amenaza-inundar-zonas-entre-puentes-grau-y-puno-1102959.aspx": {
    "error": "RuntimeError",
-   "failed_at": "2026-12-09T06:08:46.229794-05:00",
+   "failed_at": "2026-12-09T12:09:58.977125-05:00",
    "text_sha": "30deec66cabd155ce6b42874f455b161f511518434a0ef2ce97b7fb9a9357457"
   },
   "https://andina.pe/agencia/noticia-fenomeno-nino-comerciantes-piura-colocan-sacos-arena-ante-posibles-inundaciones-1100675.aspx": {
@@ -390,7 +390,7 @@
   },
   "https://andina.pe/agencia/noticia-piura-amanece-lluvia-fuerte-intensidad-vuelve-a-inundar-sectores-de-ciudad-1103028.aspx": {
    "error": "RuntimeError",
-   "failed_at": "2026-12-09T06:08:46.229794-05:00",
+   "failed_at": "2026-12-09T12:09:58.977125-05:00",
    "text_sha": "0010aae1791d340cd6c73b4bf3c34fe7df948d27e4a77abb09b30dcd89dd2081"
   },
   "https://andina.pe/agencia/noticia-piura-evacuaran-aguas-viviendas-inundadas-y-emitiran-decreto-sobre-manejo-del-sare-1102009.aspx": {
@@ -877,7 +877,7 @@
   },
   "https://elbuho.pe/2026/12/cabritas-atrapadas-no-solo-las-familias-sufren-animales-tambien-son-victimas-de-las-inundaciones-video/": {
    "error": "RuntimeError",
-   "failed_at": "2026-12-09T06:08:46.229794-05:00",
+   "failed_at": "2026-12-09T12:09:58.977125-05:00",
    "text_sha": "3e27fe497c59b1670638ba597c2eb62a0dd314fa621c4cd68df9bf5b9a792cc0"
   },
   "https://elbuho.pe/2026/12/la-sonrisa-de-keiko-fujimori-tras-inundaciones-en-piura-el-contexto-que-omiten-las-publicaciones-virales/": {
@@ -1212,6 +1212,11 @@
    "published_at": "2026-11-28T00:23:26+00:00",
    "text_sha": "03e8ad9722497a1c8d727554cfc41c6d28c6f26224a63689c10936cef037ac2b",
    "title": "Fenómeno El Niño: Sutran exhorta a conductores evitar atravesar desniveles inundados"
+  },
+  "https://elcomercio.pe/lima/sucesos/fenomeno-el-nino-unos-305-distritos-en-costa-y-sierra-enfrentan-riesgo-alto-y-muy-alto-de-inundaciones-por-lluvias-ultimas-noticia/": {
+   "error": "RuntimeError",
+   "failed_at": "2026-12-09T12:09:58.977125-05:00",
+   "text_sha": "ec345a78878b244d248d5503c93d6a8db1b5a65e0a5f664edd120c8dc826ff1c"
   },
   "https://elcomercio.pe/lima/sucesos/furgonetas-quedan-varadas-por-tratar-de-pasar-bypass-inundado-en-villa-el-salvador-tras-lluvias-apuesplan-ultimas-noticia/": {
    "checked_at": "2026-11-06T14:41:59.308614-05:00",
@@ -2553,12 +2558,12 @@
   },
   "https://larepublica.pe/sociedad/2026/12/08/el-nino-costero-153-distritos-y-mas-de-53-millones-de-personas-en-riesgo-muy-alto-de-inundaciones-hasta-febrero-de-2027-590560": {
    "error": "RuntimeError",
-   "failed_at": "2026-12-09T06:08:46.229794-05:00",
+   "failed_at": "2026-12-09T12:09:58.977125-05:00",
    "text_sha": "6d50179799945193e6caa5b1e61faabcc75185ff4c1b74ee2310f9b53f5e4f57"
   },
   "https://larepublica.pe/sociedad/2026/12/08/lluvias-intensas-en-piura-vuelven-a-inundar-calles-y-provocan-colapso-de-puente-en-ayabaca-425368": {
    "error": "RuntimeError",
-   "failed_at": "2026-12-09T06:08:46.229794-05:00",
+   "failed_at": "2026-12-09T12:09:58.977125-05:00",
    "text_sha": "07b5df3da63242ee34886003e5d440da995d7a655808f62cce621a8af417afed"
   },
   "https://larepublica.pe/sociedad/2026/12/09/305-distritos-de-costa-y-sierra-en-riesgo-por-lluvias-intensas-huaicos-e-inundaciones-hasta-el-viernes-165033": {
@@ -2696,12 +2701,12 @@
   },
   "https://www.defensoria.gob.pe/alerta-por-inundaciones-en-diversos-departamentos-del-pais-2/": {
    "error": "RuntimeError",
-   "failed_at": "2026-12-09T06:08:46.229794-05:00",
+   "failed_at": "2026-12-09T12:09:58.977125-05:00",
    "text_sha": "d23640f4468576751161115a0acfbd7493e12cf0cf3006fda844e228fe70959c"
   },
   "https://www.defensoria.gob.pe/alerta-por-inundaciones-en-diversos-departamentos-del-pais/": {
    "error": "RuntimeError",
-   "failed_at": "2026-12-09T06:08:46.229794-05:00",
+   "failed_at": "2026-12-09T12:09:58.977125-05:00",
    "text_sha": "4c34c32bab247416f6666a64ef2e29255936cae924488da1e8bc7c3cd3fc1497"
   },
   "https://www.defensoria.gob.pe/defensoria-del-pueblo-advierte-riesgos-en-la-instalacion-de-hospital-de-campana-en-tumbes-tras-inundacion-del-terreno-por-intensas-lluvias/": {
@@ -5897,6 +5902,54 @@
    "cost_usd": 0.00220183,
    "day": "2026-12-09",
    "run": "2026-12-09T11:09-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.0022018,
+   "day": "2026-12-09",
+   "run": "2026-12-09T12:09-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00220243,
+   "day": "2026-12-09",
+   "run": "2026-12-09T12:09-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.0022105,
+   "day": "2026-12-09",
+   "run": "2026-12-09T12:09-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00222843,
+   "day": "2026-12-09",
+   "run": "2026-12-09T12:09-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00217063,
+   "day": "2026-12-09",
+   "run": "2026-12-09T12:09-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00220047,
+   "day": "2026-12-09",
+   "run": "2026-12-09T12:09-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00213787,
+   "day": "2026-12-09",
+   "run": "2026-12-09T12:09-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00213787,
+   "day": "2026-12-09",
+   "run": "2026-12-09T12:09-05:00",
    "status": "error"
   }
  ],
