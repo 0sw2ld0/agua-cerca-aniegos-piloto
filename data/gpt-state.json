@@ -12,7 +12,7 @@
   },
   "https://andina.pe/agencia/noticia-atencion-mas-53-millones-personas-estan-riesgo-muy-alto-inundaciones-1102979.aspx": {
    "error": "RuntimeError",
-   "failed_at": "2026-12-08T20:37:52.334524-05:00",
+   "failed_at": "2026-12-09T02:38:16.838763-05:00",
    "text_sha": "69b908ecf388be39030037d7474138ec9d14929dcb4b7d060bea2df367257586"
   },
   "https://andina.pe/agencia/noticia-ayacucho-lluvia-fuerte-intensidad-sorprende-a-pobladores-e-inunda-viviendas-y-calles-1099621.aspx": {
@@ -92,7 +92,7 @@
   },
   "https://andina.pe/agencia/noticia-emergencia-pasco-desborde-rio-inunda-casas-y-plantaciones-el-distrito-palcazu-1103067.aspx": {
    "error": "RuntimeError",
-   "failed_at": "2026-12-08T20:08:33.562493-05:00",
+   "failed_at": "2026-12-09T02:38:16.838763-05:00",
    "text_sha": "5058451675c50eedc4fadc164a081b5912ec8d6a2cddf0d788451ffe03aff195"
   },
   "https://andina.pe/agencia/noticia-eventual-crecida-del-rio-ica-amenaza-inundar-zonas-entre-puentes-grau-y-puno-1102959.aspx": {
@@ -257,7 +257,7 @@
   },
   "https://andina.pe/agencia/noticia-lluvias-lambayeque-inundan-calles-provocan-desborde-canales-y-activan-quebradas-1102856.aspx": {
    "error": "RuntimeError",
-   "failed_at": "2026-12-08T20:37:52.334524-05:00",
+   "failed_at": "2026-12-09T02:38:16.838763-05:00",
    "text_sha": "489cedd751a006a04273785ee6ddac24a3fc8c13bf5cbf28d206cd964d8042e6"
   },
   "https://andina.pe/agencia/noticia-lluvias-lima-conoce-los-21-bypass-riesgo-aniego-falta-drenaje-1098769.aspx": {
@@ -1547,7 +1547,7 @@
   },
   "https://elcomercio.pe/peru/piura/lluvias-intensas-por-el-fenomeno-el-nino-provocan-aniegos-y-elevan-la-alerta-por-desborde-de-rios-en-piura-y-lambayeque-ultimas-noticia/": {
    "error": "RuntimeError",
-   "failed_at": "2026-12-08T20:37:52.334524-05:00",
+   "failed_at": "2026-12-09T02:38:16.838763-05:00",
    "text_sha": "11eda8febeeaf6f60f2768ca4901b0d11f39c40f76efa56904d8d5ce778f915d"
   },
   "https://elcomercio.pe/peru/piura/piura-amanece-este-domingo-con-calles-y-comercios-inundados-tras-las-fuertes-lluvias-ultimas-noticia/": {
@@ -5717,6 +5717,30 @@
    "cost_usd": 0.0022643,
    "day": "2026-12-09",
    "run": "2026-12-09T00:08-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00222373,
+   "day": "2026-12-09",
+   "run": "2026-12-09T02:38-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00213533,
+   "day": "2026-12-09",
+   "run": "2026-12-09T02:38-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00213763,
+   "day": "2026-12-09",
+   "run": "2026-12-09T02:38-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.0021344,
+   "day": "2026-12-09",
+   "run": "2026-12-09T02:38-05:00",
    "status": "error"
   }
  ],
