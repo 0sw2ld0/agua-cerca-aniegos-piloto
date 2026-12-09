@@ -2566,6 +2566,11 @@
    "failed_at": "2026-12-09T09:09:30.801533-05:00",
    "text_sha": "6ccee17e9371d5f44c53db550f01e75e4a2fdcd09e171275f843637a1c6d671f"
   },
+  "https://larepublica.pe/sociedad/2026/12/09/alerta-en-pucallpa-rio-ucayali-supera-el-umbral-rojo-y-advierten-posibles-inundaciones-en-zonas-bajas-y-riberenas-263637": {
+   "error": "RuntimeError",
+   "failed_at": "2026-12-09T09:39:23.331355-05:00",
+   "text_sha": "cfe22e11a7848d71a2c01c2f1abe077af585e40852989b88eddc9fa58669b5a5"
+  },
   "https://rpp.pe/lima/actualidad/lloviznas-en-lima-sur-provocan-aniegos-en-villa-maria-del-triunfo-y-villa-el-salvador-noticia-1716004": {
    "checked_at": "2026-11-06T14:41:59.308614-05:00",
    "extraction": {
@@ -5875,6 +5880,12 @@
    "cost_usd": 0.00221883,
    "day": "2026-12-09",
    "run": "2026-12-09T09:09-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00219143,
+   "day": "2026-12-09",
+   "run": "2026-12-09T09:39-05:00",
    "status": "error"
   }
  ],
