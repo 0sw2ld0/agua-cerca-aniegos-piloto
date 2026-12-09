@@ -92,7 +92,7 @@
   },
   "https://andina.pe/agencia/noticia-emergencia-pasco-desborde-rio-inunda-casas-y-plantaciones-el-distrito-palcazu-1103067.aspx": {
    "error": "RuntimeError",
-   "failed_at": "2026-12-08T14:07:25.702254-05:00",
+   "failed_at": "2026-12-08T20:08:33.562493-05:00",
    "text_sha": "5058451675c50eedc4fadc164a081b5912ec8d6a2cddf0d788451ffe03aff195"
   },
   "https://andina.pe/agencia/noticia-eventual-crecida-del-rio-ica-amenaza-inundar-zonas-entre-puentes-grau-y-puno-1102959.aspx": {
@@ -5616,6 +5616,12 @@
    "cost_usd": 0.00218467,
    "day": "2026-12-08",
    "run": "2026-12-08T18:07-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00213763,
+   "day": "2026-12-08",
+   "run": "2026-12-08T20:08-05:00",
    "status": "error"
   }
  ],
