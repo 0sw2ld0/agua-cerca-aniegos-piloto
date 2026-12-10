@@ -3456,6 +3456,11 @@
    "failed_at": "2026-12-10T07:10:44.505081-05:00",
    "text_sha": "d3fa2f99be8bbc6b91399e22d47d1e83271d5398101abd1a824271c8106f294f"
   },
+  "https://www.infobae.com/peru/2026/12/10/el-fantasma-del-2017-regresa-a-piura-el-rio-se-acerca-al-limite-critico-que-podria-inundar-varios-pueblos/": {
+   "error": "RuntimeError",
+   "failed_at": "2026-12-10T08:41:52.384629-05:00",
+   "text_sha": "eba9b4c71ecc8924bae914dc68ca134297b9dca22fa9ff67235e8b2183fcd345"
+  },
   "https://www.infobae.com/peru/2026/12/10/lluvias-e-inundaciones-elevan-el-riesgo-de-leptospirosis-en-peru-enfermedad-supera-los-12-mil-casos-y-50-muertos/": {
    "error": "RuntimeError",
    "failed_at": "2026-12-10T06:11:21.477352-05:00",
@@ -6220,6 +6225,12 @@
    "cost_usd": 0.0021385,
    "day": "2026-12-10",
    "run": "2026-12-10T08:11-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00235283,
+   "day": "2026-12-10",
+   "run": "2026-12-10T08:41-05:00",
    "status": "error"
   }
  ],

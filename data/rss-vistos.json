@@ -27,13 +27,6 @@
   "title": "Lluvias, huaicos e inundaciones ponen en riesgo a 305 distritos de la costa norte y sierra",
   "url": "https://andina.pe/agencia/noticia-lluvias-huaicos-e-inundaciones-ponen-riesgo-a-305-distritos-de-costa-norte-y-sierra-1103088.aspx"
  },
- "https://andina.pe/agencia/noticia-piura-amanece-lluvia-fuerte-intensidad-vuelve-a-inundar-sectores-de-ciudad-1103028.aspx": {
-  "first_seen": "2026-12-08T08:36:02.609041-05:00",
-  "kind": "publisher",
-  "published_at": "2026-12-08T08:14:26-05:00",
-  "title": "Piura amanece con lluvia de fuerte intensidad que vuelve a inundar sectores de la ciudad",
-  "url": "https://andina.pe/agencia/noticia-piura-amanece-lluvia-fuerte-intensidad-vuelve-a-inundar-sectores-de-ciudad-1103028.aspx"
- },
  "https://andina.pe/agencia/noticia-pucallpa-alerta-rio-ucayali-supera-umbral-rojo-y-advierten-posibles-inundaciones-1103116.aspx": {
   "first_seen": "2026-12-09T07:37:56.802325-05:00",
   "kind": "publisher",
@@ -138,6 +131,13 @@
   "published_at": "2026-12-10T11:46:36+00:00",
   "title": "Alerta en Piura: prevén lluvias intensas hasta el 11 de diciembre tras inundaciones y daños viales",
   "url": "https://www.infobae.com/peru/2026/12/10/alerta-en-piura-preven-lluvias-intensas-hasta-el-11-de-diciembre-tras-inundaciones-y-danos-viales/"
+ },
+ "https://www.infobae.com/peru/2026/12/10/el-fantasma-del-2017-regresa-a-piura-el-rio-se-acerca-al-limite-critico-que-podria-inundar-varios-pueblos/": {
+  "first_seen": "2026-12-10T08:39:59.758315-05:00",
+  "kind": "publisher",
+  "published_at": "2026-12-10T13:31:32+00:00",
+  "title": "El fantasma del 2017 regresa a Piura: el río se acerca al límite crítico que podría inundar varios pueblos",
+  "url": "https://www.infobae.com/peru/2026/12/10/el-fantasma-del-2017-regresa-a-piura-el-rio-se-acerca-al-limite-critico-que-podria-inundar-varios-pueblos/"
  },
  "https://www.infobae.com/peru/2026/12/10/lluvias-e-inundaciones-elevan-el-riesgo-de-leptospirosis-en-peru-enfermedad-supera-los-12-mil-casos-y-50-muertos/": {
   "first_seen": "2026-12-09T21:08:59.073125-05:00",
