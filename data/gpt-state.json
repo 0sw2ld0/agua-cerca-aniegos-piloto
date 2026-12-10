@@ -3446,6 +3446,11 @@
    "failed_at": "2026-12-10T06:11:21.477352-05:00",
    "text_sha": "30af27580850949fb32d6e5deb1fc3711be417fc78c0c42296569a0fa93be5a1"
   },
+  "https://www.infobae.com/peru/2026/12/10/alerta-en-piura-preven-lluvias-intensas-hasta-el-11-de-diciembre-tras-inundaciones-y-danos-viales/": {
+   "error": "RuntimeError",
+   "failed_at": "2026-12-10T07:10:44.505081-05:00",
+   "text_sha": "d3fa2f99be8bbc6b91399e22d47d1e83271d5398101abd1a824271c8106f294f"
+  },
   "https://www.infobae.com/peru/2026/12/10/lluvias-e-inundaciones-elevan-el-riesgo-de-leptospirosis-en-peru-enfermedad-supera-los-12-mil-casos-y-50-muertos/": {
    "error": "RuntimeError",
    "failed_at": "2026-12-10T06:11:21.477352-05:00",
@@ -6198,6 +6203,12 @@
    "cost_usd": 0.00213763,
    "day": "2026-12-10",
    "run": "2026-12-10T06:11-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.0022897,
+   "day": "2026-12-10",
+   "run": "2026-12-10T07:10-05:00",
    "status": "error"
   }
  ],
