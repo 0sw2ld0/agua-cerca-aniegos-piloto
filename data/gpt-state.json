@@ -1,5 +1,10 @@
 {
  "articles": {
+  "https://andina.pe/agencia/noticia-ancash-lluvia-fuerte-intensidad-y-granizada-provocan-inundaciones-y-danos-huaraz-1103232.aspx": {
+   "error": "RuntimeError",
+   "failed_at": "2026-12-10T08:11:10.792080-05:00",
+   "text_sha": "f72fc9b0cfd6e4beed3495565f874f7f1078f98f1b3e14955286e44d3140a944"
+  },
   "https://andina.pe/agencia/noticia-ancash-oleaje-anomalo-provoca-inundacion-playa-dorado-nuevo-chimbote-1101180.aspx": {
    "checked_at": "2026-11-23T22:44:30.920767-05:00",
    "extraction": {
@@ -6209,6 +6214,12 @@
    "cost_usd": 0.0022897,
    "day": "2026-12-10",
    "run": "2026-12-10T07:10-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.0021385,
+   "day": "2026-12-10",
+   "run": "2026-12-10T08:11-05:00",
    "status": "error"
   }
  ],
