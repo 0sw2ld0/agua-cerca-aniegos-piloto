@@ -4,5 +4,11 @@
  "generated_at": "2026-12-10T10:11:00.481187-05:00",
  "reportes": [],
  "incidentes": [],
- "errores": []
+ "errores": [
+  {
+   "etapa": "portada",
+   "error": "URLError: <urlopen error timed out>"
+  }
+ ],
+ "checked_at": "2026-12-10T11:11:06.132288-05:00"
 }
