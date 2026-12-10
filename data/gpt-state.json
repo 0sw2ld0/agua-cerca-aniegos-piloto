@@ -2596,6 +2596,11 @@
    "failed_at": "2026-12-10T06:11:21.477352-05:00",
    "text_sha": "4720e329c67b3d4e1cca1f44a3ae137084565e465d8d8ea577a7204a5fdf28e2"
   },
+  "https://larepublica.pe/sociedad/2026/12/10/lluvias-por-el-nino-continuan-golpeando-varias-regiones-puentes-destruidos-inundaciones-y-millones-de-personas-en-riesgo-669940": {
+   "error": "RuntimeError",
+   "failed_at": "2026-12-10T12:41:23.116391-05:00",
+   "text_sha": "b18523a898adfeb2db7ff4e753726cd75113517111024d28f742ac5ca31a255b"
+  },
   "https://rpp.pe/lima/actualidad/lloviznas-en-lima-sur-provocan-aniegos-en-villa-maria-del-triunfo-y-villa-el-salvador-noticia-1716004": {
    "checked_at": "2026-11-06T14:41:59.308614-05:00",
    "extraction": {
@@ -2716,12 +2721,12 @@
   },
   "https://www.defensoria.gob.pe/alerta-por-inundaciones-en-diversos-departamentos-del-pais-2/": {
    "error": "RuntimeError",
-   "failed_at": "2026-12-10T06:11:21.477352-05:00",
+   "failed_at": "2026-12-10T12:41:23.116391-05:00",
    "text_sha": "d23640f4468576751161115a0acfbd7493e12cf0cf3006fda844e228fe70959c"
   },
   "https://www.defensoria.gob.pe/alerta-por-inundaciones-en-diversos-departamentos-del-pais-3/": {
    "error": "RuntimeError",
-   "failed_at": "2026-12-10T06:11:21.477352-05:00",
+   "failed_at": "2026-12-10T12:41:23.116391-05:00",
    "text_sha": "3007d5834587308048a271ec5501387a90843b34f8e432e3cdbe9f870c69803f"
   },
   "https://www.defensoria.gob.pe/alerta-por-inundaciones-en-diversos-departamentos-del-pais/": {
@@ -6242,6 +6247,24 @@
    "cost_usd": 0.00218667,
    "day": "2026-12-10",
    "run": "2026-12-10T10:40-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00220333,
+   "day": "2026-12-10",
+   "run": "2026-12-10T12:41-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.0022018,
+   "day": "2026-12-10",
+   "run": "2026-12-10T12:41-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.0025825,
+   "day": "2026-12-10",
+   "run": "2026-12-10T12:41-05:00",
    "status": "error"
   }
  ],
