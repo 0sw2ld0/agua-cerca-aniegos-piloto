@@ -930,6 +930,11 @@
    "text_sha": "1dc1bb3e180f6648af6c1ddf9ab92ce83cf68f1a04bfa7a11e1e34f6b4e4d07e",
    "title": "Fenómeno El Niño: ¿cómo funciona la tecnología que permite identificar inundaciones y zonas que necesitan ayuda urgente? "
   },
+  "https://elcomercio.pe/lima/fenomeno-el-nino-midagri-advierte-a-conductores-que-no-se-arriesguen-a-cruzar-carreteras-inundadas-ultimas-noticia/": {
+   "error": "RuntimeError",
+   "failed_at": "2026-12-10T10:40:58.868648-05:00",
+   "text_sha": "553836c5172710b1178ef25a2bbfcea5058342f91e5179f152eeff2de23f1222"
+  },
   "https://elcomercio.pe/lima/lima-sur-bajo-el-agua-por-que-las-lluvias-se-concentran-en-esta-zona-y-no-en-el-norte-y-como-se-explican-los-65-puntos-de-inundacion-apuesplan-noticia/": {
    "checked_at": "2026-11-06T14:41:59.308614-05:00",
    "extraction": {
@@ -6231,6 +6236,12 @@
    "cost_usd": 0.00235283,
    "day": "2026-12-10",
    "run": "2026-12-10T08:41-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00218667,
+   "day": "2026-12-10",
+   "run": "2026-12-10T10:40-05:00",
    "status": "error"
   }
  ],
