@@ -62,13 +62,6 @@
   "title": "Piura: así se inundaron las zonas más vulnerables de la región tras las lluvias y descargas eléctricas de este jueves",
   "url": "https://elcomercio.pe/peru/piura/piura-asi-se-inundaron-las-zonas-mas-vulnerables-de-la-region-tras-las-lluvias-y-descargas-electricas-de-este-jueves-ultimas-noticia/"
  },
- "https://larepublica.pe/sociedad/2026/12/09/305-distritos-de-costa-y-sierra-en-riesgo-por-lluvias-intensas-huaicos-e-inundaciones-hasta-el-viernes-165033": {
-  "first_seen": "2026-12-09T09:07:58.826789-05:00",
-  "kind": "publisher",
-  "published_at": "2026-12-09T13:56:27+00:00",
-  "title": "\n                                 305 distritos de costa y sierra en riesgo por lluvias intensas, huaicos e inundaciones hasta el viernes \n                            ",
-  "url": "https://larepublica.pe/sociedad/2026/12/09/305-distritos-de-costa-y-sierra-en-riesgo-por-lluvias-intensas-huaicos-e-inundaciones-hasta-el-viernes-165033"
- },
  "https://larepublica.pe/sociedad/2026/12/09/alerta-en-pucallpa-rio-ucayali-supera-el-umbral-rojo-y-advierten-posibles-inundaciones-en-zonas-bajas-y-riberenas-263637": {
   "first_seen": "2026-12-09T09:38:07.945640-05:00",
   "kind": "publisher",
@@ -180,6 +173,13 @@
   "published_at": "2026-12-11T01:00:12+00:00",
   "title": "Perú financiará proyectos de IA para prevenir robos y tecnología satelital para prevenir inundaciones por el Fenómeno El Niño",
   "url": "https://www.infobae.com/peru/2026/12/11/peru-financiara-proyectos-de-ia-para-prevenir-robos-y-tecnologia-satelital-para-prevenir-inundaciones-por-el-fenomeno-el-nino/"
+ },
+ "https://www.infobae.com/peru/2026/12/11/piura-amanece-bajo-el-agua-tras-una-noche-de-lluvias-torrenciales-inundaciones-alcanzan-los-dos-metros-y-familias-abandonan-sus-viviendas/": {
+  "first_seen": "2026-12-11T09:11:47.897193-05:00",
+  "kind": "publisher",
+  "published_at": "2026-12-11T13:48:34+00:00",
+  "title": "Piura amanece bajo el agua tras una noche de lluvias torrenciales: inundaciones alcanzan los dos metros y familias abandonan sus viviendas",
+  "url": "https://www.infobae.com/peru/2026/12/11/piura-amanece-bajo-el-agua-tras-una-noche-de-lluvias-torrenciales-inundaciones-alcanzan-los-dos-metros-y-familias-abandonan-sus-viviendas/"
  },
  "https://www.infobae.com/peru/2026/12/11/piura-vuelve-a-inundarse-tras-una-hora-de-lluvias-intensas-calles-y-sectores-afectados-por-las-precipitaciones/": {
   "first_seen": "2026-12-10T19:40:58.163378-05:00",
