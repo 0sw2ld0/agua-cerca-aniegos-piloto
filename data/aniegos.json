@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T11:43:09.666878-05:00",
+  "generated_at": "2026-12-11T12:13:54.395124-05:00",
   "coverage": "partial",
   "source_errors": 0,
   "reports": [
@@ -19,6 +19,24 @@
         {
           "name": "www.infobae.com",
           "url": "https://www.infobae.com/peru/2026/12/11/lima-enfrenta-riesgo-de-inundaciones-cuales-son-los-distritos-mas-expuestos-y-como-proteger-las-viviendas/"
+        }
+      ]
+    },
+    {
+      "id": -1687747443529339,
+      "kind": "publication",
+      "district": "Lima Metropolitana",
+      "location": "Publicación reciente · por verificar",
+      "summary": "Cenepred: Más de un millón de personas en Lima y Callao viven en riesgo de inundaciones",
+      "date": "2026-12-11",
+      "expires_at": "2026-12-13T16:58:18+00:00",
+      "status": "Fecha del hecho por verificar",
+      "coordinates": null,
+      "precision": "Sin punto verificado",
+      "sources": [
+        {
+          "name": "elcomercio.pe",
+          "url": "https://elcomercio.pe/lima/sucesos/cenepred-mas-de-un-millon-de-personas-en-lima-y-callao-viven-en-riesgo-de-inundaciones-fenomeno-el-nino-ultimas-noticia/"
         }
       ]
     }
