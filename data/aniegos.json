@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T09:13:02.328360-05:00",
+  "generated_at": "2026-12-11T09:43:43.229236-05:00",
   "coverage": "partial",
-  "source_errors": 0,
+  "source_errors": 4,
   "reports": [
     {
       "id": -2876658540604033,
