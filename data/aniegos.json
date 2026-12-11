@@ -1,27 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T13:13:40.412962-05:00",
+  "generated_at": "2026-12-11T13:43:32.787681-05:00",
   "coverage": "partial",
-  "source_errors": 1,
+  "source_errors": 2,
   "reports": [
-    {
-      "id": -2876658540604033,
-      "kind": "publication",
-      "district": "Lima Metropolitana",
-      "location": "Publicación reciente · por verificar",
-      "summary": "Lima enfrenta riesgo de inundaciones: ¿Cuáles son los distritos más expuestos y cómo proteger las viviendas?",
-      "date": "2026-12-11",
-      "expires_at": "2026-12-13T11:44:22+00:00",
-      "status": "Fecha del hecho por verificar",
-      "coordinates": null,
-      "precision": "Sin punto verificado",
-      "sources": [
-        {
-          "name": "www.infobae.com",
-          "url": "https://www.infobae.com/peru/2026/12/11/lima-enfrenta-riesgo-de-inundaciones-cuales-son-los-distritos-mas-expuestos-y-como-proteger-las-viviendas/"
-        }
-      ]
-    },
     {
       "id": -1687747443529339,
       "kind": "publication",
@@ -37,6 +19,24 @@
         {
           "name": "elcomercio.pe",
           "url": "https://elcomercio.pe/lima/sucesos/cenepred-mas-de-un-millon-de-personas-en-lima-y-callao-viven-en-riesgo-de-inundaciones-fenomeno-el-nino-ultimas-noticia/"
+        }
+      ]
+    },
+    {
+      "id": -2876658540604033,
+      "kind": "publication",
+      "district": "Lima Metropolitana",
+      "location": "Publicación reciente · por verificar",
+      "summary": "Lima enfrenta riesgo de inundaciones: ¿Cuáles son los distritos más expuestos y cómo proteger las viviendas?",
+      "date": "2026-12-11",
+      "expires_at": "2026-12-13T11:44:22+00:00",
+      "status": "Fecha del hecho por verificar",
+      "coordinates": null,
+      "precision": "Sin punto verificado",
+      "sources": [
+        {
+          "name": "www.infobae.com",
+          "url": "https://www.infobae.com/peru/2026/12/11/lima-enfrenta-riesgo-de-inundaciones-cuales-son-los-distritos-mas-expuestos-y-como-proteger-las-viviendas/"
         }
       ]
     }
