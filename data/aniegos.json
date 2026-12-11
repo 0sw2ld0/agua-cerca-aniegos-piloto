@@ -1,7 +1,26 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-11T06:42:45.026323-05:00",
+  "generated_at": "2026-12-11T07:12:50.065301-05:00",
   "coverage": "partial",
   "source_errors": 0,
-  "reports": []
+  "reports": [
+    {
+      "id": -2876658540604033,
+      "kind": "publication",
+      "district": "Lima Metropolitana",
+      "location": "Publicación reciente · por verificar",
+      "summary": "Lima enfrenta riesgo de inundaciones: ¿Cuáles son los distritos más expuestos y cómo proteger las viviendas?",
+      "date": "2026-12-11",
+      "expires_at": "2026-12-13T11:44:22+00:00",
+      "status": "Fecha del hecho por verificar",
+      "coordinates": null,
+      "precision": "Sin punto verificado",
+      "sources": [
+        {
+          "name": "www.infobae.com",
+          "url": "https://www.infobae.com/peru/2026/12/11/lima-enfrenta-riesgo-de-inundaciones-cuales-son-los-distritos-mas-expuestos-y-como-proteger-las-viviendas/"
+        }
+      ]
+    }
+  ]
 }
