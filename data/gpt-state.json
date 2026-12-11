@@ -2,7 +2,7 @@
  "articles": {
   "https://andina.pe/agencia/noticia-ancash-lluvia-fuerte-intensidad-y-granizada-provocan-inundaciones-y-danos-huaraz-1103232.aspx": {
    "error": "RuntimeError",
-   "failed_at": "2026-12-10T08:11:10.792080-05:00",
+   "failed_at": "2026-12-11T00:12:16.290736-05:00",
    "text_sha": "f72fc9b0cfd6e4beed3495565f874f7f1078f98f1b3e14955286e44d3140a944"
   },
   "https://andina.pe/agencia/noticia-ancash-oleaje-anomalo-provoca-inundacion-playa-dorado-nuevo-chimbote-1101180.aspx": {
@@ -62,7 +62,7 @@
   },
   "https://andina.pe/agencia/noticia-ee-uu-entrega-kits-higiene-a-las-familias-damnificadas-las-inundaciones-piura-1103166.aspx": {
    "error": "RuntimeError",
-   "failed_at": "2026-12-10T06:11:21.477352-05:00",
+   "failed_at": "2026-12-11T00:12:16.290736-05:00",
    "text_sha": "44d9e32e784dbbdf95f66decd773089370022ef66ecac7e8a4289849c30700b5"
   },
   "https://andina.pe/agencia/noticia-el-nino-inundacion-piura-ha-dejado-947-damnificados-y-539-viviendas-inhabitables-1102475.aspx": {
@@ -267,7 +267,7 @@
   },
   "https://andina.pe/agencia/noticia-lluvias-huaicos-e-inundaciones-ponen-riesgo-a-305-distritos-de-costa-norte-y-sierra-1103088.aspx": {
    "error": "RuntimeError",
-   "failed_at": "2026-12-10T06:11:21.477352-05:00",
+   "failed_at": "2026-12-11T00:12:16.290736-05:00",
    "text_sha": "e5a2cca655c4397c1a035111b0b68c8064dc4ad641e8ca4c2ebecd0ade0f2284"
   },
   "https://andina.pe/agencia/noticia-lluvias-lambayeque-inundan-calles-provocan-desborde-canales-y-activan-quebradas-1102856.aspx": {
@@ -455,7 +455,7 @@
   },
   "https://andina.pe/agencia/noticia-pucallpa-alerta-rio-ucayali-supera-umbral-rojo-y-advierten-posibles-inundaciones-1103116.aspx": {
    "error": "RuntimeError",
-   "failed_at": "2026-12-10T06:11:21.477352-05:00",
+   "failed_at": "2026-12-11T00:12:16.290736-05:00",
    "text_sha": "a70deb05f1151c1e57c695afb463a7f2ab39f6475bc03a5150fc9c3e709fbc39"
   },
   "https://andina.pe/agencia/noticia-san-martin-lluvia-intensa-tarapoto-provoca-inundaciones-y-desborde-del-rio-shilcayo-1102106.aspx": {
@@ -547,6 +547,11 @@
    "published_at": "2026-11-27T13:44:52+00:00",
    "text_sha": "e0c1d9aa3e950d8c2bb4d1ed01d7c1f3c4aac5015e0b8a11dfd9f266f8339fec",
    "title": "Indeci acusa a alcaldes de Piura de no activar motobombas a tiempo durante las inundaciones: \"Es omisión de funciones\""
+  },
+  "https://caretas.pe/nacional/lluvias-intensas-en-peru-de-hasta-100-mm-mas-de-800-mil-personas-estan-en-riesgo-muy-alto-por-inundaciones-y-huaicos/": {
+   "error": "RuntimeError",
+   "failed_at": "2026-12-11T00:12:16.290736-05:00",
+   "text_sha": "21726fe3c3d1942317b995431e460f38773991c30a1a3534b06a286ae5bff3c8"
   },
   "https://caretas.pe/nacional/papa-leon-xiv-expresa-solidaridad-con-damnificados-por-las-lluvias-e-inundaciones-en-piura-y-tumbes/": {
    "checked_at": "2026-11-30T10:16:58.217229-05:00",
@@ -932,7 +937,7 @@
   },
   "https://elcomercio.pe/lima/fenomeno-el-nino-midagri-advierte-a-conductores-que-no-se-arriesguen-a-cruzar-carreteras-inundadas-ultimas-noticia/": {
    "error": "RuntimeError",
-   "failed_at": "2026-12-10T10:40:58.868648-05:00",
+   "failed_at": "2026-12-11T00:12:16.290736-05:00",
    "text_sha": "553836c5172710b1178ef25a2bbfcea5058342f91e5179f152eeff2de23f1222"
   },
   "https://elcomercio.pe/lima/lima-sur-bajo-el-agua-por-que-las-lluvias-se-concentran-en-esta-zona-y-no-en-el-norte-y-como-se-explican-los-65-puntos-de-inundacion-apuesplan-noticia/": {
@@ -1171,6 +1176,11 @@
    "text_sha": "8eed2a0d38193bcbb83577255ce1f00103f577266ed8e296d5cd6628bdec69a6",
    "title": "Chorrillos: desborde del canal Surco inunda calles de Los Cedros"
   },
+  "https://elcomercio.pe/lima/sucesos/defensoria-del-pueblo-hasta-el-10-de-diciembre-se-identificaron-115-zonas-en-alerta-por-inundaciones-en-nueve-departamentos-lluvias-fenomeno-el-nino-ultimas-noticia/": {
+   "error": "RuntimeError",
+   "failed_at": "2026-12-11T00:12:16.290736-05:00",
+   "text_sha": "2f775d8f85ae6388df1c1b8bd1f7c7f289e4f6d38083a2b7086c6800571dd0a1"
+  },
   "https://elcomercio.pe/lima/sucesos/estos-son-los-116-distritos-de-lima-y-callao-expuestos-a-inundaciones-y-huaicos-por-el-nino-costero-que-deben-hacer-las-municipalidades-apuesplan-noticia/": {
    "checked_at": "2026-11-08T10:46:03.660938-05:00",
    "extraction": {
@@ -1230,7 +1240,7 @@
   },
   "https://elcomercio.pe/lima/sucesos/fenomeno-el-nino-unos-305-distritos-en-costa-y-sierra-enfrentan-riesgo-alto-y-muy-alto-de-inundaciones-por-lluvias-ultimas-noticia/": {
    "error": "RuntimeError",
-   "failed_at": "2026-12-10T06:11:21.477352-05:00",
+   "failed_at": "2026-12-11T00:12:16.290736-05:00",
    "text_sha": "ec345a78878b244d248d5503c93d6a8db1b5a65e0a5f664edd120c8dc826ff1c"
   },
   "https://elcomercio.pe/lima/sucesos/furgonetas-quedan-varadas-por-tratar-de-pasar-bypass-inundado-en-villa-el-salvador-tras-lluvias-apuesplan-ultimas-noticia/": {
@@ -1554,6 +1564,11 @@
    "published_at": "2026-11-28T17:49:24+00:00",
    "text_sha": "c35ce2a0a66fee9890930028102e34c49485af5cfc5d3e17db9d5f921553ccab",
    "title": "Alcaldes de Piura piden ayuda urgente al Gobierno tras intensas lluvias que dejan inundaciones y unas 2 mil familias afectadas"
+  },
+  "https://elcomercio.pe/peru/piura/el-nino-golpea-al-norte-marina-recibe-equipos-valorizados-en-s-800-mil-para-atender-emergencias-por-lluvias-e-inundaciones-noticia/": {
+   "error": "RuntimeError",
+   "failed_at": "2026-12-11T00:12:16.290736-05:00",
+   "text_sha": "89e0c005a8732ffb102a6be8b80a359e8b2c04696e3fb8f75e6997155815405e"
   },
   "https://elcomercio.pe/peru/piura/inundaciones-en-piura-una-anciana-fallece-en-urb-ignacio-merino-mientras-familias-siguen-atrapadas-por-aniegos-ultimas-noticia/": {
    "checked_at": "2026-11-28T15:24:16.525107-05:00",
@@ -2583,23 +2598,33 @@
   },
   "https://larepublica.pe/sociedad/2026/12/09/305-distritos-de-costa-y-sierra-en-riesgo-por-lluvias-intensas-huaicos-e-inundaciones-hasta-el-viernes-165033": {
    "error": "RuntimeError",
-   "failed_at": "2026-12-10T06:11:21.477352-05:00",
+   "failed_at": "2026-12-11T00:12:16.290736-05:00",
    "text_sha": "6ccee17e9371d5f44c53db550f01e75e4a2fdcd09e171275f843637a1c6d671f"
   },
   "https://larepublica.pe/sociedad/2026/12/09/alerta-en-pucallpa-rio-ucayali-supera-el-umbral-rojo-y-advierten-posibles-inundaciones-en-zonas-bajas-y-riberenas-263637": {
    "error": "RuntimeError",
-   "failed_at": "2026-12-10T06:11:21.477352-05:00",
+   "failed_at": "2026-12-11T00:12:16.290736-05:00",
    "text_sha": "cfe22e11a7848d71a2c01c2f1abe077af585e40852989b88eddc9fa58669b5a5"
   },
   "https://larepublica.pe/sociedad/2026/12/09/fuertes-lluvias-vuelven-a-inundar-cerro-de-pasco-y-vecinos-reclaman-mejoras-en-el-drenaje-494100": {
    "error": "RuntimeError",
-   "failed_at": "2026-12-10T06:11:21.477352-05:00",
+   "failed_at": "2026-12-11T00:12:16.290736-05:00",
    "text_sha": "4720e329c67b3d4e1cca1f44a3ae137084565e465d8d8ea577a7204a5fdf28e2"
+  },
+  "https://larepublica.pe/sociedad/2026/12/10/apagada-y-sin-operario-asi-encuentran-motobomba-del-estado-en-medio-de-inundaciones-en-piura-659430": {
+   "error": "RuntimeError",
+   "failed_at": "2026-12-11T00:12:16.290736-05:00",
+   "text_sha": "a66b39ea9ce9bc8399c92053b89f9d48f56c23ae13bc280a18c2560463e0b989"
   },
   "https://larepublica.pe/sociedad/2026/12/10/lluvias-por-el-nino-continuan-golpeando-varias-regiones-puentes-destruidos-inundaciones-y-millones-de-personas-en-riesgo-669940": {
    "error": "RuntimeError",
-   "failed_at": "2026-12-10T12:41:23.116391-05:00",
+   "failed_at": "2026-12-11T00:12:16.290736-05:00",
    "text_sha": "b18523a898adfeb2db7ff4e753726cd75113517111024d28f742ac5ca31a255b"
+  },
+  "https://larepublica.pe/sociedad/2026/12/10/lluvias-vuelven-a-inundar-el-chilcal-en-piura-y-vecinos-denuncian-que-bombas-no-funcionarian-gracias-senor-ministro-776010": {
+   "error": "RuntimeError",
+   "failed_at": "2026-12-11T00:12:16.290736-05:00",
+   "text_sha": "a491c8cda8d80121729413be27a61a89cc35c97d42fdacb9e54014278625bafb"
   },
   "https://rpp.pe/lima/actualidad/lloviznas-en-lima-sur-provocan-aniegos-en-villa-maria-del-triunfo-y-villa-el-salvador-noticia-1716004": {
    "checked_at": "2026-11-06T14:41:59.308614-05:00",
@@ -2726,8 +2751,13 @@
   },
   "https://www.defensoria.gob.pe/alerta-por-inundaciones-en-diversos-departamentos-del-pais-3/": {
    "error": "RuntimeError",
-   "failed_at": "2026-12-10T12:41:23.116391-05:00",
+   "failed_at": "2026-12-11T00:12:16.290736-05:00",
    "text_sha": "3007d5834587308048a271ec5501387a90843b34f8e432e3cdbe9f870c69803f"
+  },
+  "https://www.defensoria.gob.pe/alerta-por-inundaciones-en-diversos-departamentos-del-pais-4/": {
+   "error": "RuntimeError",
+   "failed_at": "2026-12-11T00:12:16.290736-05:00",
+   "text_sha": "b162c3a51d766609711d11c5a62ed134baec8f5a1921b0e3b84aa327d04b5f9a"
   },
   "https://www.defensoria.gob.pe/alerta-por-inundaciones-en-diversos-departamentos-del-pais/": {
    "error": "RuntimeError",
@@ -3453,28 +3483,43 @@
   },
   "https://www.infobae.com/peru/2026/12/09/lluvias-y-granizada-provocan-emergencias-en-ancash-huaico-bloquea-carretera-nacional-y-calles-quedan-inundadas-en-huaraz/": {
    "error": "RuntimeError",
-   "failed_at": "2026-12-10T06:11:21.477352-05:00",
+   "failed_at": "2026-12-11T00:12:16.290736-05:00",
    "text_sha": "81f6a3d0a9aa8ecdbe827372584df4e8929939fe4ccac0953c10ee7c064d7e65"
   },
   "https://www.infobae.com/peru/2026/12/09/piura-11-dias-de-aniegos-y-desbordes-de-desague-errores-en-el-sistema-de-alcantarillado-se-evidencian-tras-intensas-lluvias/": {
    "error": "RuntimeError",
-   "failed_at": "2026-12-10T06:11:21.477352-05:00",
+   "failed_at": "2026-12-11T00:12:16.290736-05:00",
    "text_sha": "30af27580850949fb32d6e5deb1fc3711be417fc78c0c42296569a0fa93be5a1"
   },
   "https://www.infobae.com/peru/2026/12/10/alerta-en-piura-preven-lluvias-intensas-hasta-el-11-de-diciembre-tras-inundaciones-y-danos-viales/": {
    "error": "RuntimeError",
-   "failed_at": "2026-12-10T07:10:44.505081-05:00",
+   "failed_at": "2026-12-11T00:12:16.290736-05:00",
    "text_sha": "d3fa2f99be8bbc6b91399e22d47d1e83271d5398101abd1a824271c8106f294f"
   },
   "https://www.infobae.com/peru/2026/12/10/el-fantasma-del-2017-regresa-a-piura-el-rio-se-acerca-al-limite-critico-que-podria-inundar-varios-pueblos/": {
    "error": "RuntimeError",
-   "failed_at": "2026-12-10T08:41:52.384629-05:00",
+   "failed_at": "2026-12-11T00:12:16.290736-05:00",
    "text_sha": "eba9b4c71ecc8924bae914dc68ca134297b9dca22fa9ff67235e8b2183fcd345"
   },
   "https://www.infobae.com/peru/2026/12/10/lluvias-e-inundaciones-elevan-el-riesgo-de-leptospirosis-en-peru-enfermedad-supera-los-12-mil-casos-y-50-muertos/": {
    "error": "RuntimeError",
-   "failed_at": "2026-12-10T06:11:21.477352-05:00",
+   "failed_at": "2026-12-11T00:12:16.290736-05:00",
    "text_sha": "2c7f7ed60d0b09f96562d161329d1d6f45e55cbca54f94b2357faa8f19694403"
+  },
+  "https://www.infobae.com/peru/2026/12/11/oso-hormiguero-aparece-en-plena-zona-inundada-de-piura-serfor-despliega-busqueda-tras-alerta-de-pobladores/": {
+   "error": "RuntimeError",
+   "failed_at": "2026-12-11T00:12:16.290736-05:00",
+   "text_sha": "a5cbeba5b8ea9fae52b22c1896de307fe0f15a61bbf0f844f6e5617c091f53f1"
+  },
+  "https://www.infobae.com/peru/2026/12/11/peru-financiara-proyectos-de-ia-para-prevenir-robos-y-tecnologia-satelital-para-prevenir-inundaciones-por-el-fenomeno-el-nino/": {
+   "error": "RuntimeError",
+   "failed_at": "2026-12-11T00:12:16.290736-05:00",
+   "text_sha": "eed0e6dd697782e4d19c351cbadacddc3edea756a0a739c8d67f0d25731b43f4"
+  },
+  "https://www.infobae.com/peru/2026/12/11/piura-vuelve-a-inundarse-tras-una-hora-de-lluvias-intensas-calles-y-sectores-afectados-por-las-precipitaciones/": {
+   "error": "RuntimeError",
+   "failed_at": "2026-12-11T00:12:16.290736-05:00",
+   "text_sha": "562b20417d651fbc115151cbf83b0ca5688752e1f5c8ec96b5a415a6a40527c1"
   }
  },
  "attempts": [
@@ -6265,6 +6310,156 @@
    "cost_usd": 0.0025825,
    "day": "2026-12-10",
    "run": "2026-12-10T12:41-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.0022033,
+   "day": "2026-12-11",
+   "run": "2026-12-11T00:12-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00220333,
+   "day": "2026-12-11",
+   "run": "2026-12-11T00:12-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00226823,
+   "day": "2026-12-11",
+   "run": "2026-12-11T00:12-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00227403,
+   "day": "2026-12-11",
+   "run": "2026-12-11T00:12-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00231587,
+   "day": "2026-12-11",
+   "run": "2026-12-11T00:12-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.0023547,
+   "day": "2026-12-11",
+   "run": "2026-12-11T00:12-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00217237,
+   "day": "2026-12-11",
+   "run": "2026-12-11T00:12-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.0022592,
+   "day": "2026-12-11",
+   "run": "2026-12-11T00:12-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.0025825,
+   "day": "2026-12-11",
+   "run": "2026-12-11T00:12-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00220183,
+   "day": "2026-12-11",
+   "run": "2026-12-11T00:12-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00220683,
+   "day": "2026-12-11",
+   "run": "2026-12-11T00:12-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00238203,
+   "day": "2026-12-11",
+   "run": "2026-12-11T00:12-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00218667,
+   "day": "2026-12-11",
+   "run": "2026-12-11T00:12-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00218667,
+   "day": "2026-12-11",
+   "run": "2026-12-11T00:12-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00218667,
+   "day": "2026-12-11",
+   "run": "2026-12-11T00:12-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00218667,
+   "day": "2026-12-11",
+   "run": "2026-12-11T00:12-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00218667,
+   "day": "2026-12-11",
+   "run": "2026-12-11T00:12-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00218667,
+   "day": "2026-12-11",
+   "run": "2026-12-11T00:12-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00218667,
+   "day": "2026-12-11",
+   "run": "2026-12-11T00:12-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00218667,
+   "day": "2026-12-11",
+   "run": "2026-12-11T00:12-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00218667,
+   "day": "2026-12-11",
+   "run": "2026-12-11T00:12-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00218667,
+   "day": "2026-12-11",
+   "run": "2026-12-11T00:12-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00218667,
+   "day": "2026-12-11",
+   "run": "2026-12-11T00:12-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00218667,
+   "day": "2026-12-11",
+   "run": "2026-12-11T00:12-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00218667,
+   "day": "2026-12-11",
+   "run": "2026-12-11T00:12-05:00",
    "status": "error"
   }
  ],
