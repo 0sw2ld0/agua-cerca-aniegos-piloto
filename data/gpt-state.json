@@ -2751,12 +2751,12 @@
   },
   "https://www.defensoria.gob.pe/alerta-por-inundaciones-en-diversos-departamentos-del-pais-3/": {
    "error": "RuntimeError",
-   "failed_at": "2026-12-11T00:12:16.290736-05:00",
+   "failed_at": "2026-12-11T06:12:49.163937-05:00",
    "text_sha": "3007d5834587308048a271ec5501387a90843b34f8e432e3cdbe9f870c69803f"
   },
   "https://www.defensoria.gob.pe/alerta-por-inundaciones-en-diversos-departamentos-del-pais-4/": {
    "error": "RuntimeError",
-   "failed_at": "2026-12-11T00:12:16.290736-05:00",
+   "failed_at": "2026-12-11T06:12:49.163937-05:00",
    "text_sha": "b162c3a51d766609711d11c5a62ed134baec8f5a1921b0e3b84aa327d04b5f9a"
   },
   "https://www.defensoria.gob.pe/alerta-por-inundaciones-en-diversos-departamentos-del-pais/": {
@@ -6460,6 +6460,18 @@
    "cost_usd": 0.00218667,
    "day": "2026-12-11",
    "run": "2026-12-11T00:12-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.0022033,
+   "day": "2026-12-11",
+   "run": "2026-12-11T06:12-05:00",
+   "status": "error"
+  },
+  {
+   "cost_usd": 0.00220333,
+   "day": "2026-12-11",
+   "run": "2026-12-11T06:12-05:00",
    "status": "error"
   }
  ],
