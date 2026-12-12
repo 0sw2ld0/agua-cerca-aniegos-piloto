@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T14:15:05.412231-05:00",
+  "generated_at": "2026-12-12T14:45:05.499308-05:00",
   "coverage": "partial",
   "source_errors": 1,
   "reports": [
@@ -11,7 +11,7 @@
       "location": "Publicación reciente · por verificar",
       "summary": "Lluvias de 20 mm en Lima afectarían 21 pasos a desnivel y vías principales: \"Se inunda la capital\"",
       "date": "2026-12-12",
-      "expires_at": "2026-12-14T17:05:44+00:00",
+      "expires_at": "2026-12-14T19:26:08+00:00",
       "status": "Fecha del hecho por verificar",
       "coordinates": null,
       "precision": "Sin punto verificado",
