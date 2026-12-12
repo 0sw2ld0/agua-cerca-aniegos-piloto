@@ -1,9 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T10:14:49.051548-05:00",
+  "generated_at": "2026-12-12T10:44:50.815709-05:00",
   "coverage": "partial",
   "source_errors": 1,
   "reports": [
+    {
+      "id": -2525120781984944,
+      "kind": "publication",
+      "district": "Lima Metropolitana",
+      "location": "Publicación reciente · por verificar",
+      "summary": "El Niño y la amenaza de inundar Lima: 21 distritos en riesgo, 21 by-pass vulnerables y alerta por la Costa Verde",
+      "date": "2026-12-12",
+      "expires_at": "2026-12-14T15:24:35+00:00",
+      "status": "Fecha del hecho por verificar",
+      "coordinates": null,
+      "precision": "Sin punto verificado",
+      "sources": [
+        {
+          "name": "elcomercio.pe",
+          "url": "https://elcomercio.pe/lima/sucesos/que-pasara-con-lima-y-callao-durante-las-lluvias-que-causara-el-nino-durante-el-verano-noticia/"
+        }
+      ]
+    },
     {
       "id": -1687747443529339,
       "kind": "publication",
