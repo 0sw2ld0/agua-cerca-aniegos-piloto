@@ -1,14 +1,8 @@
 {
  "schema_version": 1,
  "fuente": "https://portal.indeci.gob.pe/emergencias/",
- "generated_at": "2026-12-12T11:44:59.159822-05:00",
+ "generated_at": "2026-12-12T13:09:04.592686-05:00",
  "reportes": [],
  "incidentes": [],
- "errores": [
-  {
-   "etapa": "portada",
-   "error": "URLError: <urlopen error timed out>"
-  }
- ],
- "checked_at": "2026-12-12T12:44:55.102756-05:00"
+ "errores": []
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-12T12:45:35.496998-05:00",
+  "generated_at": "2026-12-12T13:09:08.992042-05:00",
   "coverage": "partial",
   "source_errors": 1,
   "reports": [
@@ -29,7 +29,7 @@
       "location": "Publicación reciente · por verificar",
       "summary": "El Niño y la amenaza de inundar Lima: 21 distritos en riesgo, 21 by-pass vulnerables y alerta por la Costa Verde",
       "date": "2026-12-12",
-      "expires_at": "2026-12-14T15:24:35+00:00",
+      "expires_at": "2026-12-14T17:57:01+00:00",
       "status": "Fecha del hecho por verificar",
       "coordinates": null,
       "precision": "Sin punto verificado",
