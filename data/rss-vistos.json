@@ -104,13 +104,6 @@
   "title": "\n                                 Lluvias en Perú: un desaparecido, casas inundadas y familias aisladas tras precipitaciones en Piura, Cajamarca y Pasco \n                            ",
   "url": "https://larepublica.pe/sociedad/2026/12/12/lluvias-en-peru-un-desaparecido-casas-inundadas-y-familias-aisladas-tras-precipitaciones-en-piura-cajamarca-y-pasco-463608"
  },
- "https://www.defensoria.gob.pe/alerta-por-inundaciones-en-diversos-departamentos-del-pais-4/": {
-  "first_seen": "2026-12-10T21:11:11.119534-05:00",
-  "kind": "official",
-  "published_at": "2026-12-11T01:57:21+00:00",
-  "title": "Alerta por inundaciones en diversos departamentos del país",
-  "url": "https://www.defensoria.gob.pe/alerta-por-inundaciones-en-diversos-departamentos-del-pais-4/"
- },
  "https://www.defensoria.gob.pe/alerta-por-inundaciones-en-diversos-departamentos-del-pais-5/": {
   "first_seen": "2026-12-11T23:42:52.930522-05:00",
   "kind": "official",
@@ -194,5 +187,12 @@
   "published_at": "2026-12-12T17:48:53+00:00",
   "title": "Piura sigue inundada, pese al cese de las lluvias: vecinos exigen ayuda ante la amenaza de nuevas tormentas",
   "url": "https://www.infobae.com/peru/2026/12/12/piura-sigue-inundada-pese-al-cese-de-las-lluvias-vecinos-exigen-ayuda-ante-la-amenaza-de-nuevas-tormentas/"
+ },
+ "https://www.infobae.com/peru/2026/12/13/hospital-de-essalud-en-pasco-queda-bajo-el-agua-tras-intensas-lluvias-inundacion-alcanza-sotano-y-areas-de-atencion/": {
+  "first_seen": "2026-12-12T21:14:24.394123-05:00",
+  "kind": "publisher",
+  "published_at": "2026-12-13T01:55:33+00:00",
+  "title": "Hospital de EsSalud en Pasco queda bajo el agua tras intensas lluvias: inundación alcanza sótano y áreas de atención",
+  "url": "https://www.infobae.com/peru/2026/12/13/hospital-de-essalud-en-pasco-queda-bajo-el-agua-tras-intensas-lluvias-inundacion-alcanza-sotano-y-areas-de-atencion/"
  }
 }
