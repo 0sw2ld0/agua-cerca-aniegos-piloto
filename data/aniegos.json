@@ -1,9 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-13T20:46:49.122479-05:00",
+  "generated_at": "2026-12-13T21:16:51.504583-05:00",
   "coverage": "partial",
   "source_errors": 1,
   "reports": [
+    {
+      "id": -1728022088142784,
+      "kind": "publication",
+      "district": "Lima Metropolitana",
+      "location": "Publicación reciente · por verificar",
+      "summary": "La megaobra ambiental de US$13 millones que frenará las olas de calor en Lima, Callao e Ica y evitará inundaciones en Huancayo",
+      "date": "2026-12-13",
+      "expires_at": "2026-12-16T02:07:38+00:00",
+      "status": "Fecha del hecho por verificar",
+      "coordinates": null,
+      "precision": "Sin punto verificado",
+      "sources": [
+        {
+          "name": "larepublica.pe",
+          "url": "https://larepublica.pe/sociedad/2026/12/13/la-megaobra-ambiental-de-us13-millones-que-frenara-las-olas-de-calor-en-lima-callao-e-ica-y-evitara-inundaciones-en-huancayo-215436"
+        }
+      ]
+    },
     {
       "id": -791564487644853,
       "kind": "publication",
