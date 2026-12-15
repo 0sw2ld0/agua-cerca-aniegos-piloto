@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T06:49:25.222510-05:00",
+  "generated_at": "2026-12-15T07:19:18.443833-05:00",
   "coverage": "partial",
   "source_errors": 1,
   "reports": [
@@ -19,24 +19,6 @@
         {
           "name": "larepublica.pe",
           "url": "https://larepublica.pe/sociedad/2026/12/13/la-megaobra-ambiental-de-us13-millones-que-frenara-las-olas-de-calor-en-lima-callao-e-ica-y-evitara-inundaciones-en-huancayo-215436"
-        }
-      ]
-    },
-    {
-      "id": -1716918957298677,
-      "kind": "publication",
-      "district": "Lima Metropolitana",
-      "location": "Publicación reciente · por verificar",
-      "summary": "¿Cómo funciona el radar peruano que busca anticipar huaicos e inundaciones en Lima y qué zonas vigilará?",
-      "date": "2026-12-13",
-      "expires_at": "2026-12-15T12:09:05+00:00",
-      "status": "Fecha del hecho por verificar",
-      "coordinates": null,
-      "precision": "Sin punto verificado",
-      "sources": [
-        {
-          "name": "www.infobae.com",
-          "url": "https://www.infobae.com/peru/2026/12/13/como-funciona-el-radar-peruano-que-busca-anticipar-huaicos-e-inundaciones-en-lima-y-que-zonas-vigilara/"
         }
       ]
     },
