@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-14T20:18:41.796983-05:00",
+  "generated_at": "2026-12-14T20:48:58.252440-05:00",
   "coverage": "partial",
   "source_errors": 1,
   "reports": [
@@ -37,24 +37,6 @@
         {
           "name": "larepublica.pe",
           "url": "https://larepublica.pe/sociedad/2026/12/13/la-megaobra-ambiental-de-us13-millones-que-frenara-las-olas-de-calor-en-lima-callao-e-ica-y-evitara-inundaciones-en-huancayo-215436"
-        }
-      ]
-    },
-    {
-      "id": -2525120781984944,
-      "kind": "publication",
-      "district": "Lima Metropolitana",
-      "location": "Publicación reciente · por verificar",
-      "summary": "El Niño y la amenaza de inundar Lima: 21 distritos en riesgo, 21 by-pass vulnerables y alerta por la Costa Verde",
-      "date": "2026-12-12",
-      "expires_at": "2026-12-15T01:36:03+00:00",
-      "status": "Fecha del hecho por verificar",
-      "coordinates": null,
-      "precision": "Sin punto verificado",
-      "sources": [
-        {
-          "name": "elcomercio.pe",
-          "url": "https://elcomercio.pe/lima/sucesos/que-pasara-con-lima-y-callao-durante-las-lluvias-que-causara-el-nino-durante-el-verano-noticia/"
         }
       ]
     },
