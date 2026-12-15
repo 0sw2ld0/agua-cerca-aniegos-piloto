@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "fuente": "CENEPRED / SIGRID",
- "generated_at": "2026-12-14T23:48:30.784364-05:00",
+ "generated_at": "2026-12-15T00:18:34.217864-05:00",
  "lista": "https://sigrid.cenepred.gob.pe/sigridv3/escenarios/lbam",
  "escenarios": [
   {
@@ -11,7 +11,7 @@
    "inicio": "2026-12-15T00:00:00-05:00",
    "fin": "2026-12-18T00:00:00-05:00",
    "documento": "https://sigrid.cenepred.gob.pe/sigridv3/documento/23801",
-   "estado": "proximo",
+   "estado": "vigente",
    "distritos": 25,
    "niveles": {
     "Bajo": 9,
@@ -31,7 +31,7 @@
    "inicio": "2026-12-15T00:00:00-05:00",
    "fin": "2026-12-18T00:00:00-05:00",
    "documento": "https://sigrid.cenepred.gob.pe/sigridv3/documento/23800",
-   "estado": "proximo",
+   "estado": "vigente",
    "distritos": 273,
    "niveles": {
     "Muy alto": 131,
@@ -56,7 +56,7 @@
    "inicio": "2026-12-15T00:00:00-05:00",
    "fin": "2026-12-18T00:00:00-05:00",
    "documento": "https://sigrid.cenepred.gob.pe/sigridv3/documento/23796",
-   "estado": "proximo",
+   "estado": "vigente",
    "distritos": 138,
    "niveles": {
     "Muy alto": 48,
@@ -66,51 +66,6 @@
    },
    "descargado": "2026-12-12T17:45:25.492635-05:00",
    "departamentos": [
-    "CAJAMARCA",
-    "LA LIBERTAD",
-    "LAMBAYEQUE",
-    "PIURA",
-    "TUMBES"
-   ]
-  },
-  {
-   "id": "1159",
-   "aviso": "511",
-   "ambito": "COSTA CENTRO Y SUR",
-   "inicio": "2026-12-12T00:00:00-05:00",
-   "fin": "2026-12-15T00:00:00-05:00",
-   "documento": "https://sigrid.cenepred.gob.pe/sigridv3/documento/23794",
-   "estado": "vigente",
-   "distritos": 24,
-   "niveles": {
-    "Bajo": 8,
-    "Medio": 16
-   },
-   "descargado": "2026-12-10T18:42:15.976164-05:00",
-   "departamentos": [
-    "AREQUIPA",
-    "MOQUEGUA",
-    "TACNA"
-   ]
-  },
-  {
-   "id": "1158",
-   "aviso": "510",
-   "ambito": "COSTA NORTE Y SIERRA NORTE Y CENTRO",
-   "inicio": "2026-12-12T00:00:00-05:00",
-   "fin": "2026-12-15T00:00:00-05:00",
-   "documento": "https://sigrid.cenepred.gob.pe/sigridv3/documento/23793",
-   "estado": "vigente",
-   "distritos": 218,
-   "niveles": {
-    "Muy alto": 123,
-    "Alto": 66,
-    "Medio": 25,
-    "Bajo": 4
-   },
-   "descargado": "2026-12-10T18:11:37.150014-05:00",
-   "departamentos": [
-    "ANCASH",
     "CAJAMARCA",
     "LA LIBERTAD",
     "LAMBAYEQUE",
