@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "fuente": "CENEPRED / SIGRID",
- "generated_at": "2026-12-17T23:55:15.542540-05:00",
+ "generated_at": "2026-12-18T00:19:25.188554-05:00",
  "lista": "https://sigrid.cenepred.gob.pe/sigridv3/escenarios/lbam",
  "escenarios": [
   {
@@ -42,7 +42,7 @@
    "inicio": "2026-12-18T00:00:00-05:00",
    "fin": "2026-12-21T00:00:00-05:00",
    "documento": "https://sigrid.cenepred.gob.pe/sigridv3/documento/23928",
-   "estado": "proximo",
+   "estado": "vigente",
    "distritos": 29,
    "niveles": {
     "Bajo": 11,
@@ -62,7 +62,7 @@
    "inicio": "2026-12-18T00:00:00-05:00",
    "fin": "2026-12-21T00:00:00-05:00",
    "documento": "https://sigrid.cenepred.gob.pe/sigridv3/documento/23927",
-   "estado": "proximo",
+   "estado": "vigente",
    "distritos": 225,
    "niveles": {
     "Muy alto": 104,
@@ -73,75 +73,6 @@
    "descargado": "2026-12-16T18:52:24.059726-05:00",
    "departamentos": [
     "ANCASH",
-    "CAJAMARCA",
-    "LA LIBERTAD",
-    "LAMBAYEQUE",
-    "PIURA",
-    "TUMBES"
-   ]
-  },
-  {
-   "id": "1162",
-   "aviso": "520",
-   "ambito": "COSTA CENTRO Y SUR",
-   "inicio": "2026-12-15T00:00:00-05:00",
-   "fin": "2026-12-18T00:00:00-05:00",
-   "documento": "https://sigrid.cenepred.gob.pe/sigridv3/documento/23801",
-   "estado": "vigente",
-   "distritos": 25,
-   "niveles": {
-    "Bajo": 9,
-    "Medio": 16
-   },
-   "descargado": "2026-12-14T19:18:22.762360-05:00",
-   "departamentos": [
-    "AREQUIPA",
-    "MOQUEGUA",
-    "TACNA"
-   ]
-  },
-  {
-   "id": "1161",
-   "aviso": "519",
-   "ambito": "COSTA Y SIERRA NORTE Y CENTRO",
-   "inicio": "2026-12-15T00:00:00-05:00",
-   "fin": "2026-12-18T00:00:00-05:00",
-   "documento": "https://sigrid.cenepred.gob.pe/sigridv3/documento/23800",
-   "estado": "vigente",
-   "distritos": 273,
-   "niveles": {
-    "Muy alto": 131,
-    "Alto": 80,
-    "Bajo": 23,
-    "Medio": 39
-   },
-   "descargado": "2026-12-14T18:48:23.057063-05:00",
-   "departamentos": [
-    "ANCASH",
-    "CAJAMARCA",
-    "LA LIBERTAD",
-    "LAMBAYEQUE",
-    "PIURA",
-    "TUMBES"
-   ]
-  },
-  {
-   "id": "1160",
-   "aviso": "515",
-   "ambito": "COSTA Y SIERRA NORTE Y CENTRO",
-   "inicio": "2026-12-15T00:00:00-05:00",
-   "fin": "2026-12-18T00:00:00-05:00",
-   "documento": "https://sigrid.cenepred.gob.pe/sigridv3/documento/23796",
-   "estado": "vigente",
-   "distritos": 138,
-   "niveles": {
-    "Muy alto": 48,
-    "Alto": 48,
-    "Medio": 34,
-    "Bajo": 8
-   },
-   "descargado": "2026-12-12T17:45:25.492635-05:00",
-   "departamentos": [
     "CAJAMARCA",
     "LA LIBERTAD",
     "LAMBAYEQUE",
