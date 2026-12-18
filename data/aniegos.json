@@ -1,9 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T21:54:28.947628-05:00",
+  "generated_at": "2026-12-17T22:25:12.693347-05:00",
   "coverage": "partial",
   "source_errors": 1,
   "reports": [
+    {
+      "id": -872586794573342,
+      "kind": "publication",
+      "district": "Lima Metropolitana",
+      "location": "Publicación reciente · por verificar",
+      "summary": "Lima podría enfrentar graves inundaciones por El Niño: especialista advierte qué zonas serían las más afectadas",
+      "date": "2026-12-17",
+      "expires_at": "2026-12-20T03:08:03+00:00",
+      "status": "Fecha del hecho por verificar",
+      "coordinates": null,
+      "precision": "Sin punto verificado",
+      "sources": [
+        {
+          "name": "www.infobae.com",
+          "url": "https://www.infobae.com/peru/2026/12/18/lima-podria-enfrentar-graves-inundaciones-por-el-nino-especialista-advierte-que-zonas-serian-las-mas-afectadas/"
+        }
+      ]
+    },
     {
       "id": -3483632677213570,
       "kind": "publication",
