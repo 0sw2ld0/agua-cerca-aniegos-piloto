@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T08:25:22.907185-05:00",
+  "generated_at": "2026-12-18T08:55:52.048609-05:00",
   "coverage": "partial",
-  "source_errors": 1,
+  "source_errors": 2,
   "reports": [
     {
       "id": -872586794573342,
@@ -37,24 +37,6 @@
         {
           "name": "elcomercio.pe",
           "url": "https://elcomercio.pe/lima/sucesos/lluvias-en-lima-y-el-callao-zonas-en-riesgo-alto-de-inundaciones-senamhi-cenepred-fenomeno-el-nino-costero-ultimas-noticia/"
-        }
-      ]
-    },
-    {
-      "id": -2070242947176970,
-      "kind": "publication",
-      "district": "Lima Metropolitana",
-      "location": "Publicación reciente · por verificar",
-      "summary": "Lluvias en Lima y Callao: estos 10 distritos concentran mayor población en riesgo muy alto de inundación",
-      "date": "2026-12-16",
-      "expires_at": "2026-12-18T13:38:54+00:00",
-      "status": "Fecha del hecho por verificar",
-      "coordinates": null,
-      "precision": "Sin punto verificado",
-      "sources": [
-        {
-          "name": "larepublica.pe",
-          "url": "https://larepublica.pe/sociedad/2026/12/16/lluvias-en-lima-y-callao-estos-10-distritos-concentran-mayor-poblacion-en-riesgo-muy-alto-de-inundacion-1171856"
         }
       ]
     }
