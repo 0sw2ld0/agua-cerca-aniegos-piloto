@@ -1,27 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-18T10:55:45.445349-05:00",
+  "generated_at": "2026-12-18T11:26:14.663392-05:00",
   "coverage": "partial",
   "source_errors": 1,
   "reports": [
-    {
-      "id": -872586794573342,
-      "kind": "publication",
-      "district": "Lima Metropolitana",
-      "location": "Publicación reciente · por verificar",
-      "summary": "Lima podría enfrentar graves inundaciones por El Niño: especialista advierte qué zonas serían las más afectadas",
-      "date": "2026-12-17",
-      "expires_at": "2026-12-20T03:08:03+00:00",
-      "status": "Fecha del hecho por verificar",
-      "coordinates": null,
-      "precision": "Sin punto verificado",
-      "sources": [
-        {
-          "name": "www.infobae.com",
-          "url": "https://www.infobae.com/peru/2026/12/18/lima-podria-enfrentar-graves-inundaciones-por-el-nino-especialista-advierte-que-zonas-serian-las-mas-afectadas/"
-        }
-      ]
-    },
     {
       "id": -3483632677213570,
       "kind": "publication",
@@ -37,6 +19,24 @@
         {
           "name": "elcomercio.pe",
           "url": "https://elcomercio.pe/lima/sucesos/lluvias-en-lima-y-el-callao-zonas-en-riesgo-alto-de-inundaciones-senamhi-cenepred-fenomeno-el-nino-costero-ultimas-noticia/"
+        }
+      ]
+    },
+    {
+      "id": -872586794573342,
+      "kind": "publication",
+      "district": "Lima Metropolitana",
+      "location": "Publicación reciente · por verificar",
+      "summary": "Lima podría enfrentar graves inundaciones por El Niño: especialista advierte qué zonas serían las más afectadas",
+      "date": "2026-12-17",
+      "expires_at": "2026-12-20T03:08:03+00:00",
+      "status": "Fecha del hecho por verificar",
+      "coordinates": null,
+      "precision": "Sin punto verificado",
+      "sources": [
+        {
+          "name": "www.infobae.com",
+          "url": "https://www.infobae.com/peru/2026/12/18/lima-podria-enfrentar-graves-inundaciones-por-el-nino-especialista-advierte-que-zonas-serian-las-mas-afectadas/"
         }
       ]
     }
