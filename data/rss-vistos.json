@@ -1,11 +1,4 @@
 {
- "https://elcomercio.pe/peru/lluvias-en-piura-y-tumbes-por-el-nino-en-vivo-hoy-ultimas-noticias-intensidad-inundaciones-huaicos-y-pronosticos-del-senamhi-noticia/": {
-  "first_seen": "2026-12-17T07:52:32.692972-05:00",
-  "kind": "publisher",
-  "published_at": "2026-12-17T12:48:22+00:00",
-  "title": "Lluvias por el Fenómeno de El Niño en Perú: alerta en Piura y Tumbes, inundaciones y pronósticos",
-  "url": "https://elcomercio.pe/peru/lluvias-en-piura-y-tumbes-por-el-nino-en-vivo-hoy-ultimas-noticias-intensidad-inundaciones-huaicos-y-pronosticos-del-senamhi-noticia/"
- },
  "https://larepublica.pe/sociedad/2026/12/17/piura-vuelve-a-inundarse-luego-de-30-minutos-de-lluvias-calles-y-viviendas-quedaron-bajo-el-agua-1177607": {
   "first_seen": "2026-12-17T08:22:36.763608-05:00",
   "kind": "publisher",
@@ -61,5 +54,12 @@
   "published_at": "2026-12-18T03:08:03+00:00",
   "title": "Lima podría enfrentar graves inundaciones por El Niño: especialista advierte qué zonas serían las más afectadas",
   "url": "https://www.infobae.com/peru/2026/12/18/lima-podria-enfrentar-graves-inundaciones-por-el-nino-especialista-advierte-que-zonas-serian-las-mas-afectadas/"
+ },
+ "https://www.infobae.com/peru/2026/12/19/lluvias-en-lima-conoce-por-que-la-falta-de-parques-y-drenaje-expone-a-lima-a-inundaciones-incluso-con-lluvias-moderadas/": {
+  "first_seen": "2026-12-19T07:56:48.607959-05:00",
+  "kind": "publisher",
+  "published_at": "2026-12-19T12:41:37+00:00",
+  "title": "Lluvias en Lima: por qué la falta de parques y drenaje expone a la ciudad a inundaciones incluso con lluvias moderadas",
+  "url": "https://www.infobae.com/peru/2026/12/19/lluvias-en-lima-conoce-por-que-la-falta-de-parques-y-drenaje-expone-a-lima-a-inundaciones-incluso-con-lluvias-moderadas/"
  }
 }
