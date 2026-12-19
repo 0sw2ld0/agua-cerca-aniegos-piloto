@@ -1,27 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T16:58:28.006846-05:00",
+  "generated_at": "2026-12-19T17:27:58.287636-05:00",
   "coverage": "partial",
   "source_errors": 1,
   "reports": [
-    {
-      "id": -1003136871474854,
-      "kind": "publication",
-      "district": "Lima Metropolitana",
-      "location": "Publicación reciente · por verificar",
-      "summary": "Lluvias en Lima: por qué la falta de parques y drenaje expone a la ciudad a inundaciones incluso con lluvias moderadas",
-      "date": "2026-12-19",
-      "expires_at": "2026-12-21T12:40:22+00:00",
-      "status": "Fecha del hecho por verificar",
-      "coordinates": null,
-      "precision": "Sin punto verificado",
-      "sources": [
-        {
-          "name": "www.infobae.com",
-          "url": "https://www.infobae.com/peru/2026/12/19/lluvias-en-lima-conoce-por-que-la-falta-de-parques-y-drenaje-expone-a-lima-a-inundaciones-incluso-con-lluvias-moderadas/"
-        }
-      ]
-    },
     {
       "id": -167328837624699,
       "kind": "publication",
@@ -55,6 +37,24 @@
         {
           "name": "www.infobae.com",
           "url": "https://www.infobae.com/peru/2026/12/18/lima-podria-enfrentar-graves-inundaciones-por-el-nino-especialista-advierte-que-zonas-serian-las-mas-afectadas/"
+        }
+      ]
+    },
+    {
+      "id": -1003136871474854,
+      "kind": "publication",
+      "district": "Lima Metropolitana",
+      "location": "Publicación reciente · por verificar",
+      "summary": "Lluvias en Lima: por qué la falta de parques y drenaje expone a la ciudad a inundaciones incluso con lluvias moderadas",
+      "date": "2026-12-19",
+      "expires_at": "2026-12-21T12:40:22+00:00",
+      "status": "Fecha del hecho por verificar",
+      "coordinates": null,
+      "precision": "Sin punto verificado",
+      "sources": [
+        {
+          "name": "www.infobae.com",
+          "url": "https://www.infobae.com/peru/2026/12/19/lluvias-en-lima-conoce-por-que-la-falta-de-parques-y-drenaje-expone-a-lima-a-inundaciones-incluso-con-lluvias-moderadas/"
         }
       ]
     }
