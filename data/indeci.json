@@ -7,8 +7,8 @@
  "errores": [
   {
    "etapa": "portada",
-   "error": "URLError: <urlopen error timed out>"
+   "error": "URLError: <urlopen error _ssl.c:1063: The handshake operation timed out>"
   }
  ],
- "checked_at": "2026-12-18T19:56:06.627859-05:00"
+ "checked_at": "2026-12-18T20:26:53.214225-05:00"
 }
