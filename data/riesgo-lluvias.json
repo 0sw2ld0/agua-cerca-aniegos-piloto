@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "fuente": "CENEPRED / SIGRID",
- "generated_at": "2026-12-18T23:56:40.391230-05:00",
+ "generated_at": "2026-12-19T00:26:41.271618-05:00",
  "lista": "https://sigrid.cenepred.gob.pe/sigridv3/escenarios/lbam",
  "escenarios": [
   {
@@ -11,7 +11,7 @@
    "inicio": "2026-12-19T00:00:00-05:00",
    "fin": "2026-12-22T00:00:00-05:00",
    "documento": "https://sigrid.cenepred.gob.pe/sigridv3/documento/23932",
-   "estado": "proximo",
+   "estado": "vigente",
    "distritos": 245,
    "niveles": {
     "Alto": 132,
