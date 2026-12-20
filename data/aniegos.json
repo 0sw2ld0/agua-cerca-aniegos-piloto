@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T21:59:05.461172-05:00",
+  "generated_at": "2026-12-19T22:28:26.822764-05:00",
   "coverage": "partial",
   "source_errors": 1,
   "reports": [
@@ -19,24 +19,6 @@
         {
           "name": "larepublica.pe",
           "url": "https://larepublica.pe/sociedad/2026/12/18/identifica-si-tu-casa-en-lima-podria-inundarse-por-lluvias-paso-a-paso-para-ver-tu-manzana-en-el-mapa-oficial-de-cenepred-1182564"
-        }
-      ]
-    },
-    {
-      "id": -872586794573342,
-      "kind": "publication",
-      "district": "Lima Metropolitana",
-      "location": "Publicación reciente · por verificar",
-      "summary": "Lima podría enfrentar graves inundaciones por El Niño: especialista advierte qué zonas serían las más afectadas",
-      "date": "2026-12-17",
-      "expires_at": "2026-12-20T03:08:03+00:00",
-      "status": "Fecha del hecho por verificar",
-      "coordinates": null,
-      "precision": "Sin punto verificado",
-      "sources": [
-        {
-          "name": "www.infobae.com",
-          "url": "https://www.infobae.com/peru/2026/12/18/lima-podria-enfrentar-graves-inundaciones-por-el-nino-especialista-advierte-que-zonas-serian-las-mas-afectadas/"
         }
       ]
     },
