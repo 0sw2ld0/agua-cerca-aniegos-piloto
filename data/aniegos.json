@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T07:32:54.531147-05:00",
+  "generated_at": "2026-12-21T08:01:42.803915-05:00",
   "coverage": "partial",
   "source_errors": 1,
   "reports": [
@@ -37,24 +37,6 @@
         {
           "name": "www.infobae.com",
           "url": "https://www.infobae.com/peru/2026/12/21/lluvias-en-lima-podrian-inundar-calles-y-viviendas-identifican-puntos-criticos-en-comas-surco-y-la-via-expresa/"
-        }
-      ]
-    },
-    {
-      "id": -1003136871474854,
-      "kind": "publication",
-      "district": "Lima Metropolitana",
-      "location": "Publicación reciente · por verificar",
-      "summary": "Lluvias en Lima: por qué la falta de parques y drenaje expone a la ciudad a inundaciones incluso con lluvias moderadas",
-      "date": "2026-12-19",
-      "expires_at": "2026-12-21T12:40:22+00:00",
-      "status": "Fecha del hecho por verificar",
-      "coordinates": null,
-      "precision": "Sin punto verificado",
-      "sources": [
-        {
-          "name": "www.infobae.com",
-          "url": "https://www.infobae.com/peru/2026/12/19/lluvias-en-lima-conoce-por-que-la-falta-de-parques-y-drenaje-expone-a-lima-a-inundaciones-incluso-con-lluvias-moderadas/"
         }
       ]
     }
