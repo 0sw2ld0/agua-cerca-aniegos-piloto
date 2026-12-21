@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "fuente": "CENEPRED / SIGRID",
- "generated_at": "2026-12-20T23:30:11.749798-05:00",
+ "generated_at": "2026-12-21T00:00:52.574542-05:00",
  "lista": "https://sigrid.cenepred.gob.pe/sigridv3/escenarios/lbam",
  "escenarios": [
   {
@@ -11,7 +11,7 @@
    "inicio": "2026-12-21T00:00:00-05:00",
    "fin": "2026-12-24T00:00:00-05:00",
    "documento": "https://sigrid.cenepred.gob.pe/sigridv3/documento/23939",
-   "estado": "proximo",
+   "estado": "vigente",
    "distritos": 733,
    "niveles": {
     "Muy alto": 373,
@@ -70,51 +70,6 @@
     "PUNO",
     "SAN MARTIN",
     "UCAYALI"
-   ]
-  },
-  {
-   "id": "1164",
-   "aviso": "523",
-   "ambito": "COSTA SUR",
-   "inicio": "2026-12-18T00:00:00-05:00",
-   "fin": "2026-12-21T00:00:00-05:00",
-   "documento": "https://sigrid.cenepred.gob.pe/sigridv3/documento/23928",
-   "estado": "vigente",
-   "distritos": 29,
-   "niveles": {
-    "Bajo": 11,
-    "Medio": 18
-   },
-   "descargado": "2026-12-16T18:52:24.059726-05:00",
-   "departamentos": [
-    "AREQUIPA",
-    "MOQUEGUA",
-    "TACNA"
-   ]
-  },
-  {
-   "id": "1163",
-   "aviso": "522",
-   "ambito": "COSTA NORTE Y CENTRO; Y SIERRA",
-   "inicio": "2026-12-18T00:00:00-05:00",
-   "fin": "2026-12-21T00:00:00-05:00",
-   "documento": "https://sigrid.cenepred.gob.pe/sigridv3/documento/23927",
-   "estado": "vigente",
-   "distritos": 225,
-   "niveles": {
-    "Muy alto": 104,
-    "Alto": 65,
-    "Bajo": 16,
-    "Medio": 40
-   },
-   "descargado": "2026-12-16T18:52:24.059726-05:00",
-   "departamentos": [
-    "ANCASH",
-    "CAJAMARCA",
-    "LA LIBERTAD",
-    "LAMBAYEQUE",
-    "PIURA",
-    "TUMBES"
    ]
   }
  ],
