@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T19:02:47.477018-05:00",
+  "generated_at": "2026-12-21T19:32:43.485124-05:00",
   "coverage": "partial",
   "source_errors": 1,
   "reports": [
@@ -19,6 +19,24 @@
         {
           "name": "caretas.pe",
           "url": "https://caretas.pe/sociedad/lima-bajo-alerta-por-posibles-inundaciones-conoce-que-distritos-serian-los-mas-afectados-ante-fuertes-lluvias/"
+        }
+      ]
+    },
+    {
+      "id": -4379860941225683,
+      "kind": "publication",
+      "district": "Villa El Salvador",
+      "location": "Publicación reciente · por verificar",
+      "summary": "Lluvias en Lima: vecinos de Villa El Salvador gastan hasta S/3.500 en muros de contención contra inundaciones",
+      "date": "2026-12-21",
+      "expires_at": "2026-12-24T00:21:58+00:00",
+      "status": "Fecha del hecho por verificar",
+      "coordinates": null,
+      "precision": "Sin punto verificado",
+      "sources": [
+        {
+          "name": "www.infobae.com",
+          "url": "https://www.infobae.com/peru/2026/12/22/lluvias-en-lima-vecinos-de-villa-el-salvador-gastan-hasta-s3500-en-muros-de-contencion-contra-inundaciones/"
         }
       ]
     },
