@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T07:33:52.949795-05:00",
+  "generated_at": "2026-12-22T08:03:57.056923-05:00",
   "coverage": "partial",
   "source_errors": 1,
   "reports": [
@@ -19,6 +19,24 @@
         {
           "name": "caretas.pe",
           "url": "https://caretas.pe/sociedad/lima-bajo-alerta-por-posibles-inundaciones-conoce-que-distritos-serian-los-mas-afectados-ante-fuertes-lluvias/"
+        }
+      ]
+    },
+    {
+      "id": -1715621123483134,
+      "kind": "publication",
+      "district": "Lima Metropolitana",
+      "location": "Publicación reciente · por verificar",
+      "summary": "Lluvias en Lima podrían inundar calles y viviendas: identifican puntos críticos en Comas, Surco y la Vía Expresa",
+      "date": "2026-12-20",
+      "expires_at": "2026-12-23T01:57:32+00:00",
+      "status": "Fecha del hecho por verificar",
+      "coordinates": null,
+      "precision": "Sin punto verificado",
+      "sources": [
+        {
+          "name": "www.infobae.com",
+          "url": "https://www.infobae.com/peru/2026/12/21/lluvias-en-lima-podrian-inundar-calles-y-viviendas-identifican-puntos-criticos-en-comas-surco-y-la-via-expresa/"
         }
       ]
     },
@@ -55,24 +73,6 @@
         {
           "name": "www.infobae.com",
           "url": "https://www.infobae.com/peru/2026/12/21/avenida-javier-prado-en-riesgo-de-inundacion-por-fenomeno-de-el-nino-otros-20-bypass-de-lima-tambien-podrian-quedar-bajo-el-agua/"
-        }
-      ]
-    },
-    {
-      "id": -1715621123483134,
-      "kind": "publication",
-      "district": "Lima Metropolitana",
-      "location": "Publicación reciente · por verificar",
-      "summary": "Lluvias en Lima podrían inundar calles y viviendas: identifican puntos críticos en Comas, Surco y la Vía Expresa",
-      "date": "2026-12-20",
-      "expires_at": "2026-12-23T01:57:32+00:00",
-      "status": "Fecha del hecho por verificar",
-      "coordinates": null,
-      "precision": "Sin punto verificado",
-      "sources": [
-        {
-          "name": "www.infobae.com",
-          "url": "https://www.infobae.com/peru/2026/12/21/lluvias-en-lima-podrian-inundar-calles-y-viviendas-identifican-puntos-criticos-en-comas-surco-y-la-via-expresa/"
         }
       ]
     }
