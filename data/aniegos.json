@@ -1,9 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T13:04:36.101962-05:00",
+  "generated_at": "2026-12-22T13:34:34.599417-05:00",
   "coverage": "partial",
   "source_errors": 1,
   "reports": [
+    {
+      "id": -2946522427808724,
+      "kind": "publication",
+      "district": "Lima Metropolitana",
+      "location": "Publicación reciente · por verificar",
+      "summary": "Metropolitano: ATU anuncia rutas alternas ante posibles inundaciones en Lima por el fenómeno El Niño",
+      "date": "2026-12-22",
+      "expires_at": "2026-12-24T17:41:16+00:00",
+      "status": "Fecha del hecho por verificar",
+      "coordinates": null,
+      "precision": "Sin punto verificado",
+      "sources": [
+        {
+          "name": "caretas.pe",
+          "url": "https://caretas.pe/sociedad/metropolitano-atu-anuncia-rutas-alternas-ante-posibles-inundaciones-en-lima-por-el-fenomeno-el-nino/"
+        }
+      ]
+    },
     {
       "id": -1585723834721714,
       "kind": "publication",
