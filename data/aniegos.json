@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T16:07:25.950145-05:00",
+  "generated_at": "2026-12-23T16:37:27.117765-05:00",
   "coverage": "partial",
-  "source_errors": 1,
+  "source_errors": 2,
   "reports": [
     {
       "id": -2946522427808724,
@@ -55,24 +55,6 @@
         {
           "name": "larepublica.pe",
           "url": "https://larepublica.pe/sociedad/2026/12/23/surco-y-chorrillos-concentran-miles-de-vecinos-en-riesgo-de-inundacion-segun-cenepred-2244087"
-        }
-      ]
-    },
-    {
-      "id": -1102884702333803,
-      "kind": "publication",
-      "district": "Lima Metropolitana",
-      "location": "Publicación reciente · por verificar",
-      "summary": "Avenida Javier Prado en riesgo de inundación por fenómeno de El Niño: otros 20 bypass de Lima también podrían quedar bajo el agua",
-      "date": "2026-12-21",
-      "expires_at": "2026-12-23T21:29:27+00:00",
-      "status": "Fecha del hecho por verificar",
-      "coordinates": null,
-      "precision": "Sin punto verificado",
-      "sources": [
-        {
-          "name": "www.infobae.com",
-          "url": "https://www.infobae.com/peru/2026/12/21/avenida-javier-prado-en-riesgo-de-inundacion-por-fenomeno-de-el-nino-otros-20-bypass-de-lima-tambien-podrian-quedar-bajo-el-agua/"
         }
       ]
     },
