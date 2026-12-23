@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T18:07:30.745563-05:00",
+  "generated_at": "2026-12-23T18:37:24.023631-05:00",
   "coverage": "partial",
-  "source_errors": 1,
+  "source_errors": 2,
   "reports": [
     {
       "id": -2946522427808724,
@@ -19,24 +19,6 @@
         {
           "name": "caretas.pe",
           "url": "https://caretas.pe/sociedad/metropolitano-atu-anuncia-rutas-alternas-ante-posibles-inundaciones-en-lima-por-el-fenomeno-el-nino/"
-        }
-      ]
-    },
-    {
-      "id": -259331001547307,
-      "kind": "publication",
-      "district": "Lima Metropolitana",
-      "location": "Publicación reciente · por verificar",
-      "summary": "Lima y Callao se preparan para las lluvias: conoce las rutas alternas que utilizará el transporte público ante posibles aniegos",
-      "date": "2026-12-23",
-      "expires_at": "2026-12-25T18:18:57+00:00",
-      "status": "Fecha del hecho por verificar",
-      "coordinates": null,
-      "precision": "Sin punto verificado",
-      "sources": [
-        {
-          "name": "www.infobae.com",
-          "url": "https://www.infobae.com/peru/2026/12/23/lima-y-callao-se-preparan-para-las-lluvias-conoce-las-rutas-alternas-que-utilizara-el-transporte-publico-ante-posibles-aniegos/"
         }
       ]
     },
@@ -73,6 +55,24 @@
         {
           "name": "www.infobae.com",
           "url": "https://www.infobae.com/peru/2026/12/22/lluvias-en-lima-vecinos-de-villa-el-salvador-gastan-hasta-s3500-en-muros-de-contencion-contra-inundaciones/"
+        }
+      ]
+    },
+    {
+      "id": -259331001547307,
+      "kind": "publication",
+      "district": "Lima Metropolitana",
+      "location": "Publicación reciente · por verificar",
+      "summary": "Lima y Callao se preparan para las lluvias: conoce las rutas alternas que utilizará el transporte público ante posibles aniegos",
+      "date": "2026-12-23",
+      "expires_at": "2026-12-25T18:18:57+00:00",
+      "status": "Fecha del hecho por verificar",
+      "coordinates": null,
+      "precision": "Sin punto verificado",
+      "sources": [
+        {
+          "name": "www.infobae.com",
+          "url": "https://www.infobae.com/peru/2026/12/23/lima-y-callao-se-preparan-para-las-lluvias-conoce-las-rutas-alternas-que-utilizara-el-transporte-publico-ante-posibles-aniegos/"
         }
       ]
     }
