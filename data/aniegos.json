@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T10:06:28.938191-05:00",
+  "generated_at": "2026-12-23T10:36:35.067788-05:00",
   "coverage": "partial",
   "source_errors": 1,
   "reports": [
@@ -19,6 +19,24 @@
         {
           "name": "caretas.pe",
           "url": "https://caretas.pe/sociedad/metropolitano-atu-anuncia-rutas-alternas-ante-posibles-inundaciones-en-lima-por-el-fenomeno-el-nino/"
+        }
+      ]
+    },
+    {
+      "id": -3551428265170308,
+      "kind": "publication",
+      "district": "Chorrillos",
+      "location": "Publicación reciente · por verificar",
+      "summary": "Surco y Chorrillos concentran miles de vecinos en riesgo de inundación, según Cenepred",
+      "date": "2026-12-23",
+      "expires_at": "2026-12-25T15:25:03+00:00",
+      "status": "Fecha del hecho por verificar",
+      "coordinates": null,
+      "precision": "Sin punto verificado",
+      "sources": [
+        {
+          "name": "larepublica.pe",
+          "url": "https://larepublica.pe/sociedad/2026/12/23/surco-y-chorrillos-concentran-miles-de-vecinos-en-riesgo-de-inundacion-segun-cenepred-2244087"
         }
       ]
     },
