@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T13:10:12.514819-05:00",
+  "generated_at": "2026-12-23T13:36:55.304513-05:00",
   "coverage": "partial",
   "source_errors": 1,
   "reports": [
@@ -19,6 +19,24 @@
         {
           "name": "caretas.pe",
           "url": "https://caretas.pe/sociedad/metropolitano-atu-anuncia-rutas-alternas-ante-posibles-inundaciones-en-lima-por-el-fenomeno-el-nino/"
+        }
+      ]
+    },
+    {
+      "id": -259331001547307,
+      "kind": "publication",
+      "district": "Lima Metropolitana",
+      "location": "Publicación reciente · por verificar",
+      "summary": "Lima y Callao se preparan para las lluvias: conoce las rutas alternas que utilizará el transporte público ante posibles aniegos",
+      "date": "2026-12-23",
+      "expires_at": "2026-12-25T18:18:57+00:00",
+      "status": "Fecha del hecho por verificar",
+      "coordinates": null,
+      "precision": "Sin punto verificado",
+      "sources": [
+        {
+          "name": "www.infobae.com",
+          "url": "https://www.infobae.com/peru/2026/12/23/lima-y-callao-se-preparan-para-las-lluvias-conoce-las-rutas-alternas-que-utilizara-el-transporte-publico-ante-posibles-aniegos/"
         }
       ]
     },
