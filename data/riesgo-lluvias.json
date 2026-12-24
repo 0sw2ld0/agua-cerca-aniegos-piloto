@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "fuente": "CENEPRED / SIGRID",
- "generated_at": "2026-12-23T23:38:13.392514-05:00",
+ "generated_at": "2026-12-24T00:08:11.396590-05:00",
  "lista": "https://sigrid.cenepred.gob.pe/sigridv3/escenarios/lbam",
  "escenarios": [
   {
@@ -11,7 +11,7 @@
    "inicio": "2026-12-24T00:00:00-05:00",
    "fin": "2026-12-27T00:00:00-05:00",
    "documento": "https://sigrid.cenepred.gob.pe/sigridv3/documento/23950",
-   "estado": "proximo",
+   "estado": "vigente",
    "distritos": 634,
    "niveles": {
     "Muy alto": 292,
@@ -63,43 +63,6 @@
     "LIMA",
     "MOQUEGUA",
     "TACNA"
-   ]
-  },
-  {
-   "id": "1166",
-   "aviso": "529",
-   "ambito": "COSTA NORTE Y SIERRA",
-   "inicio": "2026-12-21T00:00:00-05:00",
-   "fin": "2026-12-24T00:00:00-05:00",
-   "documento": "https://sigrid.cenepred.gob.pe/sigridv3/documento/23939",
-   "estado": "vigente",
-   "distritos": 733,
-   "niveles": {
-    "Muy alto": 373,
-    "Alto": 303,
-    "Medio": 52,
-    "Bajo": 5
-   },
-   "descargado": "2026-12-19T18:58:19.014759-05:00",
-   "departamentos": [
-    "ANCASH",
-    "APURIMAC",
-    "AREQUIPA",
-    "AYACUCHO",
-    "CAJAMARCA",
-    "CUSCO",
-    "HUANCAVELICA",
-    "HUANUCO",
-    "JUNIN",
-    "LA LIBERTAD",
-    "LAMBAYEQUE",
-    "LIMA",
-    "MOQUEGUA",
-    "PASCO",
-    "PIURA",
-    "PUNO",
-    "TACNA",
-    "TUMBES"
    ]
   }
  ],
