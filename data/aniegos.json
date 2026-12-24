@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-24T12:39:51.270635-05:00",
+  "generated_at": "2026-12-24T13:09:25.176518-05:00",
   "coverage": "partial",
   "source_errors": 1,
   "reports": [
@@ -19,24 +19,6 @@
         {
           "name": "larepublica.pe",
           "url": "https://larepublica.pe/sociedad/2026/12/23/surco-y-chorrillos-concentran-miles-de-vecinos-en-riesgo-de-inundacion-segun-cenepred-2244087"
-        }
-      ]
-    },
-    {
-      "id": -2946522427808724,
-      "kind": "publication",
-      "district": "Lima Metropolitana",
-      "location": "Publicación reciente · por verificar",
-      "summary": "Metropolitano: ATU anuncia rutas alternas ante posibles inundaciones en Lima por el fenómeno El Niño",
-      "date": "2026-12-22",
-      "expires_at": "2026-12-24T17:41:16+00:00",
-      "status": "Fecha del hecho por verificar",
-      "coordinates": null,
-      "precision": "Sin punto verificado",
-      "sources": [
-        {
-          "name": "caretas.pe",
-          "url": "https://caretas.pe/sociedad/metropolitano-atu-anuncia-rutas-alternas-ante-posibles-inundaciones-en-lima-por-el-fenomeno-el-nino/"
         }
       ]
     },
