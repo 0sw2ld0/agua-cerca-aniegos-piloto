@@ -1,9 +1,61 @@
 {
  "schema_version": 1,
  "fuente": "CENEPRED / SIGRID",
- "generated_at": "2026-12-25T10:11:13.078764-05:00",
+ "generated_at": "2026-12-25T10:41:04.903704-05:00",
  "lista": "https://sigrid.cenepred.gob.pe/sigridv3/escenarios/lbam",
  "escenarios": [
+  {
+   "id": "1170",
+   "aviso": "538",
+   "ambito": "SELVA",
+   "inicio": "2026-12-26T00:00:00-05:00",
+   "fin": "2026-12-29T00:00:00-05:00",
+   "documento": "https://sigrid.cenepred.gob.pe/sigridv3/documento/24041",
+   "estado": "proximo",
+   "distritos": 176,
+   "niveles": {
+    "Alto": 97,
+    "Muy alto": 29,
+    "Medio": 47,
+    "Bajo": 3
+   },
+   "descargado": "2026-12-25T10:41:04.903704-05:00",
+   "departamentos": [
+    "AMAZONAS",
+    "AYACUCHO",
+    "CUSCO",
+    "HUANUCO",
+    "JUNIN",
+    "LORETO",
+    "MADRE DE DIOS",
+    "PASCO",
+    "PUNO",
+    "SAN MARTIN",
+    "UCAYALI"
+   ]
+  },
+  {
+   "id": "1169",
+   "aviso": "537",
+   "ambito": "COSTA CENTRO Y SUR",
+   "inicio": "2026-12-26T00:00:00-05:00",
+   "fin": "2026-12-29T00:00:00-05:00",
+   "documento": "https://sigrid.cenepred.gob.pe/sigridv3/documento/24040",
+   "estado": "proximo",
+   "distritos": 38,
+   "niveles": {
+    "Bajo": 9,
+    "Medio": 27,
+    "Alto": 2
+   },
+   "descargado": "2026-12-25T10:41:04.903704-05:00",
+   "departamentos": [
+    "AREQUIPA",
+    "ICA",
+    "MOQUEGUA",
+    "TACNA"
+   ]
+  },
   {
    "id": "1168",
    "aviso": "533",
