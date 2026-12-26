@@ -1,9 +1,42 @@
 {
  "schema_version": 1,
  "fuente": "CENEPRED / SIGRID",
- "generated_at": "2026-12-26T11:13:29.971070-05:00",
+ "generated_at": "2026-12-26T11:43:37.862171-05:00",
  "lista": "https://sigrid.cenepred.gob.pe/sigridv3/escenarios/lbam",
  "escenarios": [
+  {
+   "id": "1171",
+   "aviso": "540",
+   "ambito": "COSTA NORTE Y SIERRA",
+   "inicio": "2026-12-27T00:00:00-05:00",
+   "fin": "2026-12-30T00:00:00-05:00",
+   "documento": "https://sigrid.cenepred.gob.pe/sigridv3/documento/24042",
+   "estado": "proximo",
+   "distritos": 292,
+   "niveles": {
+    "Muy alto": 150,
+    "Alto": 117,
+    "Medio": 23,
+    "Bajo": 2
+   },
+   "descargado": "2026-12-26T11:43:37.862171-05:00",
+   "departamentos": [
+    "ANCASH",
+    "APURIMAC",
+    "AREQUIPA",
+    "AYACUCHO",
+    "CAJAMARCA",
+    "CUSCO",
+    "HUANCAVELICA",
+    "JUNIN",
+    "LA LIBERTAD",
+    "LAMBAYEQUE",
+    "LIMA",
+    "PIURA",
+    "PUNO",
+    "TUMBES"
+   ]
+  },
   {
    "id": "1170",
    "aviso": "538",
