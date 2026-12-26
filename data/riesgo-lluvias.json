@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "fuente": "CENEPRED / SIGRID",
- "generated_at": "2026-12-25T23:42:13.241908-05:00",
+ "generated_at": "2026-12-26T00:12:15.902433-05:00",
  "lista": "https://sigrid.cenepred.gob.pe/sigridv3/escenarios/lbam",
  "escenarios": [
   {
@@ -11,7 +11,7 @@
    "inicio": "2026-12-26T00:00:00-05:00",
    "fin": "2026-12-29T00:00:00-05:00",
    "documento": "https://sigrid.cenepred.gob.pe/sigridv3/documento/24041",
-   "estado": "proximo",
+   "estado": "vigente",
    "distritos": 176,
    "niveles": {
     "Alto": 97,
@@ -41,7 +41,7 @@
    "inicio": "2026-12-26T00:00:00-05:00",
    "fin": "2026-12-29T00:00:00-05:00",
    "documento": "https://sigrid.cenepred.gob.pe/sigridv3/documento/24040",
-   "estado": "proximo",
+   "estado": "vigente",
    "distritos": 38,
    "niveles": {
     "Bajo": 9,
@@ -91,30 +91,6 @@
     "PUNO",
     "TACNA",
     "TUMBES"
-   ]
-  },
-  {
-   "id": "1167",
-   "aviso": "532",
-   "ambito": "COSTA CENTRO Y SUR",
-   "inicio": "2026-12-23T00:00:00-05:00",
-   "fin": "2026-12-26T00:00:00-05:00",
-   "documento": "https://sigrid.cenepred.gob.pe/sigridv3/documento/23947",
-   "estado": "vigente",
-   "distritos": 137,
-   "niveles": {
-    "Medio": 85,
-    "Bajo": 39,
-    "Alto": 13
-   },
-   "descargado": "2026-12-22T09:34:08.772281-05:00",
-   "departamentos": [
-    "AREQUIPA",
-    "CALLAO",
-    "ICA",
-    "LIMA",
-    "MOQUEGUA",
-    "TACNA"
    ]
   }
  ],
