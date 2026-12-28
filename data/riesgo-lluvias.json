@@ -1,9 +1,33 @@
 {
  "schema_version": 1,
  "fuente": "CENEPRED / SIGRID",
- "generated_at": "2026-12-28T18:18:11.378652-05:00",
+ "generated_at": "2026-12-28T18:48:11.231298-05:00",
  "lista": "https://sigrid.cenepred.gob.pe/sigridv3/escenarios/lbam",
  "escenarios": [
+  {
+   "id": "1174",
+   "aviso": "543",
+   "ambito": "SELVA",
+   "inicio": "2026-12-29T00:00:00-05:00",
+   "fin": "2027-01-02T00:00:00-05:00",
+   "documento": "https://sigrid.cenepred.gob.pe/sigridv3/documento/24048",
+   "estado": "proximo",
+   "distritos": 137,
+   "niveles": {
+    "Medio": 50,
+    "Alto": 66,
+    "Muy alto": 18,
+    "Bajo": 3
+   },
+   "descargado": "2026-12-28T18:48:11.231298-05:00",
+   "departamentos": [
+    "AMAZONAS",
+    "HUANUCO",
+    "LORETO",
+    "SAN MARTIN",
+    "UCAYALI"
+   ]
+  },
   {
    "id": "1173",
    "aviso": "542",
