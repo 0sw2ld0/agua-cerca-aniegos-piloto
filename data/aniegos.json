@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T14:17:58.397053-05:00",
+  "generated_at": "2026-12-28T14:47:58.046752-05:00",
   "coverage": "partial",
   "source_errors": 1,
   "reports": [
@@ -11,7 +11,7 @@
       "location": "Publicación reciente · por verificar",
       "summary": "Lluvias en Lima: ¿cómo evitar que los sótanos de los edificios se inunden? Expertos brindan recomendaciones para prevenir daños",
       "date": "2026-12-28",
-      "expires_at": "2026-12-30T11:30:44+00:00",
+      "expires_at": "2026-12-30T05:01:00+00:00",
       "status": "Fecha del hecho por verificar",
       "coordinates": null,
       "precision": "Sin punto verificado",
