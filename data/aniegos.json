@@ -1,9 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T13:50:19.767210-05:00",
+  "generated_at": "2026-12-29T14:19:58.333387-05:00",
   "coverage": "partial",
   "source_errors": 1,
   "reports": [
+    {
+      "id": -3863297335857538,
+      "kind": "publication",
+      "district": "Lima Metropolitana",
+      "location": "Publicación reciente · por verificar",
+      "summary": "Estación Central del Metropolitano reporta aniego tras intensas lluvias en Lima este martes: ATU informó sobre presencia de motobombas",
+      "date": "2026-12-29",
+      "expires_at": "2026-12-31T18:33:49+00:00",
+      "status": "Fecha del hecho por verificar",
+      "coordinates": null,
+      "precision": "Sin punto verificado",
+      "sources": [
+        {
+          "name": "caretas.pe",
+          "url": "https://caretas.pe/sociedad/estacion-central-del-metropolitano-reporta-aniego-tras-intensas-lluvias-en-lima-este-martes-atu-informo-sobre-presencia-de-motobombas-video/"
+        }
+      ]
+    },
     {
       "id": -527005443711476,
       "kind": "publication",
@@ -37,6 +55,24 @@
         {
           "name": "www.infobae.com",
           "url": "https://www.infobae.com/peru/2026/12/29/las-lluvias-del-29-de-diciembre-dejan-aniegos-en-vias-claves-de-lima-javier-prado-y-via-expresa-afectadas/"
+        }
+      ]
+    },
+    {
+      "id": -426230910888723,
+      "kind": "publication",
+      "district": "Lima Metropolitana",
+      "location": "Publicación reciente · por verificar",
+      "summary": "Lluvias en Lima: estas son las principales vías con riesgo de aniegos en la capital, según la MML",
+      "date": "2026-12-29",
+      "expires_at": "2026-12-31T19:10:38+00:00",
+      "status": "Fecha del hecho por verificar",
+      "coordinates": null,
+      "precision": "Sin punto verificado",
+      "sources": [
+        {
+          "name": "larepublica.pe",
+          "url": "https://larepublica.pe/sociedad/2026/12/29/lluvias-en-lima-estas-son-las-principales-vias-con-riesgo-de-aniegos-en-la-capital-segun-la-mml-2809433"
         }
       ]
     },
