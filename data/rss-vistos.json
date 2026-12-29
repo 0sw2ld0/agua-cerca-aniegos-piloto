@@ -1,4 +1,11 @@
 {
+ "https://caretas.pe/mundo/inundaciones-en-ecuador-agravan-necesidades-de-los-ninos/": {
+  "first_seen": "2026-12-29T11:18:15.768059-05:00",
+  "kind": "publisher",
+  "published_at": "2026-12-29T15:21:02+00:00",
+  "title": "Inundaciones en Ecuador agravan necesidades de los niños",
+  "url": "https://caretas.pe/mundo/inundaciones-en-ecuador-agravan-necesidades-de-los-ninos/"
+ },
  "https://caretas.pe/nacional/inundaciones-en-piura-vecinos-anuncian-protesta-contra-el-gobierno-y-exigen-declarar-emergencia-de-nivel-5/": {
   "first_seen": "2026-12-27T22:15:06.173481-05:00",
   "kind": "publisher",
@@ -76,13 +83,6 @@
   "title": "\n                                 Río Tumbes supera los 1.000 m³/s y entra en alerta roja: Senamhi advierte qué zonas podrían inundarse por las lluvias \n                            ",
   "url": "https://larepublica.pe/sociedad/2026/12/29/rio-tumbes-supera-los-1000-ms-y-entra-en-alerta-roja-senamhi-advierte-que-zonas-podrian-inundarse-por-las-lluvias-1893816"
  },
- "https://www.infobae.com/peru/2026/12/27/tacna-amanecio-con-calles-inundadas-tras-horas-de-intensa-lluvia/": {
-  "first_seen": "2026-12-27T11:44:14.677120-05:00",
-  "kind": "publisher",
-  "published_at": "2026-12-27T16:13:45+00:00",
-  "title": "Tacna amaneció con calles inundadas tras horas de intensa lluvia",
-  "url": "https://www.infobae.com/peru/2026/12/27/tacna-amanecio-con-calles-inundadas-tras-horas-de-intensa-lluvia/"
- },
  "https://www.infobae.com/peru/2026/12/28/emergencia-en-chicama-activacion-de-la-quebrada-el-oso-provoca-inundaciones-destruye-viviendas-y-deja-decenas-de-damnificados/": {
   "first_seen": "2026-12-28T05:15:37.068384-05:00",
   "kind": "publisher",
@@ -103,5 +103,12 @@
   "published_at": "2026-12-28T23:58:32+00:00",
   "title": "Lluvias y granizada inundan Juliaca: Plaza de Armas, mercados y centros comerciales quedaron cubiertos de agua en diferentes sectores",
   "url": "https://www.infobae.com/peru/2026/12/28/lluvias-y-granizada-inundan-juliaca-plaza-de-armas-mercados-y-centros-comerciales-quedaron-cubiertos-de-agua-en-diferentes-sectores/"
+ },
+ "https://www.infobae.com/peru/2026/12/29/las-lluvias-del-29-de-diciembre-dejan-aniegos-en-vias-claves-de-lima-javier-prado-y-via-expresa-afectadas/": {
+  "first_seen": "2026-12-29T11:18:15.768059-05:00",
+  "kind": "publisher",
+  "published_at": "2026-12-29T16:14:05+00:00",
+  "title": "Las lluvias del 29 de diciembre dejan aniegos en vías claves de Lima: Javier Prado y Vía Expresa afectadas",
+  "url": "https://www.infobae.com/peru/2026/12/29/las-lluvias-del-29-de-diciembre-dejan-aniegos-en-vias-claves-de-lima-javier-prado-y-via-expresa-afectadas/"
  }
 }
