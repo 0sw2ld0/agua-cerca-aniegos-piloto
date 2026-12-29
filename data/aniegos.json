@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T14:49:57.461890-05:00",
+  "generated_at": "2026-12-29T15:20:53.937530-05:00",
   "coverage": "partial",
   "source_errors": 1,
   "reports": [
@@ -41,20 +41,20 @@
       ]
     },
     {
-      "id": -2078135683915370,
+      "id": -2812999064167325,
       "kind": "publication",
       "district": "Lima Metropolitana",
       "location": "Publicación reciente · por verificar",
-      "summary": "Las lluvias del 29 de diciembre dejan aniegos en vías claves de Lima: Javier Prado y Vía Expresa afectadas",
+      "summary": "Lluvias en Lima: estos son los 14 puntos de la capital donde existe riesgo de aniegos y acumulación de agua en las pistas",
       "date": "2026-12-29",
-      "expires_at": "2026-12-31T16:14:05+00:00",
+      "expires_at": "2026-12-31T20:03:18+00:00",
       "status": "Fecha del hecho por verificar",
       "coordinates": null,
       "precision": "Sin punto verificado",
       "sources": [
         {
           "name": "www.infobae.com",
-          "url": "https://www.infobae.com/peru/2026/12/29/las-lluvias-del-29-de-diciembre-dejan-aniegos-en-vias-claves-de-lima-javier-prado-y-via-expresa-afectadas/"
+          "url": "https://www.infobae.com/peru/2026/12/29/lluvias-en-lima-estos-son-los-14-puntos-de-la-capital-donde-existe-riesgo-de-aniegos-y-acumulacion-de-agua-en-las-pistas/"
         }
       ]
     },
@@ -109,6 +109,24 @@
         {
           "name": "elcomercio.pe",
           "url": "https://elcomercio.pe/lima/sucesos/lluvias-en-lima-como-evitar-que-los-sotanos-de-los-edificios-se-inunden-expertos-brindan-recomendaciones-para-prevenir-danos-noticia/"
+        }
+      ]
+    },
+    {
+      "id": -2078135683915370,
+      "kind": "publication",
+      "district": "Lima Metropolitana",
+      "location": "Publicación reciente · por verificar",
+      "summary": "Las lluvias del 29 de diciembre dejan aniegos en vías claves de Lima: Javier Prado y Vía Expresa afectadas",
+      "date": "2026-12-29",
+      "expires_at": "2026-12-31T16:14:05+00:00",
+      "status": "Fecha del hecho por verificar",
+      "coordinates": null,
+      "precision": "Sin punto verificado",
+      "sources": [
+        {
+          "name": "www.infobae.com",
+          "url": "https://www.infobae.com/peru/2026/12/29/las-lluvias-del-29-de-diciembre-dejan-aniegos-en-vias-claves-de-lima-javier-prado-y-via-expresa-afectadas/"
         }
       ]
     }
