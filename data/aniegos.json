@@ -1,9 +1,27 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T11:51:09.435760-05:00",
+  "generated_at": "2026-12-29T12:19:47.799868-05:00",
   "coverage": "partial",
   "source_errors": 1,
   "reports": [
+    {
+      "id": -527005443711476,
+      "kind": "publication",
+      "district": "Lima Metropolitana",
+      "location": "Publicación reciente · por verificar",
+      "summary": "Lluvias en Lima provocan aniegos en la Vía Expresa y complican el tránsito vehicular",
+      "date": "2026-12-29",
+      "expires_at": "2026-12-31T16:04:03+00:00",
+      "status": "Fecha del hecho por verificar",
+      "coordinates": null,
+      "precision": "Sin punto verificado",
+      "sources": [
+        {
+          "name": "caretas.pe",
+          "url": "https://caretas.pe/sociedad/lluvias-en-lima-provocan-aniegos-en-la-via-expresa-y-complican-el-transito-vehicular-javier-prado-video/"
+        }
+      ]
+    },
     {
       "id": -2078135683915370,
       "kind": "publication",
@@ -29,7 +47,7 @@
       "location": "Publicación reciente · por verificar",
       "summary": "¡Alerta! Se inunda la Vía Expresa de Javier Prado tras intensa llovizna en Lima",
       "date": "2026-12-29",
-      "expires_at": "2026-12-31T15:06:40+00:00",
+      "expires_at": "2026-12-31T17:10:28+00:00",
       "status": "Fecha del hecho por verificar",
       "coordinates": null,
       "precision": "Sin punto verificado",
