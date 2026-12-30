@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T10:52:11.972248-05:00",
+  "generated_at": "2026-12-30T11:21:43.599241-05:00",
   "coverage": "partial",
-  "source_errors": 1,
+  "source_errors": 2,
   "reports": [
     {
       "id": -3863297335857538,
@@ -37,6 +37,24 @@
         {
           "name": "caretas.pe",
           "url": "https://caretas.pe/sociedad/lluvias-en-lima-provocan-aniegos-en-la-via-expresa-y-complican-el-transito-vehicular-javier-prado-video/"
+        }
+      ]
+    },
+    {
+      "id": -1082539021231182,
+      "kind": "publication",
+      "district": "Lima Metropolitana",
+      "location": "Publicación reciente · por verificar",
+      "summary": "¿Tu calle está en peligro por El Niño 2027? Revisa este mapa gratuito de zonas expuestas a huaicos e inundaciones en Lima y Callao",
+      "date": "2026-12-30",
+      "expires_at": "2027-01-01T16:02:19+00:00",
+      "status": "Fecha del hecho por verificar",
+      "coordinates": null,
+      "precision": "Sin punto verificado",
+      "sources": [
+        {
+          "name": "larepublica.pe",
+          "url": "https://larepublica.pe/sociedad/2026/12/30/tu-calle-esta-en-peligro-por-el-nino-2027-revisa-este-mapa-gratuito-de-zonas-expuestas-a-huaicos-e-inundaciones-en-lima-y-callao-1737030"
         }
       ]
     },
