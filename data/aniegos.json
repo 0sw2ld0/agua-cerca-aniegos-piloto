@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T23:50:45.020729-05:00",
+  "generated_at": "2026-12-30T00:20:54.773204-05:00",
   "coverage": "partial",
   "source_errors": 1,
   "reports": [
@@ -91,24 +91,6 @@
         {
           "name": "larepublica.pe",
           "url": "https://larepublica.pe/sociedad/2026/12/29/alerta-se-inunda-la-via-expresa-de-javier-prado-tras-intensa-llovizna-en-lima-1596537"
-        }
-      ]
-    },
-    {
-      "id": -4164497884670873,
-      "kind": "publication",
-      "district": "Lima Metropolitana",
-      "location": "Publicación reciente · por verificar",
-      "summary": "Lluvias en Lima: ¿cómo evitar que los sótanos de los edificios se inunden? Expertos brindan recomendaciones para prevenir daños",
-      "date": "2026-12-28",
-      "expires_at": "2026-12-30T05:01:00+00:00",
-      "status": "Fecha del hecho por verificar",
-      "coordinates": null,
-      "precision": "Sin punto verificado",
-      "sources": [
-        {
-          "name": "elcomercio.pe",
-          "url": "https://elcomercio.pe/lima/sucesos/lluvias-en-lima-como-evitar-que-los-sotanos-de-los-edificios-se-inunden-expertos-brindan-recomendaciones-para-prevenir-danos-noticia/"
         }
       ]
     },
