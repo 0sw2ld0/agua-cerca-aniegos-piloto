@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T19:20:22.095760-05:00",
+  "generated_at": "2026-12-29T19:50:27.392693-05:00",
   "coverage": "partial",
   "source_errors": 1,
   "reports": [
@@ -55,24 +55,6 @@
         {
           "name": "www.infobae.com",
           "url": "https://www.infobae.com/peru/2026/12/29/metropolitano-podria-operar-por-tramos-ante-inundaciones-en-lima-atu-explica-que-pasara-si-se-bloquean-sus-vias/"
-        }
-      ]
-    },
-    {
-      "id": -2812999064167325,
-      "kind": "publication",
-      "district": "Lima Metropolitana",
-      "location": "Publicación reciente · por verificar",
-      "summary": "Lluvias en Lima: estos son los 14 puntos de la capital donde existe riesgo de aniegos y acumulación de agua en las pistas",
-      "date": "2026-12-29",
-      "expires_at": "2026-12-31T20:03:18+00:00",
-      "status": "Fecha del hecho por verificar",
-      "coordinates": null,
-      "precision": "Sin punto verificado",
-      "sources": [
-        {
-          "name": "www.infobae.com",
-          "url": "https://www.infobae.com/peru/2026/12/29/lluvias-en-lima-estos-son-los-14-puntos-de-la-capital-donde-existe-riesgo-de-aniegos-y-acumulacion-de-agua-en-las-pistas/"
         }
       ]
     },
@@ -145,6 +127,24 @@
         {
           "name": "www.infobae.com",
           "url": "https://www.infobae.com/peru/2026/12/29/las-lluvias-del-29-de-diciembre-dejan-aniegos-en-vias-claves-de-lima-javier-prado-y-via-expresa-afectadas/"
+        }
+      ]
+    },
+    {
+      "id": -2812999064167325,
+      "kind": "publication",
+      "district": "Lima Metropolitana",
+      "location": "Publicación reciente · por verificar",
+      "summary": "Lluvias en Lima: estos son los 14 puntos de la capital donde existe riesgo de aniegos y acumulación de agua en las pistas",
+      "date": "2026-12-29",
+      "expires_at": "2026-12-31T20:03:18+00:00",
+      "status": "Fecha del hecho por verificar",
+      "coordinates": null,
+      "precision": "Sin punto verificado",
+      "sources": [
+        {
+          "name": "www.infobae.com",
+          "url": "https://www.infobae.com/peru/2026/12/29/lluvias-en-lima-estos-son-los-14-puntos-de-la-capital-donde-existe-riesgo-de-aniegos-y-acumulacion-de-agua-en-las-pistas/"
         }
       ]
     }
