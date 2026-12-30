@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T11:51:43.369005-05:00",
+  "generated_at": "2026-12-30T12:22:06.271266-05:00",
   "coverage": "partial",
   "source_errors": 1,
   "reports": [
@@ -37,6 +37,24 @@
         {
           "name": "caretas.pe",
           "url": "https://caretas.pe/sociedad/lluvias-en-lima-provocan-aniegos-en-la-via-expresa-y-complican-el-transito-vehicular-javier-prado-video/"
+        }
+      ]
+    },
+    {
+      "id": -3047755309879932,
+      "kind": "publication",
+      "district": "Lima Metropolitana",
+      "location": "Publicación reciente · por verificar",
+      "summary": "Lima entre inundaciones, aguas residuales y roedores muertos: la leptospirosis ya deja 28 muertos y podría sumar más casos",
+      "date": "2026-12-30",
+      "expires_at": "2027-01-01T17:12:27+00:00",
+      "status": "Fecha del hecho por verificar",
+      "coordinates": null,
+      "precision": "Sin punto verificado",
+      "sources": [
+        {
+          "name": "www.infobae.com",
+          "url": "https://www.infobae.com/peru/2026/12/30/lima-entre-inundaciones-aguas-residuales-y-roedores-muertos-la-leptospirosis-ya-deja-28-muertos-y-podria-sumar-mas-casos/"
         }
       ]
     },
