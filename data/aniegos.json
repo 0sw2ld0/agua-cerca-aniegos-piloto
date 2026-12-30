@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-30T13:22:14.968623-05:00",
+  "generated_at": "2026-12-30T13:52:19.371046-05:00",
   "coverage": "partial",
   "source_errors": 1,
   "reports": [
@@ -55,6 +55,24 @@
         {
           "name": "www.infobae.com",
           "url": "https://www.infobae.com/peru/2026/12/30/lima-entre-inundaciones-aguas-residuales-y-roedores-muertos-la-leptospirosis-ya-deja-28-muertos-y-podria-sumar-mas-casos/"
+        }
+      ]
+    },
+    {
+      "id": -3009230138923921,
+      "kind": "publication",
+      "district": "Lima Metropolitana",
+      "location": "Publicación reciente · por verificar",
+      "summary": "ATU identifica 88 puntos críticos en Lima que podrían inundarse por El Niño: conoce las avenidas y estaciones en riesgo",
+      "date": "2026-12-30",
+      "expires_at": "2027-01-01T18:33:38+00:00",
+      "status": "Fecha del hecho por verificar",
+      "coordinates": null,
+      "precision": "Sin punto verificado",
+      "sources": [
+        {
+          "name": "larepublica.pe",
+          "url": "https://larepublica.pe/sociedad/2026/12/30/atu-identifica-88-puntos-criticos-en-lima-que-podrian-inundarse-por-el-nino-conoce-las-avenidas-y-estaciones-en-riesgo-2668530"
         }
       ]
     },
