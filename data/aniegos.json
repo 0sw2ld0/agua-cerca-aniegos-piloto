@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T09:54:01.138242-05:00",
+  "generated_at": "2026-12-31T10:23:36.774614-05:00",
   "coverage": "partial",
   "source_errors": 1,
   "reports": [
@@ -91,24 +91,6 @@
         {
           "name": "larepublica.pe",
           "url": "https://larepublica.pe/sociedad/2026/12/29/lluvias-en-lima-estas-son-las-principales-vias-con-riesgo-de-aniegos-en-la-capital-segun-la-mml-2809433"
-        }
-      ]
-    },
-    {
-      "id": -570345609372036,
-      "kind": "publication",
-      "district": "Lima Metropolitana",
-      "location": "Publicación reciente · por verificar",
-      "summary": "¡Alerta! Se inunda la Vía Expresa de Javier Prado tras intensa llovizna en Lima",
-      "date": "2026-12-29",
-      "expires_at": "2026-12-31T15:06:40+00:00",
-      "status": "Fecha del hecho por verificar",
-      "coordinates": null,
-      "precision": "Sin punto verificado",
-      "sources": [
-        {
-          "name": "larepublica.pe",
-          "url": "https://larepublica.pe/sociedad/2026/12/29/alerta-se-inunda-la-via-expresa-de-javier-prado-tras-intensa-llovizna-en-lima-1596537"
         }
       ]
     },
