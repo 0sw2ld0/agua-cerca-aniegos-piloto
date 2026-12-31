@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T14:53:38.942502-05:00",
+  "generated_at": "2026-12-31T15:15:34.895740-05:00",
   "coverage": "partial",
   "source_errors": 1,
   "reports": [
@@ -37,24 +37,6 @@
         {
           "name": "larepublica.pe",
           "url": "https://larepublica.pe/sociedad/2026/12/30/tu-calle-esta-en-peligro-por-el-nino-2027-revisa-este-mapa-gratuito-de-zonas-expuestas-a-huaicos-e-inundaciones-en-lima-y-callao-1737030"
-        }
-      ]
-    },
-    {
-      "id": -2812999064167325,
-      "kind": "publication",
-      "district": "Lima Metropolitana",
-      "location": "Publicación reciente · por verificar",
-      "summary": "Lluvias en Lima: estos son los 14 puntos de la capital donde existe riesgo de aniegos y acumulación de agua en las pistas",
-      "date": "2026-12-29",
-      "expires_at": "2026-12-31T20:03:18+00:00",
-      "status": "Fecha del hecho por verificar",
-      "coordinates": null,
-      "precision": "Sin punto verificado",
-      "sources": [
-        {
-          "name": "www.infobae.com",
-          "url": "https://www.infobae.com/peru/2026/12/29/lluvias-en-lima-estos-son-los-14-puntos-de-la-capital-donde-existe-riesgo-de-aniegos-y-acumulacion-de-agua-en-las-pistas/"
         }
       ]
     },
