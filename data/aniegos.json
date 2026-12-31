@@ -1,27 +1,9 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T13:23:42.613148-05:00",
+  "generated_at": "2026-12-31T13:53:36.286941-05:00",
   "coverage": "partial",
   "source_errors": 1,
   "reports": [
-    {
-      "id": -3863297335857538,
-      "kind": "publication",
-      "district": "Lima Metropolitana",
-      "location": "Publicación reciente · por verificar",
-      "summary": "Estación Central del Metropolitano reporta aniego tras intensas lluvias en Lima este martes: ATU informó sobre presencia de motobombas",
-      "date": "2026-12-29",
-      "expires_at": "2026-12-31T18:33:49+00:00",
-      "status": "Fecha del hecho por verificar",
-      "coordinates": null,
-      "precision": "Sin punto verificado",
-      "sources": [
-        {
-          "name": "caretas.pe",
-          "url": "https://caretas.pe/sociedad/estacion-central-del-metropolitano-reporta-aniego-tras-intensas-lluvias-en-lima-este-martes-atu-informo-sobre-presencia-de-motobombas-video/"
-        }
-      ]
-    },
     {
       "id": -3009230138923921,
       "kind": "publication",
