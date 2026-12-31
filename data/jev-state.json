@@ -39321,6 +39321,94 @@
           "output_tokens": 152
         }
       }
+    },
+    "ec44b8e07ca89c453397d4e6a901885122eb945090b7a0a30ba5a2ebc707e178": {
+      "status": "success",
+      "response": {
+        "model": "jev-1.14.0",
+        "answers": {
+          "has_place": {
+            "type": "noul",
+            "noul": 0.02
+          },
+          "date_0": {
+            "type": "noul",
+            "noul": 0.86
+          },
+          "date_1": {
+            "type": "noul",
+            "noul": 0.45
+          },
+          "passage_0__observed": {
+            "type": "noul",
+            "noul": 0.98
+          },
+          "passage_0__historical": {
+            "type": "noul",
+            "noul": 0.06
+          },
+          "passage_0__water_present": {
+            "type": "noul",
+            "noul": 0.1
+          },
+          "passage_0__attended": {
+            "type": "noul",
+            "noul": 0.03
+          },
+          "passage_0__removal_work": {
+            "type": "noul",
+            "noul": 0.02
+          }
+        },
+        "usage": {
+          "input_tokens": 1399,
+          "output_tokens": 170
+        }
+      }
+    },
+    "130afe82fc17b3e259d90cb26ee4c06ec5e9d2a80b74fbbb562eda3d3eb8ab55": {
+      "status": "success",
+      "response": {
+        "model": "jev-1.14.0",
+        "answers": {
+          "has_place": {
+            "type": "noul",
+            "noul": 0.03
+          },
+          "date_0": {
+            "type": "noul",
+            "noul": 0.82
+          },
+          "date_1": {
+            "type": "noul",
+            "noul": 0.28
+          },
+          "passage_0__observed": {
+            "type": "noul",
+            "noul": 0.19
+          },
+          "passage_0__historical": {
+            "type": "noul",
+            "noul": 0.34
+          },
+          "passage_0__water_present": {
+            "type": "noul",
+            "noul": 0.14
+          },
+          "passage_0__attended": {
+            "type": "noul",
+            "noul": 0.05
+          },
+          "passage_0__removal_work": {
+            "type": "noul",
+            "noul": 0.03
+          }
+        },
+        "usage": {
+          "input_tokens": 1344,
+          "output_tokens": 170
+        }
+      }
     }
   },
   "attempts": [
@@ -46489,6 +46577,20 @@
       "committed_usd": 5.1828000000000006e-05,
       "status": "success",
       "sha256": "9ecfcc9683f8fc5280776476f69271155e5352ae8f8994cc608e52b32a814bc3"
+    },
+    {
+      "day": "2026-12-31",
+      "run": "2026-12-31T10:22-05:00",
+      "committed_usd": 5.875800000000001e-05,
+      "status": "success",
+      "sha256": "ec44b8e07ca89c453397d4e6a901885122eb945090b7a0a30ba5a2ebc707e178"
+    },
+    {
+      "day": "2026-12-31",
+      "run": "2026-12-31T10:22-05:00",
+      "committed_usd": 5.6448000000000006e-05,
+      "status": "success",
+      "sha256": "130afe82fc17b3e259d90cb26ee4c06ec5e9d2a80b74fbbb562eda3d3eb8ab55"
     }
   ]
 }
