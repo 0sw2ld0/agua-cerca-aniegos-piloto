@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T18:23:48.753332-05:00",
+  "generated_at": "2026-12-31T18:53:45.097637-05:00",
   "coverage": "partial",
   "source_errors": 1,
   "reports": [
@@ -37,24 +37,6 @@
         {
           "name": "larepublica.pe",
           "url": "https://larepublica.pe/sociedad/2026/12/30/tu-calle-esta-en-peligro-por-el-nino-2027-revisa-este-mapa-gratuito-de-zonas-expuestas-a-huaicos-e-inundaciones-en-lima-y-callao-1737030"
-        }
-      ]
-    },
-    {
-      "id": -3233010362728297,
-      "kind": "publication",
-      "district": "Lima Metropolitana",
-      "location": "Publicación reciente · por verificar",
-      "summary": "Metropolitano podría operar por tramos ante inundaciones en Lima: ATU explica qué pasará si se bloquean sus vías",
-      "date": "2026-12-29",
-      "expires_at": "2026-12-31T23:40:37+00:00",
-      "status": "Fecha del hecho por verificar",
-      "coordinates": null,
-      "precision": "Sin punto verificado",
-      "sources": [
-        {
-          "name": "www.infobae.com",
-          "url": "https://www.infobae.com/peru/2026/12/29/metropolitano-podria-operar-por-tramos-ante-inundaciones-en-lima-atu-explica-que-pasara-si-se-bloquean-sus-vias/"
         }
       ]
     },
