@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T13:53:36.286941-05:00",
+  "generated_at": "2026-12-31T14:24:11.964088-05:00",
   "coverage": "partial",
   "source_errors": 1,
   "reports": [
@@ -19,24 +19,6 @@
         {
           "name": "larepublica.pe",
           "url": "https://larepublica.pe/sociedad/2026/12/30/atu-identifica-88-puntos-criticos-en-lima-que-podrian-inundarse-por-el-nino-conoce-las-avenidas-y-estaciones-en-riesgo-2668530"
-        }
-      ]
-    },
-    {
-      "id": -426230910888723,
-      "kind": "publication",
-      "district": "Lima Metropolitana",
-      "location": "Publicación reciente · por verificar",
-      "summary": "Lluvias en Lima: estas son las principales vías con riesgo de aniegos en la capital, según la MML",
-      "date": "2026-12-29",
-      "expires_at": "2026-12-31T19:10:38+00:00",
-      "status": "Fecha del hecho por verificar",
-      "coordinates": null,
-      "precision": "Sin punto verificado",
-      "sources": [
-        {
-          "name": "larepublica.pe",
-          "url": "https://larepublica.pe/sociedad/2026/12/29/lluvias-en-lima-estas-son-las-principales-vias-con-riesgo-de-aniegos-en-la-capital-segun-la-mml-2809433"
         }
       ]
     },
