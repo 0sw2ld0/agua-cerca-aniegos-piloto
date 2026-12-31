@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T10:53:46.393890-05:00",
+  "generated_at": "2026-12-31T11:24:21.046400-05:00",
   "coverage": "partial",
   "source_errors": 1,
   "reports": [
@@ -19,24 +19,6 @@
         {
           "name": "caretas.pe",
           "url": "https://caretas.pe/sociedad/estacion-central-del-metropolitano-reporta-aniego-tras-intensas-lluvias-en-lima-este-martes-atu-informo-sobre-presencia-de-motobombas-video/"
-        }
-      ]
-    },
-    {
-      "id": -527005443711476,
-      "kind": "publication",
-      "district": "Lima Metropolitana",
-      "location": "Publicación reciente · por verificar",
-      "summary": "Lluvias en Lima provocan aniegos en la Vía Expresa y complican el tránsito vehicular",
-      "date": "2026-12-29",
-      "expires_at": "2026-12-31T16:04:03+00:00",
-      "status": "Fecha del hecho por verificar",
-      "coordinates": null,
-      "precision": "Sin punto verificado",
-      "sources": [
-        {
-          "name": "caretas.pe",
-          "url": "https://caretas.pe/sociedad/lluvias-en-lima-provocan-aniegos-en-la-via-expresa-y-complican-el-transito-vehicular-javier-prado-video/"
         }
       ]
     },
@@ -91,24 +73,6 @@
         {
           "name": "larepublica.pe",
           "url": "https://larepublica.pe/sociedad/2026/12/29/lluvias-en-lima-estas-son-las-principales-vias-con-riesgo-de-aniegos-en-la-capital-segun-la-mml-2809433"
-        }
-      ]
-    },
-    {
-      "id": -2078135683915370,
-      "kind": "publication",
-      "district": "Lima Metropolitana",
-      "location": "Publicación reciente · por verificar",
-      "summary": "Las lluvias del 29 de diciembre dejan aniegos en vías claves de Lima: Javier Prado y Vía Expresa afectadas",
-      "date": "2026-12-29",
-      "expires_at": "2026-12-31T16:14:05+00:00",
-      "status": "Fecha del hecho por verificar",
-      "coordinates": null,
-      "precision": "Sin punto verificado",
-      "sources": [
-        {
-          "name": "www.infobae.com",
-          "url": "https://www.infobae.com/peru/2026/12/29/las-lluvias-del-29-de-diciembre-dejan-aniegos-en-vias-claves-de-lima-javier-prado-y-via-expresa-afectadas/"
         }
       ]
     },
