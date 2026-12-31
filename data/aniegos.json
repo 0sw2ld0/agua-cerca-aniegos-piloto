@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T05:53:22.085344-05:00",
+  "generated_at": "2026-12-31T06:23:52.307181-05:00",
   "coverage": "partial",
-  "source_errors": 2,
+  "source_errors": 1,
   "reports": [
     {
       "id": -3863297335857538,
@@ -41,20 +41,20 @@
       ]
     },
     {
-      "id": -3047755309879932,
+      "id": -3521969358805315,
       "kind": "publication",
       "district": "Lima Metropolitana",
       "location": "Publicación reciente · por verificar",
-      "summary": "Lima entre inundaciones, aguas residuales y roedores muertos: la leptospirosis ya deja 28 muertos y podría sumar más casos",
+      "summary": "Choferes temen quedar atrapados en bypasses inundados ante las lluvias que amenazan 14 puntos críticos de Lima",
       "date": "2026-12-30",
-      "expires_at": "2027-01-01T17:12:27+00:00",
+      "expires_at": "2027-01-02T02:39:53+00:00",
       "status": "Fecha del hecho por verificar",
       "coordinates": null,
       "precision": "Sin punto verificado",
       "sources": [
         {
           "name": "www.infobae.com",
-          "url": "https://www.infobae.com/peru/2026/12/30/lima-entre-inundaciones-aguas-residuales-y-roedores-muertos-la-leptospirosis-ya-deja-28-muertos-y-podria-sumar-mas-casos/"
+          "url": "https://www.infobae.com/peru/2026/12/31/choferes-temen-quedar-atrapados-en-bypasses-inundados-ante-las-lluvias-que-amenazan-14-puntos-criticos-de-lima/"
         }
       ]
     },
@@ -181,6 +181,24 @@
         {
           "name": "www.infobae.com",
           "url": "https://www.infobae.com/peru/2026/12/29/metropolitano-podria-operar-por-tramos-ante-inundaciones-en-lima-atu-explica-que-pasara-si-se-bloquean-sus-vias/"
+        }
+      ]
+    },
+    {
+      "id": -3047755309879932,
+      "kind": "publication",
+      "district": "Lima Metropolitana",
+      "location": "Publicación reciente · por verificar",
+      "summary": "Lima entre inundaciones, aguas residuales y roedores muertos: la leptospirosis ya deja 28 muertos y podría sumar más casos",
+      "date": "2026-12-30",
+      "expires_at": "2027-01-01T17:12:27+00:00",
+      "status": "Fecha del hecho por verificar",
+      "coordinates": null,
+      "precision": "Sin punto verificado",
+      "sources": [
+        {
+          "name": "www.infobae.com",
+          "url": "https://www.infobae.com/peru/2026/12/30/lima-entre-inundaciones-aguas-residuales-y-roedores-muertos-la-leptospirosis-ya-deja-28-muertos-y-podria-sumar-mas-casos/"
         }
       ]
     }
