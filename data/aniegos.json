@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T08:54:16.233406-05:00",
+  "generated_at": "2026-12-31T09:23:32.192868-05:00",
   "coverage": "partial",
   "source_errors": 1,
   "reports": [
@@ -101,7 +101,7 @@
       "location": "Publicación reciente · por verificar",
       "summary": "¡Alerta! Se inunda la Vía Expresa de Javier Prado tras intensa llovizna en Lima",
       "date": "2026-12-29",
-      "expires_at": "2026-12-31T17:10:28+00:00",
+      "expires_at": "2026-12-31T15:06:40+00:00",
       "status": "Fecha del hecho por verificar",
       "coordinates": null,
       "precision": "Sin punto verificado",
