@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
  "fuente": "CENEPRED / SIGRID",
- "generated_at": "2026-12-31T23:54:45.972065-05:00",
+ "generated_at": "2027-01-01T00:24:22.129856-05:00",
  "lista": "https://sigrid.cenepred.gob.pe/sigridv3/escenarios/lbam",
  "escenarios": [
   {
@@ -42,7 +42,7 @@
    "inicio": "2027-01-01T00:00:00-05:00",
    "fin": "2027-01-03T00:00:00-05:00",
    "documento": "https://sigrid.cenepred.gob.pe/sigridv3/documento/24083",
-   "estado": "proximo",
+   "estado": "vigente",
    "distritos": 24,
    "niveles": {
     "Medio": 19,
@@ -129,26 +129,6 @@
     "LORETO",
     "SAN MARTIN",
     "UCAYALI"
-   ]
-  },
-  {
-   "id": "1173",
-   "aviso": "542",
-   "ambito": "COSTA SUR",
-   "inicio": "2026-12-29T00:00:00-05:00",
-   "fin": "2027-01-01T00:00:00-05:00",
-   "documento": "https://sigrid.cenepred.gob.pe/sigridv3/documento/24045",
-   "estado": "vigente",
-   "distritos": 35,
-   "niveles": {
-    "Bajo": 10,
-    "Medio": 25
-   },
-   "descargado": "2026-12-28T10:47:33.515487-05:00",
-   "departamentos": [
-    "AREQUIPA",
-    "MOQUEGUA",
-    "TACNA"
    ]
   }
  ],
