@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T06:56:27.234607-05:00",
+  "generated_at": "2027-01-01T12:23:21.503047-05:00",
   "coverage": "partial",
   "source_errors": 1,
   "reports": [
@@ -19,42 +19,6 @@
         {
           "name": "larepublica.pe",
           "url": "https://larepublica.pe/sociedad/2026/12/30/atu-identifica-88-puntos-criticos-en-lima-que-podrian-inundarse-por-el-nino-conoce-las-avenidas-y-estaciones-en-riesgo-2668530"
-        }
-      ]
-    },
-    {
-      "id": -1082539021231182,
-      "kind": "publication",
-      "district": "Lima Metropolitana",
-      "location": "Publicación reciente · por verificar",
-      "summary": "¿Tu calle está en peligro por El Niño 2027? Revisa este mapa gratuito de zonas expuestas a huaicos e inundaciones en Lima y Callao",
-      "date": "2026-12-30",
-      "expires_at": "2027-01-01T16:02:19+00:00",
-      "status": "Fecha del hecho por verificar",
-      "coordinates": null,
-      "precision": "Sin punto verificado",
-      "sources": [
-        {
-          "name": "larepublica.pe",
-          "url": "https://larepublica.pe/sociedad/2026/12/30/tu-calle-esta-en-peligro-por-el-nino-2027-revisa-este-mapa-gratuito-de-zonas-expuestas-a-huaicos-e-inundaciones-en-lima-y-callao-1737030"
-        }
-      ]
-    },
-    {
-      "id": -3047755309879932,
-      "kind": "publication",
-      "district": "Lima Metropolitana",
-      "location": "Publicación reciente · por verificar",
-      "summary": "Lima entre inundaciones, aguas residuales y roedores muertos: la leptospirosis ya deja 28 muertos y podría sumar más casos",
-      "date": "2026-12-30",
-      "expires_at": "2027-01-01T17:12:27+00:00",
-      "status": "Fecha del hecho por verificar",
-      "coordinates": null,
-      "precision": "Sin punto verificado",
-      "sources": [
-        {
-          "name": "www.infobae.com",
-          "url": "https://www.infobae.com/peru/2026/12/30/lima-entre-inundaciones-aguas-residuales-y-roedores-muertos-la-leptospirosis-ya-deja-28-muertos-y-podria-sumar-mas-casos/"
         }
       ]
     },

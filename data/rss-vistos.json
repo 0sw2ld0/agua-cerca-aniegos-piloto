@@ -1,18 +1,4 @@
 {
- "https://caretas.pe/nacional/alerta-roja-en-piura-rio-supera-los-2-000-m%c2%b3-s-y-advierten-riesgo-de-inundacion-en-13-distritos/": {
-  "first_seen": "2026-12-30T09:20:01.435412-05:00",
-  "kind": "publisher",
-  "published_at": "2026-12-30T13:11:05+00:00",
-  "title": "Alerta roja en Piura: río supera los 2.000 m³/s y advierten riesgo de inundación en 13 distritos",
-  "url": "https://caretas.pe/nacional/alerta-roja-en-piura-rio-supera-los-2-000-m%c2%b3-s-y-advierten-riesgo-de-inundacion-en-13-distritos/"
- },
- "https://elbuho.pe/2026/12/arequipa-huaicos-y-casi-24-horas-de-lluvias-cubren-de-lodo-playas-de-mollendo-inundan-calles-y-ponen-en-riesgo-fiestas-de-fin-de-ano-video/": {
-  "first_seen": "2026-12-30T09:50:04.053285-05:00",
-  "kind": "publisher",
-  "published_at": "2026-12-30T14:23:10+00:00",
-  "title": "Arequipa: huaicos y casi 24 horas de lluvias cubren de lodo playas de Mollendo, inundan calles y ponen en riesgo fiestas de fin de año (VIDEO)",
-  "url": "https://elbuho.pe/2026/12/arequipa-huaicos-y-casi-24-horas-de-lluvias-cubren-de-lodo-playas-de-mollendo-inundan-calles-y-ponen-en-riesgo-fiestas-de-fin-de-ano-video/"
- },
  "https://elbuho.pe/2026/12/puno-vecinos-denuncian-inundacion-de-viviendas-por-falta-de-canales-en-juliaca/": {
   "first_seen": "2026-12-30T14:20:26.930002-05:00",
   "kind": "publisher",
@@ -34,13 +20,6 @@
   "title": "\n                                 ATU identifica 88 puntos críticos en Lima que podrían inundarse por El Niño: conoce las avenidas y estaciones en riesgo \n                            ",
   "url": "https://larepublica.pe/sociedad/2026/12/30/atu-identifica-88-puntos-criticos-en-lima-que-podrian-inundarse-por-el-nino-conoce-las-avenidas-y-estaciones-en-riesgo-2668530"
  },
- "https://larepublica.pe/sociedad/2026/12/30/tu-calle-esta-en-peligro-por-el-nino-2027-revisa-este-mapa-gratuito-de-zonas-expuestas-a-huaicos-e-inundaciones-en-lima-y-callao-1737030": {
-  "first_seen": "2026-12-30T11:20:06.847892-05:00",
-  "kind": "publisher",
-  "published_at": "2026-12-30T16:02:19+00:00",
-  "title": "\n                                 ¿Tu calle está en peligro por El Niño 2027? Revisa este mapa gratuito de zonas expuestas a huaicos e inundaciones en Lima y Callao \n                            ",
-  "url": "https://larepublica.pe/sociedad/2026/12/30/tu-calle-esta-en-peligro-por-el-nino-2027-revisa-este-mapa-gratuito-de-zonas-expuestas-a-huaicos-e-inundaciones-en-lima-y-callao-1737030"
- },
  "https://www.infobae.com/peru/2026/12/30/china-suma-otro-pais-en-su-ruta-para-inundar-de-cierres-el-mercado-peruano-sri-lanka/": {
   "first_seen": "2026-12-30T12:50:11.274788-05:00",
   "kind": "publisher",
@@ -48,33 +27,12 @@
   "title": "China suma otro país en su ruta para inundar de cierres el mercado peruano: Sri Lanka",
   "url": "https://www.infobae.com/peru/2026/12/30/china-suma-otro-pais-en-su-ruta-para-inundar-de-cierres-el-mercado-peruano-sri-lanka/"
  },
- "https://www.infobae.com/peru/2026/12/30/desague-colapso-en-sjm-y-vecinos-secuestran-a-trabajadores-de-sedapal-hasta-que-nos-arreglen-el-problema/": {
-  "first_seen": "2026-12-30T10:20:04.885995-05:00",
-  "kind": "publisher",
-  "published_at": "2026-12-30T15:06:09+00:00",
-  "title": "Desagüe colapsó en SJM y vecinos “secuestran” a trabajadores de Sedapal: “Hasta que nos arreglen el problema”",
-  "url": "https://www.infobae.com/peru/2026/12/30/desague-colapso-en-sjm-y-vecinos-secuestran-a-trabajadores-de-sedapal-hasta-que-nos-arreglen-el-problema/"
- },
- "https://www.infobae.com/peru/2026/12/30/el-mapa-de-las-inundaciones-en-peru-los-distritos-con-mas-emergencias-y-las-regiones-bajo-amenaza-por-el-nino-costero/": {
-  "first_seen": "2026-12-30T09:50:04.053285-05:00",
-  "kind": "publisher",
-  "published_at": "2026-12-30T14:26:08+00:00",
-  "title": "El mapa de las inundaciones en Perú: los distritos con más emergencias y las regiones bajo amenaza por El Niño Costero",
-  "url": "https://www.infobae.com/peru/2026/12/30/el-mapa-de-las-inundaciones-en-peru-los-distritos-con-mas-emergencias-y-las-regiones-bajo-amenaza-por-el-nino-costero/"
- },
  "https://www.infobae.com/peru/2026/12/30/las-estaciones-del-metropolitano-se-pueden-inundar-ante-intensas-lluvias-esto-responde-la-atu/": {
   "first_seen": "2026-12-30T14:20:26.930002-05:00",
   "kind": "publisher",
   "published_at": "2026-12-30T18:53:05+00:00",
   "title": "¿Las estaciones del Metropolitano se pueden inundar ante intensas lluvias? Esto responde la ATU",
   "url": "https://www.infobae.com/peru/2026/12/30/las-estaciones-del-metropolitano-se-pueden-inundar-ante-intensas-lluvias-esto-responde-la-atu/"
- },
- "https://www.infobae.com/peru/2026/12/30/lima-entre-inundaciones-aguas-residuales-y-roedores-muertos-la-leptospirosis-ya-deja-28-muertos-y-podria-sumar-mas-casos/": {
-  "first_seen": "2026-12-30T12:20:10.385357-05:00",
-  "kind": "publisher",
-  "published_at": "2026-12-30T17:12:31+00:00",
-  "title": "Lima entre inundaciones, aguas residuales y roedores muertos: la leptospirosis ya deja 28 muertos y podría sumar más casos",
-  "url": "https://www.infobae.com/peru/2026/12/30/lima-entre-inundaciones-aguas-residuales-y-roedores-muertos-la-leptospirosis-ya-deja-28-muertos-y-podria-sumar-mas-casos/"
  },
  "https://www.infobae.com/peru/2026/12/31/choferes-temen-quedar-atrapados-en-bypasses-inundados-ante-las-lluvias-que-amenazan-14-puntos-criticos-de-lima/": {
   "first_seen": "2026-12-31T06:21:55.392752-05:00",
@@ -89,5 +47,12 @@
   "published_at": "2026-12-31T23:12:27+00:00",
   "title": "Fenómeno El Niño: Senamhi utiliza dos sistemas para anticipar activaciones de quebradas e inundaciones",
   "url": "https://www.infobae.com/peru/2026/12/31/fenomeno-el-nino-senamhi-utiliza-dos-sistemas-para-anticipar-activaciones-de-quebradas-e-inundaciones/"
+ },
+ "https://www.infobae.com/peru/2027/01/01/el-drama-de-piura-en-el-ultimo-dia-del-2026-deudos-trasladaron-un-feretro-al-cementerio-entre-calles-inundadas/": {
+  "first_seen": "2027-01-01T12:22:09.813605-05:00",
+  "kind": "publisher",
+  "published_at": "2027-01-01T16:01:36+00:00",
+  "title": "El drama de Piura en el último día del 2026: deudos trasladaron un féretro al cementerio entre calles inundadas",
+  "url": "https://www.infobae.com/peru/2027/01/01/el-drama-de-piura-en-el-ultimo-dia-del-2026-deudos-trasladaron-un-feretro-al-cementerio-entre-calles-inundadas/"
  }
 }
