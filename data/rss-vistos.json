@@ -13,20 +13,6 @@
   "title": "\n                                 Inundación en Piura deja 947 damnificados y 539 viviendas inhabitables por lluvias intensas \n                            ",
   "url": "https://larepublica.pe/sociedad/2026/12/03/inundacion-en-piura-deja-947-damnificados-y-539-viviendas-inhabitables-por-lluvias-intensas-152889"
  },
- "https://larepublica.pe/sociedad/2026/12/30/atu-identifica-88-puntos-criticos-en-lima-que-podrian-inundarse-por-el-nino-conoce-las-avenidas-y-estaciones-en-riesgo-2668530": {
-  "first_seen": "2026-12-30T13:50:25.940741-05:00",
-  "kind": "publisher",
-  "published_at": "2026-12-30T18:33:38+00:00",
-  "title": "\n                                 ATU identifica 88 puntos críticos en Lima que podrían inundarse por El Niño: conoce las avenidas y estaciones en riesgo \n                            ",
-  "url": "https://larepublica.pe/sociedad/2026/12/30/atu-identifica-88-puntos-criticos-en-lima-que-podrian-inundarse-por-el-nino-conoce-las-avenidas-y-estaciones-en-riesgo-2668530"
- },
- "https://www.infobae.com/peru/2026/12/30/las-estaciones-del-metropolitano-se-pueden-inundar-ante-intensas-lluvias-esto-responde-la-atu/": {
-  "first_seen": "2026-12-30T14:20:26.930002-05:00",
-  "kind": "publisher",
-  "published_at": "2026-12-30T18:53:05+00:00",
-  "title": "¿Las estaciones del Metropolitano se pueden inundar ante intensas lluvias? Esto responde la ATU",
-  "url": "https://www.infobae.com/peru/2026/12/30/las-estaciones-del-metropolitano-se-pueden-inundar-ante-intensas-lluvias-esto-responde-la-atu/"
- },
  "https://www.infobae.com/peru/2026/12/31/choferes-temen-quedar-atrapados-en-bypasses-inundados-ante-las-lluvias-que-amenazan-14-puntos-criticos-de-lima/": {
   "first_seen": "2026-12-31T06:21:55.392752-05:00",
   "kind": "publisher",
@@ -47,5 +33,12 @@
   "published_at": "2027-01-01T16:01:36+00:00",
   "title": "El drama de Piura en el último día del 2026: deudos trasladaron un féretro al cementerio entre calles inundadas",
   "url": "https://www.infobae.com/peru/2027/01/01/el-drama-de-piura-en-el-ultimo-dia-del-2026-deudos-trasladaron-un-feretro-al-cementerio-entre-calles-inundadas/"
+ },
+ "https://www.infobae.com/peru/2027/01/01/piura-y-lambayeque-recibieron-el-2027-entre-inundaciones-familias-damnificadas-y-hospitales-colapsados-por-el-dengue/": {
+  "first_seen": "2027-01-01T13:54:03.351618-05:00",
+  "kind": "publisher",
+  "published_at": "2027-01-01T18:26:31+00:00",
+  "title": "Piura y Lambayeque recibieron el 2027 entre inundaciones, familias damnificadas y hospitales colapsados por el dengue",
+  "url": "https://www.infobae.com/peru/2027/01/01/piura-y-lambayeque-recibieron-el-2027-entre-inundaciones-familias-damnificadas-y-hospitales-colapsados-por-el-dengue/"
  }
 }
