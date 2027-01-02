@@ -1,26 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T21:25:17.158172-05:00",
+  "generated_at": "2027-01-01T21:55:17.523045-05:00",
   "coverage": "partial",
   "source_errors": 1,
-  "reports": [
-    {
-      "id": -3521969358805315,
-      "kind": "publication",
-      "district": "Lima Metropolitana",
-      "location": "Publicación reciente · por verificar",
-      "summary": "Choferes temen quedar atrapados en bypasses inundados ante las lluvias que amenazan 14 puntos críticos de Lima",
-      "date": "2026-12-30",
-      "expires_at": "2027-01-02T02:39:53+00:00",
-      "status": "Fecha del hecho por verificar",
-      "coordinates": null,
-      "precision": "Sin punto verificado",
-      "sources": [
-        {
-          "name": "www.infobae.com",
-          "url": "https://www.infobae.com/peru/2026/12/31/choferes-temen-quedar-atrapados-en-bypasses-inundados-ante-las-lluvias-que-amenazan-14-puntos-criticos-de-lima/"
-        }
-      ]
-    }
-  ]
+  "reports": []
 }
